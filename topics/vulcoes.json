@@ -14,7 +14,7 @@
         "Villarrica"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Fuji · País: Japão. É o ponto mais alto do Japão, com 3.776 m.",
+      "explanation": "Vulcão: Fuji · País: Japão. É o ponto mais alto do Japão, com 3.776 m, e ainda é um vulcão ativo.",
       "difficulty": "facil"
     },
     {
@@ -28,7 +28,7 @@
         "Turquia"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Fuji · País: Japão. É o ponto mais alto do Japão, com 3.776 m.",
+      "explanation": "Vulcão: Fuji · País: Japão. É o ponto mais alto do Japão, com 3.776 m, e ainda é um vulcão ativo.",
       "difficulty": "facil"
     },
     {
@@ -42,7 +42,7 @@
         "Popocatépetl"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Vesúvio · País: Itália. Sua erupção no ano 79 d.C. soterrou Pompeia.",
+      "explanation": "Vulcão: Vesúvio · País: Itália. Sua erupção no ano 79 d.C. soterrou as cidades romanas de Pompeia e Herculano. Fica perto de Nápoles.",
       "difficulty": "facil"
     },
     {
@@ -56,7 +56,7 @@
         "República Democrática do Congo"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Vesúvio · País: Itália. Sua erupção no ano 79 d.C. soterrou Pompeia.",
+      "explanation": "Vulcão: Vesúvio · País: Itália. Sua erupção no ano 79 d.C. soterrou as cidades romanas de Pompeia e Herculano. Fica perto de Nápoles.",
       "difficulty": "facil"
     },
     {
@@ -70,7 +70,7 @@
         "Tambora"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Etna · País: Itália. Fica na ilha da Sicília e é um dos vulcões mais ativos da Europa.",
+      "explanation": "Vulcão: Etna · País: Itália. Fica na ilha da Sicília e é um dos vulcões mais ativos do mundo, com erupções frequentes.",
       "difficulty": "facil"
     },
     {
@@ -84,7 +84,7 @@
         "Filipinas"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Etna · País: Itália. Fica na ilha da Sicília e é um dos vulcões mais ativos da Europa.",
+      "explanation": "Vulcão: Etna · País: Itália. Fica na ilha da Sicília e é um dos vulcões mais ativos do mundo, com erupções frequentes.",
       "difficulty": "facil"
     },
     {
@@ -98,7 +98,7 @@
         "Popocatépetl"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Krakatoa · País: Indonésia. A foto mostra o Anak Krakatau, o 'filho do Krakatoa', que surgiu depois da grande erupção de 1883.",
+      "explanation": "Vulcão: Krakatoa · País: Indonésia. A erupção de 1883 foi ouvida a milhares de quilômetros. A foto mostra o Anak Krakatau, o 'filho do Krakatoa', que nasceu depois.",
       "difficulty": "facil"
     },
     {
@@ -112,7 +112,7 @@
         "Indonésia"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Krakatoa · País: Indonésia. A foto mostra o Anak Krakatau, o 'filho do Krakatoa', que surgiu depois da grande erupção de 1883.",
+      "explanation": "Vulcão: Krakatoa · País: Indonésia. A erupção de 1883 foi ouvida a milhares de quilômetros. A foto mostra o Anak Krakatau, o 'filho do Krakatoa', que nasceu depois.",
       "difficulty": "facil"
     },
     {
@@ -182,7 +182,7 @@
         "Eyjafjallajökull"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Eyjafjallajökull · País: Islândia. Sua erupção em 2010 espalhou cinzas e atrapalhou voos na Europa.",
+      "explanation": "Vulcão: Eyjafjallajökull · País: Islândia. Sua erupção em 2010 espalhou cinzas e atrapalhou voos em toda a Europa.",
       "difficulty": "facil"
     },
     {
@@ -196,7 +196,7 @@
         "Islândia"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Eyjafjallajökull · País: Islândia. Sua erupção em 2010 espalhou cinzas e atrapalhou voos na Europa.",
+      "explanation": "Vulcão: Eyjafjallajökull · País: Islândia. Sua erupção em 2010 espalhou cinzas e atrapalhou voos em toda a Europa.",
       "difficulty": "facil"
     },
     {
@@ -238,7 +238,7 @@
         "Stromboli"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Santa Helena · País: Estados Unidos. Fica no estado de Washington; a erupção de 1980 mudou o formato da montanha.",
+      "explanation": "Vulcão: Santa Helena · País: Estados Unidos. Fica no estado de Washington. A erupção de 1980 mudou o formato da montanha.",
       "difficulty": "facil"
     },
     {
@@ -252,7 +252,7 @@
         "Turquia"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Santa Helena · País: Estados Unidos. Fica no estado de Washington; a erupção de 1980 mudou o formato da montanha.",
+      "explanation": "Vulcão: Santa Helena · País: Estados Unidos. Fica no estado de Washington. A erupção de 1980 mudou o formato da montanha.",
       "difficulty": "facil"
     },
     {
@@ -266,7 +266,7 @@
         "Villarrica"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Villarrica · País: Chile. É um dos vulcões mais ativos do Chile.",
+      "explanation": "Vulcão: Villarrica · País: Chile. É um dos vulcões mais ativos do Chile e tem lava visível na cratera.",
       "difficulty": "facil"
     },
     {
@@ -280,7 +280,7 @@
         "Islândia"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Villarrica · País: Chile. É um dos vulcões mais ativos do Chile.",
+      "explanation": "Vulcão: Villarrica · País: Chile. É um dos vulcões mais ativos do Chile e tem lava visível na cratera.",
       "difficulty": "facil"
     },
     {
@@ -294,7 +294,7 @@
         "Mauna Loa"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Stromboli · País: Itália. Fica numa ilha italiana e solta lava quase o tempo todo, por isso é chamado 'farol do Mediterrâneo'.",
+      "explanation": "Vulcão: Stromboli · País: Itália. Fica numa ilha italiana e solta lava quase o tempo todo, por isso é chamado de 'farol do Mediterrâneo'.",
       "difficulty": "facil"
     },
     {
@@ -308,7 +308,7 @@
         "Estados Unidos"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Stromboli · País: Itália. Fica numa ilha italiana e solta lava quase o tempo todo, por isso é chamado 'farol do Mediterrâneo'.",
+      "explanation": "Vulcão: Stromboli · País: Itália. Fica numa ilha italiana e solta lava quase o tempo todo, por isso é chamado de 'farol do Mediterrâneo'.",
       "difficulty": "facil"
     },
     {
@@ -854,7 +854,7 @@
         "Etna"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Caldeira de Yellowstone · País: Estados Unidos.",
+      "explanation": "Vulcão: Caldeira de Yellowstone · País: Estados Unidos. Nos Estados Unidos, é um 'supervulcão'. É por causa do calor dele que existem os gêiseres do parque.",
       "difficulty": "facil"
     },
     {
@@ -868,7 +868,7 @@
         "México"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Caldeira de Yellowstone · País: Estados Unidos.",
+      "explanation": "Vulcão: Caldeira de Yellowstone · País: Estados Unidos. Nos Estados Unidos, é um 'supervulcão'. É por causa do calor dele que existem os gêiseres do parque.",
       "difficulty": "facil"
     },
     {
@@ -1554,7 +1554,7 @@
         "Pinatubo"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Erta Ale · País: Etiópia.",
+      "explanation": "Vulcão: Erta Ale · País: Etiópia. Na Etiópia, tem um lago de lava que quase nunca se apaga. Em língua afar, o nome quer dizer 'montanha que fumega'.",
       "difficulty": "facil"
     },
     {
@@ -1568,7 +1568,7 @@
         "Equador"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Erta Ale · País: Etiópia.",
+      "explanation": "Vulcão: Erta Ale · País: Etiópia. Na Etiópia, tem um lago de lava que quase nunca se apaga. Em língua afar, o nome quer dizer 'montanha que fumega'.",
       "difficulty": "facil"
     },
     {
@@ -1862,7 +1862,7 @@
         "Stromboli"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Hekla · País: Islândia.",
+      "explanation": "Vulcão: Hekla · País: Islândia. Na Islândia, já foi chamado de 'porta do inferno' na Idade Média.",
       "difficulty": "facil"
     },
     {
@@ -1876,7 +1876,7 @@
         "Tanzânia"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Hekla · País: Islândia.",
+      "explanation": "Vulcão: Hekla · País: Islândia. Na Islândia, já foi chamado de 'porta do inferno' na Idade Média.",
       "difficulty": "facil"
     },
     {
@@ -2898,7 +2898,7 @@
         "Chimborazo"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Kilauea · País: Estados Unidos.",
+      "explanation": "Vulcão: Kilauea · País: Estados Unidos. Fica no Havaí e é um dos vulcões mais ativos do mundo. Sua lava às vezes escorre até o mar.",
       "difficulty": "facil"
     },
     {
@@ -2912,7 +2912,7 @@
         "Equador"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Kilauea · País: Estados Unidos.",
+      "explanation": "Vulcão: Kilauea · País: Estados Unidos. Fica no Havaí e é um dos vulcões mais ativos do mundo. Sua lava às vezes escorre até o mar.",
       "difficulty": "facil"
     },
     {
@@ -2926,7 +2926,7 @@
         "Sakurajima"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Kilimanjaro · País: Tanzânia.",
+      "explanation": "Vulcão: Kilimanjaro · País: Tanzânia. É a montanha mais alta da África e um vulcão adormecido. Tem neve no topo, mesmo perto da linha do Equador.",
       "difficulty": "facil"
     },
     {
@@ -2940,7 +2940,7 @@
         "República Democrática do Congo"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Kilimanjaro · País: Tanzânia.",
+      "explanation": "Vulcão: Kilimanjaro · País: Tanzânia. É a montanha mais alta da África e um vulcão adormecido. Tem neve no topo, mesmo perto da linha do Equador.",
       "difficulty": "facil"
     },
     {
@@ -3514,7 +3514,7 @@
         "Pelée"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Merapi · País: Indonésia.",
+      "explanation": "Vulcão: Merapi · País: Indonésia. Na ilha de Java, é um dos vulcões mais ativos da Indonésia. O nome quer dizer 'montanha de fogo'.",
       "difficulty": "facil"
     },
     {
@@ -3528,7 +3528,7 @@
         "México"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Merapi · País: Indonésia.",
+      "explanation": "Vulcão: Merapi · País: Indonésia. Na ilha de Java, é um dos vulcões mais ativos da Indonésia. O nome quer dizer 'montanha de fogo'.",
       "difficulty": "facil"
     },
     {
@@ -3794,7 +3794,7 @@
         "Ararat"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Ararat · País: Turquia.",
+      "explanation": "Vulcão: Ararat · País: Turquia. Na Turquia, é um vulcão adormecido. Segundo a tradição, a arca de Noé teria parado ali.",
       "difficulty": "facil"
     },
     {
@@ -3808,7 +3808,7 @@
         "Guatemala"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Ararat · País: Turquia.",
+      "explanation": "Vulcão: Ararat · País: Turquia. Na Turquia, é um vulcão adormecido. Segundo a tradição, a arca de Noé teria parado ali.",
       "difficulty": "facil"
     },
     {
@@ -4074,7 +4074,7 @@
         "Bromo"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Bromo · País: Indonésia.",
+      "explanation": "Vulcão: Bromo · País: Indonésia. Na ilha de Java, a cratera fica no meio de um 'mar de areia' e é um destino turístico famoso.",
       "difficulty": "facil"
     },
     {
@@ -4088,7 +4088,7 @@
         "Guatemala"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Bromo · País: Indonésia.",
+      "explanation": "Vulcão: Bromo · País: Indonésia. Na ilha de Java, a cratera fica no meio de um 'mar de areia' e é um destino turístico famoso.",
       "difficulty": "facil"
     },
     {
@@ -4830,7 +4830,7 @@
         "Nyiragongo"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Nyiragongo · País: República Democrática do Congo.",
+      "explanation": "Vulcão: Nyiragongo · País: República Democrática do Congo. Fica na República Democrática do Congo e tem um dos maiores lagos de lava do mundo.",
       "difficulty": "facil"
     },
     {
@@ -4844,7 +4844,7 @@
         "República Democrática do Congo"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Nyiragongo · País: República Democrática do Congo.",
+      "explanation": "Vulcão: Nyiragongo · País: República Democrática do Congo. Fica na República Democrática do Congo e tem um dos maiores lagos de lava do mundo.",
       "difficulty": "facil"
     },
     {
@@ -4970,7 +4970,7 @@
         "Santa Helena"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Pelée · País: França.",
+      "explanation": "Vulcão: Pelée · País: França. Fica na ilha da Martinica. A erupção de 1902 destruiu a cidade de Saint-Pierre.",
       "difficulty": "facil"
     },
     {
@@ -4984,7 +4984,7 @@
         "República Democrática do Congo"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Pelée · País: França.",
+      "explanation": "Vulcão: Pelée · País: França. Fica na ilha da Martinica. A erupção de 1902 destruiu a cidade de Saint-Pierre.",
       "difficulty": "facil"
     },
     {
@@ -5474,7 +5474,7 @@
         "Tambora"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Tambora · País: Indonésia.",
+      "explanation": "Vulcão: Tambora · País: Indonésia. A erupção de 1815 foi a maior já registrada na história. No ano seguinte, o verão quase não veio em várias partes do mundo.",
       "difficulty": "facil"
     },
     {
@@ -5488,7 +5488,7 @@
         "Cabo Verde"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Tambora · País: Indonésia.",
+      "explanation": "Vulcão: Tambora · País: Indonésia. A erupção de 1815 foi a maior já registrada na história. No ano seguinte, o verão quase não veio em várias partes do mundo.",
       "difficulty": "facil"
     },
     {
@@ -6034,7 +6034,7 @@
         "Ararat"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Paricutín · País: México.",
+      "explanation": "Vulcão: Paricutín · País: México. No México, nasceu em 1943 no meio de uma plantação de milho e cresceu em poucos meses.",
       "difficulty": "facil"
     },
     {
@@ -6048,7 +6048,7 @@
         "México"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Paricutín · País: México.",
+      "explanation": "Vulcão: Paricutín · País: México. No México, nasceu em 1943 no meio de uma plantação de milho e cresceu em poucos meses.",
       "difficulty": "facil"
     },
     {
@@ -6230,7 +6230,7 @@
         "Pico do Fogo"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Pico do Fogo · País: Cabo Verde.",
+      "explanation": "Vulcão: Pico do Fogo · País: Cabo Verde. Em Cabo Verde, forma sozinho a ilha do Fogo. A erupção de 2014 destruiu aldeias dentro da cratera.",
       "difficulty": "facil"
     },
     {
@@ -6244,7 +6244,7 @@
         "Espanha"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Pico do Fogo · País: Cabo Verde.",
+      "explanation": "Vulcão: Pico do Fogo · País: Cabo Verde. Em Cabo Verde, forma sozinho a ilha do Fogo. A erupção de 2014 destruiu aldeias dentro da cratera.",
       "difficulty": "facil"
     },
     {
@@ -6258,7 +6258,7 @@
         "Erta Ale"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Pinatubo · País: Filipinas.",
+      "explanation": "Vulcão: Pinatubo · País: Filipinas. A erupção de 1991, nas Filipinas, foi uma das maiores do século XX e esfriou um pouco o clima da Terra por um tempo.",
       "difficulty": "facil"
     },
     {
@@ -6272,7 +6272,7 @@
         "França"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Pinatubo · País: Filipinas.",
+      "explanation": "Vulcão: Pinatubo · País: Filipinas. A erupção de 1991, nas Filipinas, foi uma das maiores do século XX e esfriou um pouco o clima da Terra por um tempo.",
       "difficulty": "facil"
     },
     {
@@ -6622,7 +6622,7 @@
         "Bromo"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Sakurajima · País: Japão.",
+      "explanation": "Vulcão: Sakurajima · País: Japão. No Japão, já foi uma ilha, mas a lava de 1914 a ligou à terra firme. Solta cinzas com frequência.",
       "difficulty": "facil"
     },
     {
@@ -6636,7 +6636,7 @@
         "Japão"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Sakurajima · País: Japão.",
+      "explanation": "Vulcão: Sakurajima · País: Japão. No Japão, já foi uma ilha, mas a lava de 1914 a ligou à terra firme. Solta cinzas com frequência.",
       "difficulty": "facil"
     },
     {
@@ -7070,7 +7070,7 @@
         "Teide"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Teide · País: Espanha.",
+      "explanation": "Vulcão: Teide · País: Espanha. Fica na ilha de Tenerife, nas Ilhas Canárias, e é o ponto mais alto da Espanha.",
       "difficulty": "facil"
     },
     {
@@ -7084,7 +7084,7 @@
         "Tanzânia"
       ],
       "answer": 2,
-      "explanation": "Vulcão: Teide · País: Espanha.",
+      "explanation": "Vulcão: Teide · País: Espanha. Fica na ilha de Tenerife, nas Ilhas Canárias, e é o ponto mais alto da Espanha.",
       "difficulty": "facil"
     },
     {
@@ -7546,7 +7546,7 @@
         "Mauna Loa"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Chimborazo · País: Equador.",
+      "explanation": "Vulcão: Chimborazo · País: Equador. No Equador, é o ponto da superfície da Terra mais distante do centro do planeta.",
       "difficulty": "facil"
     },
     {
@@ -7560,7 +7560,7 @@
         "Japão"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Chimborazo · País: Equador.",
+      "explanation": "Vulcão: Chimborazo · País: Equador. No Equador, é o ponto da superfície da Terra mais distante do centro do planeta.",
       "difficulty": "facil"
     },
     {
@@ -7826,7 +7826,7 @@
         "Stromboli"
       ],
       "answer": 0,
-      "explanation": "Vulcão: Mayon · País: Filipinas.",
+      "explanation": "Vulcão: Mayon · País: Filipinas. Nas Filipinas, é famoso pelo formato de cone quase perfeito.",
       "difficulty": "facil"
     },
     {
@@ -7840,7 +7840,7 @@
         "Etiópia"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Mayon · País: Filipinas.",
+      "explanation": "Vulcão: Mayon · País: Filipinas. Nas Filipinas, é famoso pelo formato de cone quase perfeito.",
       "difficulty": "facil"
     },
     {
@@ -8162,7 +8162,7 @@
         "Fuego"
       ],
       "answer": 3,
-      "explanation": "Vulcão: Fuego · País: Guatemala.",
+      "explanation": "Vulcão: Fuego · País: Guatemala. Fica na Guatemala e solta pequenas erupções com frequência. O nome significa 'fogo' em espanhol.",
       "difficulty": "facil"
     },
     {
@@ -8176,7 +8176,7 @@
         "República Democrática do Congo"
       ],
       "answer": 1,
-      "explanation": "Vulcão: Fuego · País: Guatemala.",
+      "explanation": "Vulcão: Fuego · País: Guatemala. Fica na Guatemala e solta pequenas erupções com frequência. O nome significa 'fogo' em espanhol.",
       "difficulty": "facil"
     },
     {
@@ -8401,6 +8401,2138 @@
       ],
       "answer": 2,
       "explanation": "Vulcão: Água de Pau · País: Portugal.",
+      "difficulty": "dificil"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Fuji",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Fuji_from_Lake_Motosu.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 É o ponto mais alto do Japão, com 3.776 m, e ainda é um vulcão ativo.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Vesúvio",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_Vesuvius.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Sua erupção no ano 79 d.C. soterrou as cidades romanas de Pompeia e Herculano. Fica perto de Nápoles.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Etna",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Etna_2006.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica na ilha da Sicília e é um dos vulcões mais ativos do mundo, com erupções frequentes.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Krakatoa",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Anak_Krakatau%2C_Indonesia_2.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 A erupção de 1883 foi ouvida a milhares de quilômetros. A foto mostra o Anak Krakatau, o 'filho do Krakatoa', que nasceu depois.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Mauna Loa",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauna_Loa.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica no Havaí e é o maior vulcão ativo da Terra em volume.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Cotopaxi",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n_Cotopaxi%2C_Ecuador.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Está nos Andes e é um dos vulcões ativos mais altos do mundo.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Eyjafjallajökull",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eruption_of_Eyjafjallaj%C3%B6kull_Volcano%2C_Iceland_2010-03-24.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Sua erupção em 2010 espalhou cinzas e atrapalhou voos em toda a Europa.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Popocatépetl",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcano_Popocatepetl.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica perto da Cidade do México e está ativo.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Santa Helena",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount_St._Helens_1979.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica no estado de Washington. A erupção de 1980 mudou o formato da montanha.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Villarrica",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/VOLCAN_VILLARICA.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 É um dos vulcões mais ativos do Chile e tem lava visível na cratera.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Stromboli",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stromboli_Eruption.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica numa ilha italiana e solta lava quase o tempo todo, por isso é chamado de 'farol do Mediterrâneo'.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Acatenango",
+      "subtitle": "Guatemala",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20de%20Fuego%20y%20Acatenango.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Adwa",
+      "subtitle": "Etiópia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Adwa.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Aira",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sakura-jima%20from%20space.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ambitle",
+      "subtitle": "Papua-Nova Guiné",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Feni%20Islands%20NASA.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Amsterdã",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Amsterdam%20ASTER.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ampato",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/AmpatoSabancaya.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Antillanca",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/DonPedro%20Antillanca.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Antofalla",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Antofalla-sunset.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Arjuno-Welirang",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Arjuna.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Askja",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Island%20Askja.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Aucanquilcha",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aucanquilcha%20Volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Avachinsky",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Koryaksky%20volcano%20Petropavlovsk-Kamchatsky%20oct-2005.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Awu",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Awu%20Crater.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Barú",
+      "subtitle": "Panamá",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20baru.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Beerenberg",
+      "subtitle": "Noruega",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Beerenberg%20Jan%20Mayen.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bratan",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bratan.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Bárðarbunga",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vatnaj%C3%B6kull.jpeg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tata Sabaya",
+      "subtitle": "Bolívia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cabaray.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Caldeira das Sete Cidades",
+      "subtitle": "Portugal",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sete%20cidades%20twin%20lakes.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Caldeira de Yellowstone",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yellowstone%20River%20in%20Hayden%20Valley.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Nos Estados Unidos, é um 'supervulcão'. É por causa do calor dele que existem os gêiseres do parque.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Casablanca",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcancasablanca.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro Azul-Quizapu",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20Azul.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro Blanco",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20Blanco%20volcano%20%28AVA%20Granule%20L1B%2020000916145757%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro Colorado",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20Colorado.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro El Cóndor",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CerroElCondor6532mSeenFromEast.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro Macá",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20Maca.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro Miscanti",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chiliques%20miscanti%20puntas%20negras.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro Negro",
+      "subtitle": "Nicarágua",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20Negro%20Volcano%20Crater%20Nicaragua%20August%202011.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cerro Paniri",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20paniri%20and%20volcan%20san%20pablo%20chile%20ii%20region.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro del Azufre",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laguna%20Ca%C3%B1apa%20con%20flamencos%20Potos%C3%AD%20Bolivia.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro del León",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20del%20Leon.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cerro del Nacimiento",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Nacimientos%20del%20Cazadero.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Chachani",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chachani%20summit%20edited.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Chaitén",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaiten%20Volcano%20NASA.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cofre de Perote",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20de%20Cofre%20de%20Perote%20-%20panoramio.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Concepción",
+      "subtitle": "Nicarágua",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Moyogalpa%20Puerto.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cornos de Hattin",
+      "subtitle": "Israel",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Horns%20of%20Hattin.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cumbre Vieja",
+      "subtitle": "Espanha",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Plantation%20banana%20La%20Palma.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Descabezado Grande",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Descabezado.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "El Chichón",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20Chich%C3%B3n.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "El Totumo",
+      "subtitle": "Colômbia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20del%20totumo002.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Eldfell",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eldfell%2001.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Eldgjá",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%AD%D0%BB%D1%8C%D0%B4%D0%B3%D1%8C%D1%8F%D1%83.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Emi Koussi",
+      "subtitle": "Chade",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emi%20Koussi%20inner%20crater.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Erta Ale",
+      "subtitle": "Etiópia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ET%20Afar%20asv2018-01%20img98%20way%20to%20Ertale.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Na Etiópia, tem um lago de lava que quase nunca se apaga. Em língua afar, o nome quer dizer 'montanha que fumega'.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Fagradalsfjall",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Fagradalsfjall%20194309.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ferdinandea",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Location%20of%20Ferdinandea.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Galeras",
+      "subtitle": "Colômbia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Galeras%20%28cropped%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Galunggung",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GUNUNG%20GALUNGGUNG.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Gamalama",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ternate%2C%20Maluku%20Islands%2C%20Indonesia%202.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Golovnin",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Golovnina%20%28vulkan%29%20ISS%20cut.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Grímsvötn",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Iceland%20Grimsvoetn%201972-B.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Guallatiri",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guallatiri.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Haleakalā",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Haleakal%C4%81%2C%20Peak%20Shadow.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Hallasan",
+      "subtitle": "Coreia do Sul",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%ED%95%9C%EB%9D%BC%EC%82%B01.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Hekla",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2006-05-21-153901%20Iceland%20St%C3%B3rin%C3%BApur.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Na Islândia, já foi chamado de 'porta do inferno' na Idade Média.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Helgafell",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Helgafell%2C%20Heimaey%2C%20Islas%20Vestman%2C%20Su%C3%B0urland%2C%20Islandia%2C%202014-08-17%2C%20DD%20013.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Herðubreið",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Her%C3%B0ubrei%C3%B0-Iceland-2.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Hunga Tonga",
+      "subtitle": "Tonga",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hunga%20Tonga%20Hunga%20Ha%E2%80%99apai%20%28NGA%2C%202017%29%202.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ichinsky",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92%D1%83%D0%BB%D0%BA%D0%B0%D0%BD%20%D0%98%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%81%D0%BE%D0%BF%D0%BA%D0%B0.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ijen",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ijen%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ilamatepec",
+      "subtitle": "El Salvador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Santa%20Ana%20Volcano.USAF.C-130.1.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Atlasov",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atlasovisland.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Bagabag",
+      "subtitle": "Papua-Nova Guiné",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagabag.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Herbert",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aleuten-Herbert-Island3.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Inacessível",
+      "subtitle": "Reino Unido",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Northern%20Rockhopper%20Penguin%20on%20Inaccessible%20Island.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Kasatochi",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kasatochi%20Island%20crater%20lake%2C%20August%2014%2C%202004.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Socorro",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Socorro%20Island.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Yunaska",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yunaska%20-%20cropped.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Zavodovski",
+      "subtitle": "Reino Unido",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zavodovski%20Island%20oblique.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Zuqar",
+      "subtitle": "Iêmen",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Zuqar.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Española",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/W%20I%20Espa%C3%B1ola%200801%20%2882%29%20%2817294336651%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Floreana",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Floreana4.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Marchena",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marchena%20Island.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Pantelária",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ortofoto-piccola.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Pinzón",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Geochelone%20nigra%20duncanensis%20%28Zoo%20Praha%202011-01-16%29%204088.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Rangitoto",
+      "subtitle": "Nova Zelândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rangitoto02.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Rábida",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A1bida%20Island.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilha Santiago",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiagofromsea.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilhas Hanish",
+      "subtitle": "Iêmen",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanish.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilhas Ofu-Olosega",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ofu-OlosegaFromSpace.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Iyang-Argapura",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Iyang-Argapura.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Izalco",
+      "subtitle": "El Salvador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Green%20Izalco%20Volcano.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Iztaccíhuatl",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mujerdormida%202018%201544.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kaiserstuhl",
+      "subtitle": "Alemanha",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiki%20Kaiserstuhl.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Kanlaon",
+      "subtitle": "Filipinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kanlaon%20Volcano%20Negros%20Occidental%2C%20Philippines.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kao",
+      "subtitle": "Tonga",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tofua%20and%20Kao%20islands%2C%20Tonga%201994-10-09.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Karthala",
+      "subtitle": "Comores",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Karthala%20volcano-Comoros.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Katla",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Katla%201918.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kavachi",
+      "subtitle": "Ilhas Salomão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/May%2014%20Kavachi%20eruption.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kelimutu",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelimutu%202007-07-21.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kerintji",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Uprising-mount%20kerinci.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kilauea",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kilauea%20-%20Landsat%20mosaic.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica no Havaí e é um dos vulcões mais ativos do mundo. Sua lava às vezes escorre até o mar.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Kilimanjaro",
+      "subtitle": "Tanzânia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Kilimanjaro%2012.2006.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 É a montanha mais alta da África e um vulcão adormecido. Tem neve no topo, mesmo perto da linha do Equador.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Klyuchevskaya Sopka",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Klju%C4%8Devskaja%20za%20v%C3%BDchodu%20slunce.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kohala",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kohala%20volcano.jpeg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Korialsky",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/D0807I14-HarbourTour.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Krafla",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KraflaViti.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "La Garita",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/WheelerGACO.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "La Grande Soufrière",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guadeloupe%20114%20-%20Sommet%20de%20la%20Soufri%C3%A8re%201467m%20-%20Guadeloupe.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "La Soufrière",
+      "subtitle": "São Vicente e Granadinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soufriere.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Laki",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Laki%20fissure%20%282%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Lautaro",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Southern%20Patagonian%20Ice%20Field.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Llaima",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Llaima%20y%20Laguna%20Conguill%C3%ADo%2C%20desde%20Sierra%20Nevada.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Lonquimay",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20lonquimay.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Maderas",
+      "subtitle": "Nicarágua",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Maderas%20seen%20from%20the%20South%20by%20ET.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Maipo",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MaipoSat.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Malintzin",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Malinche%20%28volc%C3%A1n%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Mallahle",
+      "subtitle": "Etiópia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nabro%20and%20Mallahle%20Volcanoes-NASA.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Marapi",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gunung%20Marapi%20dalam%20sensasi%20Dua%20Warna%20%28cropped%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Marsili",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aeolian%20Arc.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Mauna Kea",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mauna%20Kea10.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Maunga Terevaka",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ma%CA%BBunga%20Terevaka.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Mehetia",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mehetia-osnaburg.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Merapi",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Merapi%20Not%20Just%20a%20Legend%20and%20Mythology.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Na ilha de Java, é um dos vulcões mais ativos da Indonésia. O nome quer dizer 'montanha de fogo'.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Mere Lava",
+      "subtitle": "Vanuatu",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mere%20Lava%20Landsat.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Michimahuida",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michinmahuida.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Misti",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20misti.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Momotombo",
+      "subtitle": "Nicarágua",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Momotombo.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Montanha do Pico",
+      "subtitle": "Portugal",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ilha%20do%20Pico%20vista%20da%20Faj%C3%A3%20Grande%2C%20Calheta%2C%20ilha%20de%20S%C3%A3o%20Jorge%2C%20A%C3%A7ores%2C%20Portugal.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Adams",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Adams.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Agung",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Agung%2C%20November%202017%20eruption%20-%2027%20Nov%202017%2003.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Akagi",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MountAkagi.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Apo",
+      "subtitle": "Filipinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Ring%20of%20Mt.%20Apo.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ararat",
+      "subtitle": "Turquia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/NEO%20ararat%20big.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Na Turquia, é um vulcão adormecido. Segundo a tradição, a arca de Noé teria parado ali.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Argeu",
+      "subtitle": "Turquia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Turkey.Mount%20Erciyes01.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Asahi",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/140724%20Asahi-dake%20and%20Sugatami-no-ike%20Hokkaido%20Japan01bs3.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Asama",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.Asama%20%28From%20saku%20city%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Aso",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/20140516%E9%98%BF%E8%98%87%E5%B1%B1%E5%BA%83%E5%9F%9F.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Baker",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Baker%2022101.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Balbi",
+      "subtitle": "Papua-Nova Guiné",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MtBalbiToreNASA.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Bandai",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.Bandai%2010.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Belinda",
+      "subtitle": "Reino Unido",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MtBelinda%20ASTER%2020050923.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Blackburn",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MtBlackburn-KennicottGlacier.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Bromo",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Bromo%20closeup%20on%20sunrise%202.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Na ilha de Java, a cratera fica no meio de um 'mar de areia' e é um destino turístico famoso.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Burney",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9C%D0%BE%D0%BD%D1%82%D0%B5%20%D0%91%D1%91%D1%80%D0%BD%D0%B5%D0%B9.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Monte Camarões",
+      "subtitle": "Camarões",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Le%20Char%20des%20Dieux%20-%20Fako%20Mountain%20-%20Mount%20Cameroon%20National%20Park%20-%20R%C3%A9gion%20du%20Sud-ouest.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cayley",
+      "subtitle": "Canadá",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MountCayleyPyroclasticVulcan%27sThumb.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Churchill",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MtChurchill-KlutlanGlacier.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cleveland",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MountCleveland.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Damavand",
+      "subtitle": "Irã",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/981012-Damavand-South-IMG%209861-2.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Dempo",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gunung%20dempo%20%28cropped%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Egmont",
+      "subtitle": "Nova Zelândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Taranaki%20or%20Mount%20Egmont%2C%20New%20Zealand.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Gamkonora",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gamkonora.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Garibaldi",
+      "subtitle": "Canadá",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Garibaldi%20West%20Face.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Gharat",
+      "subtitle": "Vanuatu",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Gharat%20and%20Lake%20Letas.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Gutanassar",
+      "subtitle": "Armênia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gutanasar.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Hasan",
+      "subtitle": "Turquia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulkan%20Hasan%20Bagi.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Hibok-Hibok",
+      "subtitle": "Filipinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Black%20Beach%20in%20Camiguin.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Hood",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Hood%20reflected%20in%20Mirror%20Lake%2C%20Oregon.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Hudson",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cerro%20hudson.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Iwate",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt.%20Iwate%20and%20Morioka.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kazbek",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mkinvarcveri.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kelut",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelud%20eruption%202014%20ash%20in%20Yogyakarta.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Klabat",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gunung%20Klabat.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Kujū",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kuju-san.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Lawu",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lawu.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Liamuiga",
+      "subtitle": "São Cristóvão e Névis",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS022-E-39042%20-%20View%20of%20the%20Lesser%20Antilles.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Manengouba",
+      "subtitle": "Camarões",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Manengouba%202.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Nantai",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20nantai%20and%20lake%20chuzenji.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Nyamuragira",
+      "subtitle": "República Democrática do Congo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nyamulagira%20volcano%20%2820439939664%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Nyiragongo",
+      "subtitle": "República Democrática do Congo",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lava%20Lake%20Nyiragongo%202.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica na República Democrática do Congo e tem um dos maiores lagos de lava do mundo.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Okmok",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/OkmokCaldera.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ontake",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiso%20Ontake.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Osore",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mt%20osore-beach.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Papandayan",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Indonesia%20-%20papandayan%205.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Pelée",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/La%20Pel%C3%A9e%20vue%20du%20Carbet.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica na ilha da Martinica. A erupção de 1902 destruiu a cidade de Saint-Pierre.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Pissis",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Monte%20Pissis.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Rainier",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Rainier%205917s.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Redoubt",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MountRedoubt.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ross",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mont%20Ross%20-%20Archipel%20des%20Kerguelen.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ruapehu",
+      "subtitle": "Nova Zelândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/00%201100%20Ruapehu%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Saint Catherine",
+      "subtitle": "Granada",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Saint%20Catherine%20Summit.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Salak",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Salak.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Semeru",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Semeru.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Shasta",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/North%20face%20of%20Mount%20Shasta%20at%20sunset-2175.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Shishaldin",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shishaldin%20Isanotski%20And%20Roundtop%20Volcanoes%20In%20The%20Aleutian%20Islands%2C%20Alaska.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sinabung",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sinabung.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Spurr",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Spurr.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sumbing",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20sumbing.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sundoro",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sundoro.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Suribachi",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Iwo%20Jima%20Suribachi%20DN-SD-03-11845.JPEG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Süphan",
+      "subtitle": "Turquia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Suphan%2001.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tajumulco",
+      "subtitle": "Guatemala",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tajumulco%20volcano%2001.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tambora",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Caldera%20Mt%20Tambora%20Sumbawa%20Indonesia.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 A erupção de 1815 foi a maior já registrada na história. No ano seguinte, o verão quase não veio em várias partes do mundo.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Tendureque",
+      "subtitle": "Turquia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Structure%20Claimed%20to%20be%20the%20Noah%27s%20Ark%20near%20the%20Mount%20Ararat%20in%20Turkey.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Unzen",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Unzen%20pyroclastic%20and%20lahar%20deposits.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Usu",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/130922%20Mount%20Usu%20Sobetsu%20Hokkaido%20Japan09bs5.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Vsevidof",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/MountVsevidof.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Yasur",
+      "subtitle": "Vanuatu",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Yasur%20eruption%202006%2C%20Tanna%20Island%2C%20Vanuatu%2C%20VAN%200516.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Yōtei",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yotei-zan-from-hirafu.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cantal",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/View%20on%20Puy%20Griou.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Morne Diablotins",
+      "subtitle": "Dominica",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Morne%20Diablotins.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Scenery",
+      "subtitle": "Países Baixos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Saba%20with%20cloud%20cover.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Myōjin-shō",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Myojin-sho.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Nevado Coropuna",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coropuna%20Volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Nevado Mismi",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevado%20Mismi.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Nevado Sajama",
+      "subtitle": "Bolívia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevado%20Sajama.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Nevado de Toluca",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vista%20del%20Nevado%20de%20Toluca.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Nevado del Ruiz",
+      "subtitle": "Colômbia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevado%20del%20Ruiz%201985.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Novarupta",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Novarupta.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Osorno",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Petrohu%C3%A9%2C%202019%20%2810%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Pacaya",
+      "subtitle": "Guatemala",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pacaya%20erupting%20in%201976.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Palpana",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ollag%C3%BCe%20Summit%28Jan2012%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Paricutín",
+      "subtitle": "México",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paricut%C3%ADn%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 No México, nasceu em 1943 no meio de uma plantação de milho e cresceu em poucos meses.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Pichu Pichu",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pichu-pichu.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pico Basilé",
+      "subtitle": "Guiné Equatorial",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pico%20Basil%C3%A9.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pico Lassen",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lassen%20Peak%20in%20June%202020.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pico Mascarin",
+      "subtitle": "África do Sul",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marion%20Island%2C%20South%20Africa%2C%20EO-1%20ALI%20satellite%20image%2C%205%20May%202009.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pico Mawson",
+      "subtitle": "Austrália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Heard.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pico de São Tomé",
+      "subtitle": "São Tomé e Príncipe",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Otok%20sv.%20Tome%20-E-8383.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pico do Fogo",
+      "subtitle": "Cabo Verde",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pico-94-117-13.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Em Cabo Verde, forma sozinho a ilha do Fogo. A erupção de 2014 destruiu aldeias dentro da cratera.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Pinatubo",
+      "subtitle": "Filipinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pinatubo%20Crater%20Lake%20%28052005%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 A erupção de 1991, nas Filipinas, foi uma das maiores do século XX e esfriou um pouco o clima da Terra por um tempo.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Pirâmide de Ball",
+      "subtitle": "Austrália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balls%20Pyramid%2C%20Lord%20Howe%20Marine%20Park%201008.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Piton de la Fournaise",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Piton%20de%20La%20Fournaise%20-%20Paysage%20de%20l%27%C3%AEle%20de%20La%20R%C3%A9union.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Piton des Neiges",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Piton%20des%20Neiges1.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Poike",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulkaneosterinsel.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Pular",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pular%20Volcano%20Chile%20015b.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Puy de Dôme",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20image%20of%20Puy%20de%20D%C3%B4me%20%28view%20from%20the%20west%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Puy de Sancy",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Puy%20de%20Sancy%202016-08-23%20n18.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Rano Kau",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vulc%C3%A3o%20Rano%20Kau-1%20%2853607874624%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Rano Raraku",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rano-Raraku-from-South.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Raung",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Raung.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Reventador",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Reventador%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Rinjani",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gunung%20Rinjani%20dari%20Jalur%20Sembalun.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Sakurajima",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kagoshima%20and%20Sakurajima.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 No Japão, já foi uma ilha, mas a lava de 1914 a ligou à terra firme. Solta cinzas com frequência.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "San Pedro (Atitlán)",
+      "subtitle": "Guatemala",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atitlan-Volcan-San-Pedro.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sangeang Api",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Indonesia%20-%20Sangeang%20Api.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Santa María",
+      "subtitle": "Guatemala",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Santiaguito%20from%20Santamaria.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Sarychev",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Matua.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Shiveluch",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Shiveluch.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Sierra Negra",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sierra%20Negra%20Galapagos.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Slamet",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gunung%20Slamet%20dari%20Kr%20Salam.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Sneffels",
+      "subtitle": "Islândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sn%C3%A6fellsj%C3%B6kull%20in%20the%20Morning%20%287622876302%29%20%28cropped%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sollipulli",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nevados%20de%20Sollipulli.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sotará",
+      "subtitle": "Colômbia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Vocan%20sotara.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Soufrière Hills",
+      "subtitle": "Reino Unido",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soufriere%20Hills.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ilha Saint-Paul",
+      "subtitle": "França",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2020-11%20Saint-Paul%20Island%2003.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Taal",
+      "subtitle": "Filipinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taal%20Volcano%20aerial%202013.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tacora",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tacora.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tanaga",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tanaga2003.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Teide",
+      "subtitle": "Espanha",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Teide%20von%20Nordosten%20%28Zuschnitt%202%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica na ilha de Tenerife, nas Ilhas Canárias, e é o ponto mais alto da Espanha.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Telica",
+      "subtitle": "Nicarágua",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Telica.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Teneguía",
+      "subtitle": "Espanha",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenegu%C3%ADa%2C%20Geograf%C3%ADa%20de%20Fuentecaliente%2C%20La%20Palma%2C%20Espa%C3%B1a%2C%202015.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tongariro",
+      "subtitle": "Nova Zelândia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tongariro%20from%20the%20air.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Toussidé",
+      "subtitle": "Chade",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chad%20Tousside.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tunupa",
+      "subtitle": "Bolívia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Coquesa%20Tunupa%202013.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tupungato",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/2019-10-31%2013-49-02%20Tupungato.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tutupaca",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tutupaca2.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tyatya",
+      "subtitle": "Rússia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/KunashirISS005-E-9401.PNG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Uturuncu",
+      "subtitle": "Bolívia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Uturuncu.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Valle Grande",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Valle%20Caldera%2C%20New%20Mexico.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "San Cristóbal",
+      "subtitle": "Nicarágua",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/VolcanSanCristobal1.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Vulcano",
+      "subtitle": "Itália",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Aerial%20image%20of%20Vulcano%20%28view%20from%20the%20east%29.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Antisana",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Antisana.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Atacazo",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Atacazo%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Carihuairazo",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Carihuairazo1996.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cayambe",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan%20Cayambe.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Chimborazo",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Chimborazo%20desde%20Riobamba.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 No Equador, é o ponto da superfície da Terra mais distante do centro do planeta.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Corazón",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Coraz%C3%B3n%2C%20Pichincha.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cotacachi",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cotacachi%20Ecuador736.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "El Altar",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20El%20Altar%20-%20Riobamba%20Ecuador.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Illiniza",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Illiniza%20Route-a%202012.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Imbabura",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Otavalo%20Imbabura%20nina%20urkuwan.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Irazú",
+      "subtitle": "Costa Rica",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Irazu%20Volcano.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kaimondake",
+      "subtitle": "Japão",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaimondake%202005%203%2019.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Lascar",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lascar%202.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Makushin",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Unalaska%200.02.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Mayon",
+      "subtitle": "Filipinas",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mayon%20Volcano%20as%20of%20March%202020.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Nas Filipinas, é famoso pelo formato de cone quase perfeito.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Pichincha",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rucu%20Pichincha%20and%20Trail.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Poás",
+      "subtitle": "Costa Rica",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Poas%20crater.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Puyehue",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Puyehue%20Lake%20with%20Puyehue%20volcano%20in%20the%20background.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Rincón de la Vieja",
+      "subtitle": "Costa Rica",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Guanacaste%20National%20Park.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Rumiñahui",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rumi%C3%B1ahui%20volcano%20Limpiopungo%20Lagoon%20ec.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "San Pedro (Antofagasta)",
+      "subtitle": "Chile",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/San%20Pedro%20volcano%2C%20Antofagasta%2C%20Chile.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sangay",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volcan-Sangay-Ecuador.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tenorio",
+      "subtitle": "Costa Rica",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tenorio%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tungurahua",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Tungurahua%20Riobamba%20-%20Ecuador.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Turrialba",
+      "subtitle": "Costa Rica",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Turrialba%20Volcano%20cone%20Sept%202005%20.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Walther Penck",
+      "subtitle": "Argentina",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cazadero.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Fuego",
+      "subtitle": "Guatemala",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20de%20Fuego%20and%20Acatenango.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "note": "💡 Fica na Guatemala e solta pequenas erupções com frequência. O nome significa 'fogo' em espanhol.",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Santa Margarida",
+      "subtitle": "Espanha",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A0%20de%20Santa%20Margarida.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Capelinhos",
+      "subtitle": "Portugal",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CapelinhosFaialAzores1.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cone White Chuck",
+      "subtitle": "Estados Unidos",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/White%20Chuck%20cinder%20cone.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Wolf",
+      "subtitle": "Equador",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wolf%20volcano.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Wurlali",
+      "subtitle": "Indonésia",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Wurlali.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Yucamane",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Yucamane5.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Ubinas",
+      "subtitle": "Peru",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Volc%C3%A1n%20Ubinas%20y%20Laguna%20de%20Salinas%2C%20Arequipa%2C%20Per%C3%BA%2C%202015-08-02%2C%20DD%2048.JPG?width=640",
+      "credit": "Foto: Wikimedia Commons",
+      "difficulty": "media"
+    },
+    {
+      "title": "Água de Pau",
+      "subtitle": "Portugal",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoa%20do%20Fogo.jpg?width=640",
+      "credit": "Foto: Wikimedia Commons",
       "difficulty": "dificil"
     }
   ]

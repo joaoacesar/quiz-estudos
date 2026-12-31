@@ -30,3 +30,8 @@ Ajuste em config.js ou, por tema, com "maxPoints", "minPoints" e "timeLimit" no 
 ## Dificuldade
 Cada pergunta tem "difficulty": "facil", "media" ou "dificil". Ao escolher um tema, o jogador escolhe o nível e só recebe perguntas dele. Temas sem esse campo pulam o menu (nível "geral").
 O ranking guarda o nível de cada pontuação e pode ser filtrado por nível. Se você já criou a tabela no Supabase, rode tools/supabase_add_difficulty.sql.
+
+## Modo estudo
+Cada tema pode ter uma lista "cards" no JSON, usada na tela "Estudar antes de jogar":
+{ "title": "Fuji", "subtitle": "Japão", "image": "URL", "note": "💡 curiosidade (opcional)", "difficulty": "facil" }
+O jogador vê foto, nome, país e curiosidade, pode esconder a resposta para testar a memória e embaralhar os cartões. Temas sem "cards" não mostram o botão.

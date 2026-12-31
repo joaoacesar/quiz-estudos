@@ -2367,5 +2367,1189 @@
       "answer": 1,
       "difficulty": "dificil"
     }
+  ],
+  "cards": [
+    {
+      "title": "Argélia",
+      "image": "https://flagcdn.com/w320/dz.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Angola",
+      "image": "https://flagcdn.com/w320/ao.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Benin",
+      "image": "https://flagcdn.com/w320/bj.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Botsuana",
+      "image": "https://flagcdn.com/w320/bw.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Burkina Faso",
+      "image": "https://flagcdn.com/w320/bf.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Burundi",
+      "image": "https://flagcdn.com/w320/bi.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Cabo Verde",
+      "image": "https://flagcdn.com/w320/cv.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Camarões",
+      "image": "https://flagcdn.com/w320/cm.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "República Centro-Africana",
+      "image": "https://flagcdn.com/w320/cf.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Chade",
+      "image": "https://flagcdn.com/w320/td.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Comores",
+      "image": "https://flagcdn.com/w320/km.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "República do Congo",
+      "image": "https://flagcdn.com/w320/cg.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "República Democrática do Congo",
+      "image": "https://flagcdn.com/w320/cd.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Costa do Marfim",
+      "image": "https://flagcdn.com/w320/ci.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Djibuti",
+      "image": "https://flagcdn.com/w320/dj.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Egito",
+      "image": "https://flagcdn.com/w320/eg.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Guiné Equatorial",
+      "image": "https://flagcdn.com/w320/gq.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Eritreia",
+      "image": "https://flagcdn.com/w320/er.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Essuatíni",
+      "image": "https://flagcdn.com/w320/sz.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Etiópia",
+      "image": "https://flagcdn.com/w320/et.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Gabão",
+      "image": "https://flagcdn.com/w320/ga.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Gâmbia",
+      "image": "https://flagcdn.com/w320/gm.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Gana",
+      "image": "https://flagcdn.com/w320/gh.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Guiné",
+      "image": "https://flagcdn.com/w320/gn.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Guiné-Bissau",
+      "image": "https://flagcdn.com/w320/gw.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Quênia",
+      "image": "https://flagcdn.com/w320/ke.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Lesoto",
+      "image": "https://flagcdn.com/w320/ls.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Libéria",
+      "image": "https://flagcdn.com/w320/lr.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Líbia",
+      "image": "https://flagcdn.com/w320/ly.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Madagascar",
+      "image": "https://flagcdn.com/w320/mg.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Malawi",
+      "image": "https://flagcdn.com/w320/mw.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Mali",
+      "image": "https://flagcdn.com/w320/ml.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Mauritânia",
+      "image": "https://flagcdn.com/w320/mr.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Maurício",
+      "image": "https://flagcdn.com/w320/mu.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Marrocos",
+      "image": "https://flagcdn.com/w320/ma.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Moçambique",
+      "image": "https://flagcdn.com/w320/mz.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Namíbia",
+      "image": "https://flagcdn.com/w320/na.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Níger",
+      "image": "https://flagcdn.com/w320/ne.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Nigéria",
+      "image": "https://flagcdn.com/w320/ng.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Ruanda",
+      "image": "https://flagcdn.com/w320/rw.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "São Tomé e Príncipe",
+      "image": "https://flagcdn.com/w320/st.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Senegal",
+      "image": "https://flagcdn.com/w320/sn.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Seicheles",
+      "image": "https://flagcdn.com/w320/sc.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Serra Leoa",
+      "image": "https://flagcdn.com/w320/sl.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Somália",
+      "image": "https://flagcdn.com/w320/so.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "África do Sul",
+      "image": "https://flagcdn.com/w320/za.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Sudão do Sul",
+      "image": "https://flagcdn.com/w320/ss.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Sudão",
+      "image": "https://flagcdn.com/w320/sd.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tanzânia",
+      "image": "https://flagcdn.com/w320/tz.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Togo",
+      "image": "https://flagcdn.com/w320/tg.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tunísia",
+      "image": "https://flagcdn.com/w320/tn.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Uganda",
+      "image": "https://flagcdn.com/w320/ug.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Zâmbia",
+      "image": "https://flagcdn.com/w320/zm.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Zimbábue",
+      "image": "https://flagcdn.com/w320/zw.png",
+      "note": "🌍 Continente: África",
+      "difficulty": "media"
+    },
+    {
+      "title": "Albânia",
+      "image": "https://flagcdn.com/w320/al.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Andorra",
+      "image": "https://flagcdn.com/w320/ad.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Áustria",
+      "image": "https://flagcdn.com/w320/at.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bielorrússia",
+      "image": "https://flagcdn.com/w320/by.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bélgica",
+      "image": "https://flagcdn.com/w320/be.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bósnia e Herzegovina",
+      "image": "https://flagcdn.com/w320/ba.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bulgária",
+      "image": "https://flagcdn.com/w320/bg.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Croácia",
+      "image": "https://flagcdn.com/w320/hr.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Chipre",
+      "image": "https://flagcdn.com/w320/cy.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tchéquia",
+      "image": "https://flagcdn.com/w320/cz.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Dinamarca",
+      "image": "https://flagcdn.com/w320/dk.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Estônia",
+      "image": "https://flagcdn.com/w320/ee.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Finlândia",
+      "image": "https://flagcdn.com/w320/fi.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "França",
+      "image": "https://flagcdn.com/w320/fr.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Alemanha",
+      "image": "https://flagcdn.com/w320/de.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Grécia",
+      "image": "https://flagcdn.com/w320/gr.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Hungria",
+      "image": "https://flagcdn.com/w320/hu.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Islândia",
+      "image": "https://flagcdn.com/w320/is.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Irlanda",
+      "image": "https://flagcdn.com/w320/ie.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Itália",
+      "image": "https://flagcdn.com/w320/it.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Kosovo",
+      "image": "https://flagcdn.com/w320/xk.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Letônia",
+      "image": "https://flagcdn.com/w320/lv.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Liechtenstein",
+      "image": "https://flagcdn.com/w320/li.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Lituânia",
+      "image": "https://flagcdn.com/w320/lt.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Luxemburgo",
+      "image": "https://flagcdn.com/w320/lu.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Malta",
+      "image": "https://flagcdn.com/w320/mt.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Moldávia",
+      "image": "https://flagcdn.com/w320/md.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Mônaco",
+      "image": "https://flagcdn.com/w320/mc.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Montenegro",
+      "image": "https://flagcdn.com/w320/me.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Países Baixos",
+      "image": "https://flagcdn.com/w320/nl.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Macedônia do Norte",
+      "image": "https://flagcdn.com/w320/mk.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Noruega",
+      "image": "https://flagcdn.com/w320/no.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Polônia",
+      "image": "https://flagcdn.com/w320/pl.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Portugal",
+      "image": "https://flagcdn.com/w320/pt.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Romênia",
+      "image": "https://flagcdn.com/w320/ro.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Rússia",
+      "image": "https://flagcdn.com/w320/ru.png",
+      "note": "🌍 Continente: Europa e Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "San Marino",
+      "image": "https://flagcdn.com/w320/sm.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Sérvia",
+      "image": "https://flagcdn.com/w320/rs.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Eslováquia",
+      "image": "https://flagcdn.com/w320/sk.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Eslovênia",
+      "image": "https://flagcdn.com/w320/si.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Espanha",
+      "image": "https://flagcdn.com/w320/es.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Suécia",
+      "image": "https://flagcdn.com/w320/se.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Suíça",
+      "image": "https://flagcdn.com/w320/ch.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Ucrânia",
+      "image": "https://flagcdn.com/w320/ua.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Reino Unido",
+      "image": "https://flagcdn.com/w320/gb.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Vaticano",
+      "image": "https://flagcdn.com/w320/va.png",
+      "note": "🌍 Continente: Europa",
+      "difficulty": "media"
+    },
+    {
+      "title": "Afeganistão",
+      "image": "https://flagcdn.com/w320/af.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Armênia",
+      "image": "https://flagcdn.com/w320/am.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Azerbaijão",
+      "image": "https://flagcdn.com/w320/az.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bahrein",
+      "image": "https://flagcdn.com/w320/bh.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Bangladesh",
+      "image": "https://flagcdn.com/w320/bd.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Butão",
+      "image": "https://flagcdn.com/w320/bt.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Brunei",
+      "image": "https://flagcdn.com/w320/bn.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Camboja",
+      "image": "https://flagcdn.com/w320/kh.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "China",
+      "image": "https://flagcdn.com/w320/cn.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Geórgia",
+      "image": "https://flagcdn.com/w320/ge.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Índia",
+      "image": "https://flagcdn.com/w320/in.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Indonésia",
+      "image": "https://flagcdn.com/w320/id.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Irã",
+      "image": "https://flagcdn.com/w320/ir.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Iraque",
+      "image": "https://flagcdn.com/w320/iq.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Israel",
+      "image": "https://flagcdn.com/w320/il.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Japão",
+      "image": "https://flagcdn.com/w320/jp.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Jordânia",
+      "image": "https://flagcdn.com/w320/jo.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cazaquistão",
+      "image": "https://flagcdn.com/w320/kz.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Kuwait",
+      "image": "https://flagcdn.com/w320/kw.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Quirguistão",
+      "image": "https://flagcdn.com/w320/kg.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Laos",
+      "image": "https://flagcdn.com/w320/la.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Líbano",
+      "image": "https://flagcdn.com/w320/lb.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Malásia",
+      "image": "https://flagcdn.com/w320/my.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Maldivas",
+      "image": "https://flagcdn.com/w320/mv.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Mongólia",
+      "image": "https://flagcdn.com/w320/mn.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Mianmar",
+      "image": "https://flagcdn.com/w320/mm.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Nepal",
+      "image": "https://flagcdn.com/w320/np.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Coreia do Norte",
+      "image": "https://flagcdn.com/w320/kp.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Omã",
+      "image": "https://flagcdn.com/w320/om.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Paquistão",
+      "image": "https://flagcdn.com/w320/pk.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Palestina",
+      "image": "https://flagcdn.com/w320/ps.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Filipinas",
+      "image": "https://flagcdn.com/w320/ph.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Catar",
+      "image": "https://flagcdn.com/w320/qa.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Arábia Saudita",
+      "image": "https://flagcdn.com/w320/sa.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Singapura",
+      "image": "https://flagcdn.com/w320/sg.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Coreia do Sul",
+      "image": "https://flagcdn.com/w320/kr.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Sri Lanka",
+      "image": "https://flagcdn.com/w320/lk.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Síria",
+      "image": "https://flagcdn.com/w320/sy.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Taiwan",
+      "image": "https://flagcdn.com/w320/tw.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Tadjiquistão",
+      "image": "https://flagcdn.com/w320/tj.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tailândia",
+      "image": "https://flagcdn.com/w320/th.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Timor-Leste",
+      "image": "https://flagcdn.com/w320/tl.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Turquia",
+      "image": "https://flagcdn.com/w320/tr.png",
+      "note": "🌍 Continente: Ásia e Europa",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Turcomenistão",
+      "image": "https://flagcdn.com/w320/tm.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Emirados Árabes Unidos",
+      "image": "https://flagcdn.com/w320/ae.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Uzbequistão",
+      "image": "https://flagcdn.com/w320/uz.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Vietnã",
+      "image": "https://flagcdn.com/w320/vn.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Iêmen",
+      "image": "https://flagcdn.com/w320/ye.png",
+      "note": "🌍 Continente: Ásia",
+      "difficulty": "media"
+    },
+    {
+      "title": "Antígua e Barbuda",
+      "image": "https://flagcdn.com/w320/ag.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Argentina",
+      "image": "https://flagcdn.com/w320/ar.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Bahamas",
+      "image": "https://flagcdn.com/w320/bs.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Barbados",
+      "image": "https://flagcdn.com/w320/bb.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Belize",
+      "image": "https://flagcdn.com/w320/bz.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Bolívia",
+      "image": "https://flagcdn.com/w320/bo.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Brasil",
+      "image": "https://flagcdn.com/w320/br.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Canadá",
+      "image": "https://flagcdn.com/w320/ca.png",
+      "note": "🌍 Continente: América do Norte",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Chile",
+      "image": "https://flagcdn.com/w320/cl.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Colômbia",
+      "image": "https://flagcdn.com/w320/co.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Costa Rica",
+      "image": "https://flagcdn.com/w320/cr.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Cuba",
+      "image": "https://flagcdn.com/w320/cu.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Dominica",
+      "image": "https://flagcdn.com/w320/dm.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "República Dominicana",
+      "image": "https://flagcdn.com/w320/do.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Equador",
+      "image": "https://flagcdn.com/w320/ec.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "media"
+    },
+    {
+      "title": "El Salvador",
+      "image": "https://flagcdn.com/w320/sv.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Granada",
+      "image": "https://flagcdn.com/w320/gd.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Guatemala",
+      "image": "https://flagcdn.com/w320/gt.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Guiana",
+      "image": "https://flagcdn.com/w320/gy.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "media"
+    },
+    {
+      "title": "Haiti",
+      "image": "https://flagcdn.com/w320/ht.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Honduras",
+      "image": "https://flagcdn.com/w320/hn.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Jamaica",
+      "image": "https://flagcdn.com/w320/jm.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "México",
+      "image": "https://flagcdn.com/w320/mx.png",
+      "note": "🌍 Continente: América do Norte",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Nicarágua",
+      "image": "https://flagcdn.com/w320/ni.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Panamá",
+      "image": "https://flagcdn.com/w320/pa.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Paraguai",
+      "image": "https://flagcdn.com/w320/py.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Peru",
+      "image": "https://flagcdn.com/w320/pe.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "São Cristóvão e Névis",
+      "image": "https://flagcdn.com/w320/kn.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Santa Lúcia",
+      "image": "https://flagcdn.com/w320/lc.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "São Vicente e Granadinas",
+      "image": "https://flagcdn.com/w320/vc.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Suriname",
+      "image": "https://flagcdn.com/w320/sr.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "media"
+    },
+    {
+      "title": "Trinidad e Tobago",
+      "image": "https://flagcdn.com/w320/tt.png",
+      "note": "🌍 Continente: América Central e Caribe",
+      "difficulty": "media"
+    },
+    {
+      "title": "Estados Unidos",
+      "image": "https://flagcdn.com/w320/us.png",
+      "note": "🌍 Continente: América do Norte",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Uruguai",
+      "image": "https://flagcdn.com/w320/uy.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Venezuela",
+      "image": "https://flagcdn.com/w320/ve.png",
+      "note": "🌍 Continente: América do Sul",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Austrália",
+      "image": "https://flagcdn.com/w320/au.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Fiji",
+      "image": "https://flagcdn.com/w320/fj.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Kiribati",
+      "image": "https://flagcdn.com/w320/ki.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilhas Marshall",
+      "image": "https://flagcdn.com/w320/mh.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Micronésia",
+      "image": "https://flagcdn.com/w320/fm.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Nauru",
+      "image": "https://flagcdn.com/w320/nr.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Nova Zelândia",
+      "image": "https://flagcdn.com/w320/nz.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "facil"
+    },
+    {
+      "title": "Palau",
+      "image": "https://flagcdn.com/w320/pw.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Papua-Nova Guiné",
+      "image": "https://flagcdn.com/w320/pg.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Samoa",
+      "image": "https://flagcdn.com/w320/ws.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Ilhas Salomão",
+      "image": "https://flagcdn.com/w320/sb.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tonga",
+      "image": "https://flagcdn.com/w320/to.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Tuvalu",
+      "image": "https://flagcdn.com/w320/tv.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    },
+    {
+      "title": "Vanuatu",
+      "image": "https://flagcdn.com/w320/vu.png",
+      "note": "🌍 Continente: Oceania",
+      "difficulty": "dificil"
+    }
   ]
 }

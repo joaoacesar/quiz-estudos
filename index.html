@@ -69,6 +69,29 @@ tr.me{background:#fff6d6;font-weight:700}
   <h1 id="lvTitle"></h1>
   <p class="center">Escolha a dificuldade</p>
   <div class="grid" id="lvGrid"></div>
+  <p class="center"><button class="btn" id="studyBtn">📖 Estudar antes de jogar</button></p>
+</section>
+
+<section id="study" class="hide">
+  <div class="top"><button class="btn ghost" id="stBack">⬅ Níveis</button><b id="stProg"></b></div>
+  <h1 id="stTitle0"></h1>
+  <div class="tabs" id="stTabs"></div>
+  <div class="tabs">
+    <label class="tab"><input type="checkbox" id="stHide"> 🙈 Esconder a resposta</label>
+    <button class="tab" id="stShuffle">🔀 Embaralhar</button>
+  </div>
+  <div class="q">
+    <img id="stImg" class="hide" alt="">
+    <div id="stCr" class="hide note" style="margin:-8px 0 12px"></div>
+    <div id="stAns">
+      <h2 id="stName"></h2>
+      <p id="stSub" style="font-size:1.2rem;margin:6px 0"></p>
+      <p id="stNote" style="margin:10px 0 0"></p>
+    </div>
+    <button class="btn ghost hide" id="stReveal">👀 Mostrar resposta</button>
+  </div>
+  <p class="center"><button class="btn ghost" id="stPrev">⬅ Anterior</button> <button class="btn" id="stNext">Próximo ➡</button></p>
+  <p class="center"><button class="btn" id="stPlay">▶ Jogar este nível</button></p>
 </section>
 
 <section id="quiz" class="hide">
@@ -121,7 +144,7 @@ const LEVELS={facil:{label:"Fácil",emoji:"🟢"},media:{label:"Média",emoji:"�
 const LEVEL_ORDER=["facil","media","dificil"];
 const lvName=l=>(LEVELS[l]?LEVELS[l].emoji+" "+LEVELS[l].label:l);
 const fmt=n=>Number(n).toLocaleString("pt-BR");
-const show=id=>["home","levels","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
+const show=id=>["home","levels","study","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const bestKey=(t,l)=>"best_"+t+"_"+l;
 let topics=[],topic,level,data,list,idx,score,correct,cur,t0,timer,answered,P;
@@ -212,8 +235,51 @@ async function chooseTopic(t){
     b.querySelector("small").textContent=n+" perguntas · "+(best?"Melhor: "+fmt(best)+" pts":"Ainda não jogou");
     b.onclick=()=>start(l);g.appendChild(b);
   });
+  $("studyBtn").classList.toggle("hide",!(data.cards&&data.cards.length));
   show("levels");
 }
+
+/* ---------- Estudo ---------- */
+let stLevel="",stCards=[],stIdx=0;
+function openStudy(){
+  $("stTitle0").textContent="📖 "+(topic.emoji||"")+" "+topic.title;
+  const lv=levelsOf({questions:data.cards});
+  stLevel=lv[0]||"";
+  stBuild();show("study");
+}
+function stBuild(keep){
+  const lv=levelsOf({questions:data.cards}),tabs=$("stTabs");tabs.innerHTML="";
+  [["","Todos"],...lv.map(l=>[l,lvName(l)])].forEach(([l,txt])=>{
+    const b=document.createElement("button");b.className="tab"+(l===stLevel?" on":"");b.textContent=txt;
+    b.onclick=()=>{stLevel=l;stBuild()};tabs.appendChild(b);
+  });
+  stCards=data.cards.filter(c=>!stLevel||c.difficulty===stLevel);
+  if(!keep)stIdx=0;
+  $("stPlay").classList.toggle("hide",!stLevel);
+  $("stPlay").textContent="▶ Jogar nível "+(LEVELS[stLevel]?LEVELS[stLevel].label:"");
+  stRender();
+}
+function stRender(){
+  if(!stCards.length)return;
+  const c=stCards[stIdx];
+  $("stProg").textContent=(stIdx+1)+" / "+stCards.length;
+  const im=$("stImg");im.onerror=()=>im.classList.add("hide");
+  if(c.image){im.src=c.image;im.classList.remove("hide")}else im.classList.add("hide");
+  $("stCr").textContent=c.credit||"";$("stCr").classList.toggle("hide",!(c.image&&c.credit));
+  $("stName").textContent=c.title;
+  $("stSub").textContent=c.subtitle?"📍 "+c.subtitle:"";
+  $("stNote").textContent=c.note||"";
+  const hide=$("stHide").checked;
+  $("stAns").classList.toggle("hide",hide);$("stReveal").classList.toggle("hide",!hide);
+}
+$("studyBtn").onclick=openStudy;
+$("stBack").onclick=()=>show("levels");
+$("stHide").onchange=stRender;
+$("stReveal").onclick=()=>{$("stAns").classList.remove("hide");$("stReveal").classList.add("hide")};
+$("stNext").onclick=()=>{if(stCards.length){stIdx=(stIdx+1)%stCards.length;stRender()}};
+$("stPrev").onclick=()=>{if(stCards.length){stIdx=(stIdx-1+stCards.length)%stCards.length;stRender()}};
+$("stShuffle").onclick=()=>{data.cards=shuffle(data.cards);stBuild()};
+$("stPlay").onclick=()=>start(stLevel);
 
 /* ---------- Quiz ---------- */
 function pick(pool,n){
