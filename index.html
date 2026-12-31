@@ -13,6 +13,7 @@ h1{text-align:center;margin:10px 0 20px}
 .card:hover{transform:scale(1.04)}
 .card .e{font-size:3.5rem;display:block}
 .card small{display:block;margin-top:6px;color:#667}
+.card.facil{border-bottom:8px solid var(--ok)}.card.media{border-bottom:8px solid var(--warn)}.card.dificil{border-bottom:8px solid var(--bad)}
 .bar{height:10px;background:#cfe0ff;border-radius:6px;overflow:hidden;margin:10px 0}
 .bar>div{height:100%;background:var(--pri);width:0;transition:width .3s}
 .tbar{height:14px;background:#e3e9f5;border-radius:8px;overflow:hidden;margin:4px 0 12px}
@@ -44,6 +45,7 @@ tr.me{background:#fff6d6;font-weight:700}
 .tab{padding:8px 14px;border-radius:20px;border:2px solid var(--pri);background:#fff;color:var(--pri);cursor:pointer}
 .tab.on{background:var(--pri);color:#fff}
 .note{font-size:.85rem;color:#778}
+.badge{background:#e8eeff;border-radius:12px;padding:2px 10px;font-size:.9rem}
 </style></head>
 <body><main>
 <section id="home">
@@ -53,8 +55,16 @@ tr.me{background:#fff6d6;font-weight:700}
   <p class="center" id="err"></p>
 </section>
 
+<section id="levels" class="hide">
+  <div class="top"><button class="btn ghost" id="lvBack">⬅ Temas</button><span></span></div>
+  <h1 id="lvTitle"></h1>
+  <p class="center">Escolha a dificuldade</p>
+  <div class="grid" id="lvGrid"></div>
+</section>
+
 <section id="quiz" class="hide">
-  <div class="top"><button class="btn ghost" id="back">⬅ Temas</button><b id="prog"></b><b class="pts" id="total">0 pts</b></div>
+  <div class="top"><button class="btn ghost" id="back">⬅ Sair</button><b id="prog"></b><b class="pts" id="total">0 pts</b></div>
+  <div class="center"><span class="badge" id="lvBadge"></span></div>
   <div class="bar"><div id="barin"></div></div>
   <div class="q">
     <div class="top"><span>⏱ <b id="secs"></b>s</span><span class="pts" id="live"></span></div>
@@ -87,6 +97,7 @@ tr.me{background:#fff6d6;font-weight:700}
 <section id="board" class="hide">
   <h1>🏆 Ranking</h1>
   <div class="tabs" id="tabs"></div>
+  <div class="tabs" id="ltabs"></div>
   <div class="box" id="boardList"></div>
   <p class="center"><button class="btn ghost" id="home3">🏠 Temas</button></p>
 </section>
@@ -97,21 +108,30 @@ const $=id=>document.getElementById(id);
 const CFG=Object.assign({maxPoints:1000,minPoints:100,timeLimit:20,leaderboardSize:10,supabase:{}},window.QUIZ_CONFIG||{});
 const SB=CFG.supabase&&CFG.supabase.url&&CFG.supabase.anonKey?CFG.supabase:null;
 if(SB)SB.url=SB.url.trim().replace(/\/+$/,"").replace(/\/rest\/v1$/,"");
+const LEVELS={facil:{label:"Fácil",emoji:"🟢"},media:{label:"Média",emoji:"🟡"},dificil:{label:"Difícil",emoji:"🔴"},geral:{label:"Geral",emoji:"⭐"}};
+const LEVEL_ORDER=["facil","media","dificil"];
+const lvName=l=>(LEVELS[l]?LEVELS[l].emoji+" "+LEVELS[l].label:l);
 const fmt=n=>Number(n).toLocaleString("pt-BR");
-const show=id=>["home","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
+const show=id=>["home","levels","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let topics=[],topic,list,idx,score,correct,cur,t0,timer,answered,P;
+const bestKey=(t,l)=>"best_"+t+"_"+l;
+let topics=[],topic,level,data,list,idx,score,correct,cur,t0,timer,answered,P;
+const cache={};
 
 /* ---------- Ranking (local ou Supabase) ---------- */
 const sbHeaders=()=>{const h={apikey:SB.anonKey,"Content-Type":"application/json"};if(SB.anonKey.startsWith("eyJ"))h.Authorization="Bearer "+SB.anonKey;return h};
-async function lbGet(id){
+async function lbGet(id,diff){
   if(SB){
     try{
-      const u=`${SB.url}/rest/v1/${SB.table||"leaderboard"}?topic=eq.${encodeURIComponent(id)}&select=name,score,correct,total,created_at&order=score.desc,created_at.asc&limit=${CFG.leaderboardSize}`;
+      let u=`${SB.url}/rest/v1/${SB.table||"leaderboard"}?topic=eq.${encodeURIComponent(id)}`;
+      if(diff)u+=`&difficulty=eq.${encodeURIComponent(diff)}`;
+      u+=`&select=name,score,correct,total,difficulty,created_at&order=score.desc,created_at.asc&limit=${CFG.leaderboardSize}`;
       const r=await fetch(u,{headers:sbHeaders()});if(!r.ok)throw new Error(r.status);return await r.json();
     }catch(e){console.warn("Ranking online indisponível",e)}
   }
-  return JSON.parse(localStorage.getItem("lb_"+id)||"[]").slice(0,CFG.leaderboardSize);
+  let l=JSON.parse(localStorage.getItem("lb_"+id)||"[]");
+  if(diff)l=l.filter(x=>(x.difficulty||"geral")===diff);
+  return l.slice(0,CFG.leaderboardSize);
 }
 async function lbAdd(id,e){
   if(SB){
@@ -123,49 +143,82 @@ async function lbAdd(id,e){
   const k="lb_"+id,l=JSON.parse(localStorage.getItem(k)||"[]");
   l.push({...e,created_at:new Date().toISOString()});
   l.sort((a,b)=>b.score-a.score||a.created_at.localeCompare(b.created_at));
-  localStorage.setItem(k,JSON.stringify(l.slice(0,50)));
+  localStorage.setItem(k,JSON.stringify(l.slice(0,100)));
   return !SB;
 }
-function renderBoard(el,rows,me){
+function renderBoard(el,rows,me,showLevel){
   el.innerHTML="";
   if(!rows.length){el.textContent="Ainda ninguém no ranking. Seja o primeiro!";return}
   const t=document.createElement("table");
-  t.innerHTML="<tr><th>#</th><th>Nome</th><th class='r'>Acertos</th><th class='r'>Pontos</th></tr>";
+  const head=document.createElement("tr");
+  ["#","Nome",...(showLevel?["Nível"]:[]),"Acertos","Pontos"].forEach((h,i,a)=>{
+    const th=document.createElement("th");th.textContent=h;if(i>=a.length-2)th.className="r";head.appendChild(th)});
+  t.appendChild(head);
   rows.forEach((r,i)=>{
     const tr=document.createElement("tr");
-    if(me&&r.name===me.name&&r.score===me.score)tr.className="me";
-    [["",(i+1)+(i<3?["🥇","🥈","🥉"][i]:"")],["",r.name],["r",r.correct+"/"+r.total],["r",fmt(r.score)]].forEach(([c,v])=>{
-      const td=document.createElement("td");if(c)td.className=c;td.textContent=v;tr.appendChild(td)});
+    if(me&&r.name===me.name&&r.score===me.score&&(r.difficulty||"geral")===me.difficulty)tr.className="me";
+    const cells=[["",(i+1)+(i<3?["🥇","🥈","🥉"][i]:"")],["",r.name]];
+    if(showLevel)cells.push(["",lvName(r.difficulty||"geral")]);
+    cells.push(["r",r.correct+"/"+r.total],["r",fmt(r.score)]);
+    cells.forEach(([c,v])=>{const td=document.createElement("td");if(c)td.className=c;td.textContent=v;tr.appendChild(td)});
     t.appendChild(tr);
   });
   el.appendChild(t);
   if(!SB){const n=document.createElement("p");n.className="note";n.textContent="Ranking salvo apenas neste aparelho.";el.appendChild(n)}
 }
 
-/* ---------- Home ---------- */
+/* ---------- Home e níveis ---------- */
+const getData=async t=>cache[t.file]||(cache[t.file]=await (await fetch(t.file)).json());
+const levelsOf=d=>{const s=new Set(d.questions.map(q=>q.difficulty).filter(Boolean));return LEVEL_ORDER.filter(l=>s.has(l))};
 async function init(){
   $("topics").innerHTML="";
   try{
     topics=await (await fetch("topics/index.json")).json();
     for(const t of topics){
       const b=document.createElement("button");b.className="card";
-      const best=localStorage.getItem("best_"+t.id);
+      const bests=["facil","media","dificil","geral"].map(l=>parseInt(localStorage.getItem(bestKey(t.id,l))||"0"));
+      const best=Math.max(...bests);
       b.innerHTML='<span class="e"></span><span class="n"></span><small></small>';
       b.querySelector(".e").textContent=t.emoji||"❓";
       b.querySelector(".n").textContent=t.title;
       b.querySelector("small").textContent=best?("Melhor: "+fmt(best)+" pts"):"Ainda não jogou";
-      b.onclick=()=>start(t);
+      b.onclick=()=>chooseTopic(t);
       $("topics").appendChild(b);
     }
   }catch(e){$("err").textContent="Não foi possível carregar os temas. Abra via servidor (veja o README)."}
 }
+async function chooseTopic(t){
+  topic=t;data=await getData(t);
+  const lv=levelsOf(data);
+  if(!lv.length)return start("geral");
+  $("lvTitle").textContent=(t.emoji||"")+" "+t.title;
+  const g=$("lvGrid");g.innerHTML="";
+  lv.forEach(l=>{
+    const n=data.questions.filter(q=>q.difficulty===l).length;
+    const best=localStorage.getItem(bestKey(t.id,l));
+    const b=document.createElement("button");b.className="card "+l;
+    b.innerHTML='<span class="e"></span><span class="n"></span><small></small>';
+    b.querySelector(".e").textContent=LEVELS[l].emoji;
+    b.querySelector(".n").textContent=LEVELS[l].label;
+    b.querySelector("small").textContent=n+" perguntas · "+(best?"Melhor: "+fmt(best)+" pts":"Ainda não jogou");
+    b.onclick=()=>start(l);g.appendChild(b);
+  });
+  show("levels");
+}
 
 /* ---------- Quiz ---------- */
-async function start(t){
-  topic=t;
-  const data=await (await fetch(t.file)).json();
+function pick(pool,n){
+  const s=shuffle(pool),used=new Set(),out=[];
+  for(const q of s){const k=q.image||q.q;if(!used.has(k)){used.add(k);out.push(q)}if(out.length>=n)return out}
+  for(const q of s){if(!out.includes(q))out.push(q);if(out.length>=n)break}
+  return out;
+}
+function start(l){
+  level=l;
   P={max:data.maxPoints||CFG.maxPoints,min:data.minPoints??CFG.minPoints,limit:data.timeLimit||CFG.timeLimit};
-  list=shuffle(data.questions).slice(0,data.perRound||10);
+  const pool=l==="geral"?data.questions:data.questions.filter(q=>q.difficulty===l);
+  list=pick(pool,data.perRound||10);
+  $("lvBadge").textContent=(topic.emoji||"")+" "+topic.title+" · "+lvName(l);
   idx=0;score=0;correct=0;show("quiz");render();
 }
 const pointsNow=()=>{
@@ -198,9 +251,8 @@ function render(){
     b.onclick=()=>finishQuestion(i,b);box.appendChild(b);
   });
   clearInterval(timer);
-  // o relógio só começa quando a imagem carrega (ou falha), para ser justo
-  const go=()=>{if(t0Started)return;t0Started=true;t0=Date.now();tick();timer=setInterval(tick,100)};
-  let t0Started=false;
+  let started=false;
+  const go=()=>{if(started)return;started=true;t0=Date.now();tick();timer=setInterval(tick,100)};
   if(cur.image&&!im.complete){im.onload=go;const prev=im.onerror;im.onerror=()=>{prev();go()};setTimeout(go,4000)}else go();
 }
 function finishQuestion(i,btn){
@@ -222,12 +274,12 @@ let saved=false;
 function finish(){
   show("result");saved=false;
   const pct=correct/list.length;
-  $("rt").textContent=topic.title;
+  $("rt").textContent=topic.title+" · "+lvName(level);
   $("rs").textContent=pct>=.9?"⭐⭐⭐":pct>=.6?"⭐⭐":pct>=.3?"⭐":"💪";
   $("rscore").textContent=fmt(score)+" pts";
   $("rp").textContent="Você acertou "+correct+" de "+list.length+"! (máximo possível: "+fmt(list.length*P.max)+")";
-  const prev=parseInt(localStorage.getItem("best_"+topic.id)||"0");
-  if(score>prev)localStorage.setItem("best_"+topic.id,score);
+  const prev=parseInt(localStorage.getItem(bestKey(topic.id,level))||"0");
+  if(score>prev)localStorage.setItem(bestKey(topic.id,level),score);
   $("nameIn").value=localStorage.getItem("player_name")||"";
   $("saveBox").classList.remove("hide");$("resBoard").classList.add("hide");$("saveMsg").textContent="";
   $("saveBtn").disabled=false;
@@ -238,34 +290,40 @@ async function save(){
   if(!name){$("saveMsg").textContent="Digite um nome para entrar no ranking.";return}
   saved=true;$("saveBtn").disabled=true;
   localStorage.setItem("player_name",name);
-  const entry={name,score,correct,total:list.length};
+  const entry={name,score,correct,total:list.length,difficulty:level};
   const ok=await lbAdd(topic.id,entry);
-  $("saveMsg").textContent=ok?"":"Ranking online indisponível: salvo só neste aparelho.";
   $("saveBox").classList.add("hide");
-  const box=$("resBoard");box.classList.remove("hide");
-  box.innerHTML="<h3>🏆 Ranking — "+"</h3>";box.querySelector("h3").textContent="🏆 Ranking — "+topic.title;
+  const box=$("resBoard");box.classList.remove("hide");box.innerHTML="";
+  const h=document.createElement("h3");h.textContent="🏆 Ranking — "+topic.title+" · "+lvName(level);box.appendChild(h);
   const d=document.createElement("div");box.appendChild(d);
-  renderBoard(d,await lbGet(topic.id),entry);
-  if($("saveMsg").textContent){const p=document.createElement("p");p.className="note";p.textContent=$("saveMsg").textContent;box.appendChild(p)}
+  renderBoard(d,await lbGet(topic.id,level),entry,false);
+  if(!ok){const p=document.createElement("p");p.className="note";p.textContent="Ranking online indisponível: salvo só neste aparelho.";box.appendChild(p)}
 }
 $("saveBtn").onclick=save;
 $("nameIn").addEventListener("keydown",e=>{if(e.key==="Enter")save()});
 
 /* ---------- Tela de rankings ---------- */
-async function openBoard(id){
-  $("tabs").innerHTML="";
+let bTopic=null,bLevel="";
+async function openBoard(id,lv){
+  bTopic=id;bLevel=lv||"";
+  $("tabs").innerHTML="";$("ltabs").innerHTML="";
   topics.forEach(t=>{
     const b=document.createElement("button");b.className="tab"+(t.id===id?" on":"");
-    b.textContent=(t.emoji||"")+" "+t.title;b.onclick=()=>openBoard(t.id);$("tabs").appendChild(b);
+    b.textContent=(t.emoji||"")+" "+t.title;b.onclick=()=>openBoard(t.id,bLevel);$("tabs").appendChild(b);
+  });
+  [["","Todos"],...LEVEL_ORDER.map(l=>[l,lvName(l)])].forEach(([l,txt])=>{
+    const b=document.createElement("button");b.className="tab"+(l===bLevel?" on":"");
+    b.textContent=txt;b.onclick=()=>openBoard(id,l);$("ltabs").appendChild(b);
   });
   show("board");
-  renderBoard($("boardList"),await lbGet(id),null);
+  renderBoard($("boardList"),await lbGet(id,bLevel),null,!bLevel);
 }
-$("toBoard").onclick=()=>topics.length&&openBoard(topics[0].id);
+$("toBoard").onclick=()=>topics.length&&openBoard(topics[0].id,"");
 
 const home=()=>{init();show("home")};
 $("back").onclick=()=>{clearInterval(timer);home()};
+$("lvBack").onclick=home;
 $("home2").onclick=home;$("home3").onclick=home;
-$("again").onclick=()=>start(topic);
+$("again").onclick=()=>start(level);
 init();
 </script></body></html>

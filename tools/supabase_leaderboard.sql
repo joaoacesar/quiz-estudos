@@ -3,6 +3,7 @@ create table if not exists public.leaderboard (
   id bigint generated always as identity primary key,
   topic text not null check (char_length(topic) between 1 and 40),
   name text not null check (char_length(name) between 1 and 20),
+  difficulty text not null default 'geral' check (difficulty in ('facil','media','dificil','geral')),
   score int not null check (score between 0 and 100000),
   correct int not null check (correct >= 0),
   total int not null check (total > 0 and correct <= total),

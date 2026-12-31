@@ -5,300 +5,2367 @@
   "questions": [
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/br.png",
+      "image": "https://flagcdn.com/w320/dz.png",
       "options": [
-        "Peru",
-        "Itália",
+        "Argélia",
+        "Luxemburgo",
+        "Sri Lanka",
+        "Palestina"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ao.png",
+      "options": [
+        "Moçambique",
+        "Zimbábue",
+        "Eslovênia",
+        "Angola"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bj.png",
+      "options": [
+        "Burkina Faso",
+        "Catar",
+        "Benin",
+        "Guiné"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bw.png",
+      "options": [
+        "Mônaco",
+        "Botsuana",
         "Brasil",
-        "França"
+        "Estônia"
       ],
-      "answer": 2
+      "answer": 1,
+      "difficulty": "media"
     },
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/ar.png",
+      "image": "https://flagcdn.com/w320/bf.png",
       "options": [
-        "Argentina",
-        "Uruguai",
-        "Alemanha",
-        "Egito"
+        "Guiné",
+        "Lesoto",
+        "Camarões",
+        "Burkina Faso"
       ],
-      "answer": 0
+      "answer": 3,
+      "difficulty": "dificil"
     },
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/uy.png",
+      "image": "https://flagcdn.com/w320/bi.png",
       "options": [
-        "Uruguai",
-        "Chile",
-        "Canadá",
-        "Reino Unido"
+        "Suriname",
+        "Burundi",
+        "Malta",
+        "República do Congo"
       ],
-      "answer": 0
+      "answer": 1,
+      "difficulty": "dificil"
     },
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/cl.png",
+      "image": "https://flagcdn.com/w320/cv.png",
       "options": [
-        "Chile",
-        "Argentina",
-        "Colômbia",
-        "Egito"
+        "Jamaica",
+        "Iraque",
+        "Gana",
+        "Cabo Verde"
       ],
-      "answer": 0
+      "answer": 3,
+      "difficulty": "dificil"
     },
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/co.png",
+      "image": "https://flagcdn.com/w320/cm.png",
       "options": [
-        "Colômbia",
-        "Argentina",
-        "Egito",
-        "Itália"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/pe.png",
-      "options": [
-        "Peru",
-        "Reino Unido",
-        "Colômbia",
-        "Espanha"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/mx.png",
-      "options": [
-        "Japão",
-        "México",
-        "Peru",
-        "Turquia"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/us.png",
-      "options": [
-        "Chile",
-        "Estados Unidos",
-        "Turquia",
-        "Alemanha"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/ca.png",
-      "options": [
-        "Marrocos",
-        "Suíça",
-        "México",
-        "Canadá"
-      ],
-      "answer": 3
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/pt.png",
-      "options": [
-        "Suécia",
-        "Portugal",
-        "Egito",
-        "Alemanha"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/es.png",
-      "options": [
-        "Espanha",
-        "Índia",
-        "Estados Unidos",
-        "China"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/fr.png",
-      "options": [
-        "Espanha",
-        "Rússia",
-        "Suíça",
-        "França"
-      ],
-      "answer": 3
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/de.png",
-      "options": [
-        "Reino Unido",
-        "Chile",
-        "Alemanha",
-        "Rússia"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/it.png",
-      "options": [
-        "Itália",
-        "Reino Unido",
-        "Argentina",
-        "Suíça"
-      ],
-      "answer": 0
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/gb.png",
-      "options": [
-        "Espanha",
-        "China",
-        "França",
-        "Reino Unido"
-      ],
-      "answer": 3
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/se.png",
-      "options": [
-        "Suíça",
-        "Canadá",
-        "Suécia",
-        "Uruguai"
-      ],
-      "answer": 2
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/ch.png",
-      "options": [
-        "África do Sul",
-        "Japão",
-        "Egito",
-        "Suíça"
-      ],
-      "answer": 3
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/ru.png",
-      "options": [
-        "Brasil",
-        "Japão",
-        "França",
-        "Rússia"
-      ],
-      "answer": 3
-    },
-    {
-      "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/tr.png",
-      "options": [
-        "Suécia",
-        "Chile",
-        "Turquia",
+        "Gana",
+        "Camarões",
+        "Burkina Faso",
         "Marrocos"
       ],
-      "answer": 2
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cf.png",
+      "options": [
+        "República Centro-Africana",
+        "Sudão do Sul",
+        "Ilhas Salomão",
+        "Taiwan"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/td.png",
+      "options": [
+        "Andorra",
+        "Burundi",
+        "Chade",
+        "Romênia"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/km.png",
+      "options": [
+        "Guiné-Bissau",
+        "Gana",
+        "Comores",
+        "Filipinas"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cg.png",
+      "options": [
+        "Bahrein",
+        "Níger",
+        "Laos",
+        "República do Congo"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cd.png",
+      "options": [
+        "Eslováquia",
+        "Argentina",
+        "Mônaco",
+        "República Democrática do Congo"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ci.png",
+      "options": [
+        "Costa do Marfim",
+        "México",
+        "Marrocos",
+        "Itália"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/dj.png",
+      "options": [
+        "Coreia do Norte",
+        "Maurício",
+        "Djibuti",
+        "Vanuatu"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
     },
     {
       "q": "De qual país é esta bandeira?",
       "image": "https://flagcdn.com/w320/eg.png",
       "options": [
-        "Colômbia",
-        "Estados Unidos",
-        "Coreia do Sul",
-        "Egito"
+        "Brasil",
+        "Egito",
+        "Índia",
+        "Portugal"
       ],
-      "answer": 3
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gq.png",
+      "options": [
+        "Liechtenstein",
+        "Guiné Equatorial",
+        "Estônia",
+        "Dominica"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/er.png",
+      "options": [
+        "República Dominicana",
+        "Eritreia",
+        "Polônia",
+        "Gabão"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sz.png",
+      "options": [
+        "Lesoto",
+        "Laos",
+        "Croácia",
+        "Essuatíni"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/et.png",
+      "options": [
+        "Tailândia",
+        "Nepal",
+        "Etiópia",
+        "Filipinas"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ga.png",
+      "options": [
+        "Taiwan",
+        "Kuwait",
+        "Gabão",
+        "Mianmar"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gm.png",
+      "options": [
+        "Gâmbia",
+        "Ucrânia",
+        "Vaticano",
+        "Madagascar"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gh.png",
+      "options": [
+        "Gana",
+        "Bahamas",
+        "Senegal",
+        "Camarões"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gn.png",
+      "options": [
+        "Gana",
+        "Mali",
+        "Guiné",
+        "Honduras"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gw.png",
+      "options": [
+        "São Tomé e Príncipe",
+        "Guiné-Bissau",
+        "Nicarágua",
+        "Moçambique"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ke.png",
+      "options": [
+        "Síria",
+        "França",
+        "Vaticano",
+        "Quênia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ls.png",
+      "options": [
+        "Brunei",
+        "Essuatíni",
+        "Lesoto",
+        "Líbano"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lr.png",
+      "options": [
+        "Estados Unidos",
+        "Libéria",
+        "Albânia",
+        "Malásia"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ly.png",
+      "options": [
+        "Iraque",
+        "Sudão",
+        "Líbia",
+        "Tailândia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mg.png",
+      "options": [
+        "Guiana",
+        "Madagascar",
+        "Argélia",
+        "Andorra"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mw.png",
+      "options": [
+        "Sudão",
+        "Taiwan",
+        "Malawi",
+        "El Salvador"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ml.png",
+      "options": [
+        "Moldávia",
+        "Senegal",
+        "Mali",
+        "Camarões"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mr.png",
+      "options": [
+        "Mauritânia",
+        "República Centro-Africana",
+        "Nauru",
+        "Gabão"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mu.png",
+      "options": [
+        "Azerbaijão",
+        "Maurício",
+        "Nepal",
+        "Austrália"
+      ],
+      "answer": 1,
+      "difficulty": "media"
     },
     {
       "q": "De qual país é esta bandeira?",
       "image": "https://flagcdn.com/w320/ma.png",
       "options": [
-        "Uruguai",
-        "Peru",
         "Reino Unido",
+        "Bolívia",
+        "Portugal",
         "Marrocos"
       ],
-      "answer": 3
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mz.png",
+      "options": [
+        "Zimbábue",
+        "Angola",
+        "Singapura",
+        "Moçambique"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/na.png",
+      "options": [
+        "Mongólia",
+        "Namíbia",
+        "Sérvia",
+        "Moldávia"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ne.png",
+      "options": [
+        "Antígua e Barbuda",
+        "Nigéria",
+        "Ilhas Marshall",
+        "Níger"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ng.png",
+      "options": [
+        "Estados Unidos",
+        "França",
+        "Suíça",
+        "Nigéria"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/rw.png",
+      "options": [
+        "Costa Rica",
+        "Ruanda",
+        "Bahrein",
+        "Malawi"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/st.png",
+      "options": [
+        "Guiné-Bissau",
+        "São Tomé e Príncipe",
+        "Botsuana",
+        "Papua-Nova Guiné"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sn.png",
+      "options": [
+        "Burkina Faso",
+        "Madagascar",
+        "Mali",
+        "Senegal"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sc.png",
+      "options": [
+        "Seicheles",
+        "Honduras",
+        "Cazaquistão",
+        "Noruega"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sl.png",
+      "options": [
+        "Serra Leoa",
+        "Filipinas",
+        "Eslovênia",
+        "Eslováquia"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/so.png",
+      "options": [
+        "Barbados",
+        "Tanzânia",
+        "Somália",
+        "Moldávia"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
     },
     {
       "q": "De qual país é esta bandeira?",
       "image": "https://flagcdn.com/w320/za.png",
       "options": [
-        "Colômbia",
-        "Itália",
+        "França",
         "África do Sul",
-        "Rússia"
+        "Rússia",
+        "Uruguai"
       ],
-      "answer": 2
+      "answer": 1,
+      "difficulty": "facil"
     },
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/jp.png",
+      "image": "https://flagcdn.com/w320/ss.png",
       "options": [
-        "Japão",
+        "Sudão do Sul",
+        "Malawi",
+        "Jamaica",
+        "Gâmbia"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sd.png",
+      "options": [
+        "Gana",
+        "Iêmen",
+        "Síria",
+        "Sudão"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tz.png",
+      "options": [
+        "Tanzânia",
+        "Cazaquistão",
         "Alemanha",
+        "Polônia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tg.png",
+      "options": [
+        "Tunísia",
+        "Eslovênia",
+        "Togo",
+        "Zimbábue"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tn.png",
+      "options": [
+        "Camarões",
+        "Nicarágua",
+        "Polônia",
+        "Tunísia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ug.png",
+      "options": [
+        "Seicheles",
+        "Uganda",
+        "Portugal",
+        "Argentina"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/zm.png",
+      "options": [
+        "Zâmbia",
+        "Sérvia",
+        "Índia",
+        "Coreia do Norte"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/zw.png",
+      "options": [
+        "Grécia",
+        "Zimbábue",
+        "Angola",
+        "Moçambique"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/al.png",
+      "options": [
+        "Bélgica",
+        "Bósnia e Herzegovina",
+        "Kosovo",
+        "Albânia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ad.png",
+      "options": [
+        "Moldávia",
+        "Andorra",
+        "Chade",
+        "Alemanha"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/at.png",
+      "options": [
+        "Áustria",
+        "Letônia",
+        "Ucrânia",
+        "Peru"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/by.png",
+      "options": [
+        "Afeganistão",
+        "República Democrática do Congo",
+        "Coreia do Sul",
+        "Bielorrússia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/be.png",
+      "options": [
+        "Panamá",
+        "Síria",
+        "Bélgica",
+        "Islândia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ba.png",
+      "options": [
+        "Kosovo",
+        "Tunísia",
+        "Albânia",
+        "Bósnia e Herzegovina"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bg.png",
+      "options": [
+        "Bulgária",
+        "Bósnia e Herzegovina",
+        "Luxemburgo",
+        "Itália"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/hr.png",
+      "options": [
+        "Uzbequistão",
+        "Croácia",
+        "Estônia",
+        "Itália"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cy.png",
+      "options": [
+        "Singapura",
+        "Bahamas",
+        "Chipre",
+        "Guiana"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cz.png",
+      "options": [
+        "Vietnã",
+        "Cazaquistão",
+        "Bósnia e Herzegovina",
+        "Tchéquia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/dk.png",
+      "options": [
+        "Turquia",
+        "Dinamarca",
+        "Noruega",
+        "Paraguai"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ee.png",
+      "options": [
+        "Estônia",
+        "Iêmen",
+        "Lituânia",
+        "Uganda"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/fi.png",
+      "options": [
+        "Suécia",
+        "Finlândia",
+        "Sérvia",
+        "Dinamarca"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/fr.png",
+      "options": [
+        "Peru",
+        "Paraguai",
         "França",
+        "Noruega"
+      ],
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/de.png",
+      "options": [
+        "Suécia",
+        "Peru",
+        "Brasil",
+        "Alemanha"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gr.png",
+      "options": [
+        "Grécia",
+        "Suíça",
+        "Reino Unido",
+        "Japão"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/hu.png",
+      "options": [
+        "Guiné",
+        "Etiópia",
+        "Tunísia",
+        "Hungria"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/is.png",
+      "options": [
+        "Finlândia",
+        "Bangladesh",
+        "Islândia",
+        "Noruega"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ie.png",
+      "options": [
+        "Irlanda",
+        "Venezuela",
+        "Egito",
+        "Peru"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/it.png",
+      "options": [
+        "Coreia do Sul",
+        "Noruega",
+        "Grécia",
+        "Itália"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/xk.png",
+      "options": [
+        "Bolívia",
+        "Bósnia e Herzegovina",
+        "Kosovo",
+        "Albânia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lv.png",
+      "options": [
+        "Seicheles",
+        "Peru",
+        "Áustria",
+        "Letônia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/li.png",
+      "options": [
+        "Liechtenstein",
+        "Rússia",
+        "Indonésia",
+        "Paquistão"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lt.png",
+      "options": [
+        "Estônia",
+        "Montenegro",
+        "Lituânia",
+        "Irlanda"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lu.png",
+      "options": [
+        "Luxemburgo",
+        "Países Baixos",
+        "Argentina",
+        "Rússia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mt.png",
+      "options": [
+        "Geórgia",
+        "Coreia do Norte",
+        "Guiana",
+        "Malta"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/md.png",
+      "options": [
+        "Moldávia",
+        "Chade",
+        "Romênia",
+        "Israel"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mc.png",
+      "options": [
+        "Moçambique",
+        "Indonésia",
+        "Mônaco",
+        "Polônia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/me.png",
+      "options": [
+        "Zâmbia",
+        "Iraque",
+        "Montenegro",
+        "Suíça"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/nl.png",
+      "options": [
+        "Países Baixos",
+        "Chile",
+        "Peru",
+        "Espanha"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mk.png",
+      "options": [
+        "Macedônia do Norte",
+        "Bielorrússia",
+        "Filipinas",
+        "Senegal"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/no.png",
+      "options": [
+        "Noruega",
+        "Chile",
+        "Japão",
+        "Canadá"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pl.png",
+      "options": [
+        "Polônia",
+        "Singapura",
+        "Malta",
+        "Mônaco"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pt.png",
+      "options": [
+        "México",
+        "Portugal",
+        "Arábia Saudita",
+        "Colômbia"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ro.png",
+      "options": [
+        "Bulgária",
+        "Chade",
+        "Andorra",
+        "Romênia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ru.png",
+      "options": [
+        "Marrocos",
+        "Rússia",
+        "Austrália",
+        "Grécia"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sm.png",
+      "options": [
+        "Camarões",
+        "San Marino",
+        "Zimbábue",
+        "Uzbequistão"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/rs.png",
+      "options": [
+        "Turquia",
+        "Sérvia",
+        "Eslovênia",
+        "Rússia"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sk.png",
+      "options": [
+        "Eslováquia",
+        "Tunísia",
+        "Sérvia",
+        "Serra Leoa"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/si.png",
+      "options": [
+        "Serra Leoa",
+        "Rússia",
+        "Eslovênia",
+        "Finlândia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/es.png",
+      "options": [
+        "Nigéria",
+        "Espanha",
+        "Nova Zelândia",
+        "Dinamarca"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/se.png",
+      "options": [
+        "Nova Zelândia",
+        "Índia",
+        "Irlanda",
+        "Suécia"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ch.png",
+      "options": [
+        "Reino Unido",
+        "Chile",
+        "Suíça",
+        "Paraguai"
+      ],
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ua.png",
+      "options": [
+        "Dinamarca",
+        "Bolívia",
+        "Ucrânia",
+        "Vaticano"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gb.png",
+      "options": [
+        "Coreia do Sul",
+        "Espanha",
+        "Reino Unido",
+        "Paraguai"
+      ],
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/va.png",
+      "options": [
+        "Argélia",
+        "Tchéquia",
+        "Jordânia",
+        "Vaticano"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/af.png",
+      "options": [
+        "Sudão",
+        "Botsuana",
+        "Turquia",
+        "Afeganistão"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/am.png",
+      "options": [
+        "Letônia",
+        "Angola",
+        "Armênia",
         "África do Sul"
       ],
-      "answer": 0
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/az.png",
+      "options": [
+        "Letônia",
+        "Andorra",
+        "Azerbaijão",
+        "Tchéquia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bh.png",
+      "options": [
+        "Trinidad e Tobago",
+        "Bahrein",
+        "Zâmbia",
+        "Catar"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bd.png",
+      "options": [
+        "Japão",
+        "Bangladesh",
+        "Palau",
+        "Mônaco"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bt.png",
+      "options": [
+        "Equador",
+        "Butão",
+        "Comores",
+        "Taiwan"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bn.png",
+      "options": [
+        "Brunei",
+        "Geórgia",
+        "Moçambique",
+        "Bósnia e Herzegovina"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kh.png",
+      "options": [
+        "Venezuela",
+        "Noruega",
+        "Malta",
+        "Camboja"
+      ],
+      "answer": 3,
+      "difficulty": "media"
     },
     {
       "q": "De qual país é esta bandeira?",
       "image": "https://flagcdn.com/w320/cn.png",
       "options": [
-        "Estados Unidos",
+        "Países Baixos",
         "China",
-        "Peru",
-        "Colômbia"
+        "Coreia do Sul",
+        "Nova Zelândia"
       ],
-      "answer": 1
+      "answer": 1,
+      "difficulty": "facil"
     },
     {
       "q": "De qual país é esta bandeira?",
-      "image": "https://flagcdn.com/w320/kr.png",
+      "image": "https://flagcdn.com/w320/ge.png",
       "options": [
-        "Peru",
-        "Coreia do Sul",
-        "Turquia",
-        "Canadá"
+        "Laos",
+        "Geórgia",
+        "Malta",
+        "República Democrática do Congo"
       ],
-      "answer": 1
+      "answer": 1,
+      "difficulty": "media"
     },
     {
       "q": "De qual país é esta bandeira?",
       "image": "https://flagcdn.com/w320/in.png",
       "options": [
-        "Rússia",
+        "Nigéria",
+        "Dinamarca",
         "Índia",
-        "Itália",
-        "França"
+        "Estados Unidos"
       ],
-      "answer": 1
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/id.png",
+      "options": [
+        "Polônia",
+        "Mônaco",
+        "Indonésia",
+        "Nova Zelândia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ir.png",
+      "options": [
+        "Irã",
+        "Uruguai",
+        "Armênia",
+        "Gana"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/iq.png",
+      "options": [
+        "Iraque",
+        "Islândia",
+        "Iêmen",
+        "Sudão"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/il.png",
+      "options": [
+        "Canadá",
+        "Estados Unidos",
+        "Israel",
+        "Argentina"
+      ],
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/jp.png",
+      "options": [
+        "Alemanha",
+        "Japão",
+        "Suíça",
+        "Rússia"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/jo.png",
+      "options": [
+        "Eslovênia",
+        "Jordânia",
+        "Uganda",
+        "Angola"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kz.png",
+      "options": [
+        "Cazaquistão",
+        "Polônia",
+        "Bielorrússia",
+        "Afeganistão"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kw.png",
+      "options": [
+        "Kuwait",
+        "Bósnia e Herzegovina",
+        "Vaticano",
+        "Bulgária"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kg.png",
+      "options": [
+        "Ruanda",
+        "Omã",
+        "Quirguistão",
+        "Islândia"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/la.png",
+      "options": [
+        "Laos",
+        "Filipinas",
+        "Vietnã",
+        "Tanzânia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lb.png",
+      "options": [
+        "Moçambique",
+        "Macedônia do Norte",
+        "Costa Rica",
+        "Líbano"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/my.png",
+      "options": [
+        "Belize",
+        "Malásia",
+        "Libéria",
+        "Estados Unidos"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mv.png",
+      "options": [
+        "Nicarágua",
+        "Comores",
+        "Maldivas",
+        "Geórgia"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mn.png",
+      "options": [
+        "Lituânia",
+        "Camarões",
+        "Barbados",
+        "Mongólia"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mm.png",
+      "options": [
+        "Mônaco",
+        "Mianmar",
+        "Montenegro",
+        "Líbia"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/np.png",
+      "options": [
+        "Uruguai",
+        "Itália",
+        "Bélgica",
+        "Nepal"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kp.png",
+      "options": [
+        "Bangladesh",
+        "Coreia do Norte",
+        "Maurício",
+        "Gana"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/om.png",
+      "options": [
+        "Cazaquistão",
+        "Malásia",
+        "Kiribati",
+        "Omã"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pk.png",
+      "options": [
+        "Arábia Saudita",
+        "Dinamarca",
+        "Paquistão",
+        "Gana"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ps.png",
+      "options": [
+        "Palestina",
+        "Lituânia",
+        "Suriname",
+        "Tailândia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ph.png",
+      "options": [
+        "Costa Rica",
+        "Seicheles",
+        "Catar",
+        "Filipinas"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/qa.png",
+      "options": [
+        "Argélia",
+        "Catar",
+        "Bahrein",
+        "Costa Rica"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sa.png",
+      "options": [
+        "Arábia Saudita",
+        "Espanha",
+        "Marrocos",
+        "Noruega"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sg.png",
+      "options": [
+        "Mônaco",
+        "Iraque",
+        "Polônia",
+        "Singapura"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kr.png",
+      "options": [
+        "Coreia do Sul",
+        "Turquia",
+        "Países Baixos",
+        "Suíça"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lk.png",
+      "options": [
+        "Uruguai",
+        "Brasil",
+        "Ucrânia",
+        "Sri Lanka"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sy.png",
+      "options": [
+        "Síria",
+        "Egito",
+        "Dinamarca",
+        "Sudão"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tw.png",
+      "options": [
+        "Taiwan",
+        "Austrália",
+        "Canadá",
+        "Estônia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tj.png",
+      "options": [
+        "Tadjiquistão",
+        "Maldivas",
+        "Azerbaijão",
+        "Palestina"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/th.png",
+      "options": [
+        "Países Baixos",
+        "Moçambique",
+        "Tailândia",
+        "Sudão"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tl.png",
+      "options": [
+        "Sri Lanka",
+        "Timor-Leste",
+        "Romênia",
+        "Macedônia do Norte"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tr.png",
+      "options": [
+        "Cuba",
+        "França",
+        "África do Sul",
+        "Turquia"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tm.png",
+      "options": [
+        "Equador",
+        "Bangladesh",
+        "Turcomenistão",
+        "Sri Lanka"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ae.png",
+      "options": [
+        "Emirados Árabes Unidos",
+        "Vietnã",
+        "Suíça",
+        "Índia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/uz.png",
+      "options": [
+        "Cuba",
+        "Bulgária",
+        "Nepal",
+        "Uzbequistão"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/vn.png",
+      "options": [
+        "Irlanda",
+        "Belize",
+        "México",
+        "Vietnã"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ye.png",
+      "options": [
+        "Chile",
+        "Iêmen",
+        "Líbia",
+        "Síria"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ag.png",
+      "options": [
+        "Antígua e Barbuda",
+        "Tailândia",
+        "Zimbábue",
+        "Mauritânia"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ar.png",
+      "options": [
+        "Canadá",
+        "Argentina",
+        "Israel",
+        "Turquia"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bs.png",
+      "options": [
+        "Bielorrússia",
+        "Bélgica",
+        "Uruguai",
+        "Bahamas"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bb.png",
+      "options": [
+        "Kosovo",
+        "Barbados",
+        "Albânia",
+        "Bélgica"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bz.png",
+      "options": [
+        "Cazaquistão",
+        "Marrocos",
+        "Belize",
+        "Costa do Marfim"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/bo.png",
+      "options": [
+        "Bolívia",
+        "Nova Zelândia",
+        "Portugal",
+        "Espanha"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/br.png",
+      "options": [
+        "Noruega",
+        "Suíça",
+        "Colômbia",
+        "Brasil"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ca.png",
+      "options": [
+        "Canadá",
+        "Japão",
+        "Arábia Saudita",
+        "Suécia"
+      ],
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cl.png",
+      "options": [
+        "Austrália",
+        "Países Baixos",
+        "Chile",
+        "Alemanha"
+      ],
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/co.png",
+      "options": [
+        "China",
+        "Colômbia",
+        "Japão",
+        "Coreia do Sul"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cr.png",
+      "options": [
+        "Colômbia",
+        "Bangladesh",
+        "Israel",
+        "Costa Rica"
+      ],
+      "answer": 3,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cu.png",
+      "options": [
+        "Estados Unidos",
+        "Cuba",
+        "Suíça",
+        "Marrocos"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/dm.png",
+      "options": [
+        "Cazaquistão",
+        "Palestina",
+        "Dominica",
+        "Camarões"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/do.png",
+      "options": [
+        "Líbano",
+        "República Dominicana",
+        "Mongólia",
+        "Japão"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ec.png",
+      "options": [
+        "Venezuela",
+        "Colômbia",
+        "Equador",
+        "Noruega"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sv.png",
+      "options": [
+        "Costa Rica",
+        "El Salvador",
+        "Nigéria",
+        "Sudão"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gd.png",
+      "options": [
+        "Brunei",
+        "Granada",
+        "Madagascar",
+        "Líbano"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gt.png",
+      "options": [
+        "Mali",
+        "Bósnia e Herzegovina",
+        "Guatemala",
+        "Venezuela"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gy.png",
+      "options": [
+        "Guiana",
+        "Angola",
+        "Alemanha",
+        "Jordânia"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ht.png",
+      "options": [
+        "Haiti",
+        "Santa Lúcia",
+        "Islândia",
+        "El Salvador"
+      ],
+      "answer": 0,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/hn.png",
+      "options": [
+        "Marrocos",
+        "Honduras",
+        "Estônia",
+        "Gana"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/jm.png",
+      "options": [
+        "Tchéquia",
+        "Marrocos",
+        "Jamaica",
+        "Croácia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mx.png",
+      "options": [
+        "Suíça",
+        "México",
+        "Austrália",
+        "Suécia"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ni.png",
+      "options": [
+        "San Marino",
+        "Nicarágua",
+        "Emirados Árabes Unidos",
+        "Rússia"
+      ],
+      "answer": 1,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pa.png",
+      "options": [
+        "Nova Zelândia",
+        "Argélia",
+        "Panamá",
+        "Islândia"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/py.png",
+      "options": [
+        "Irlanda",
+        "Paraguai",
+        "Turquia",
+        "Coreia do Sul"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pe.png",
+      "options": [
+        "Reino Unido",
+        "Chile",
+        "México",
+        "Peru"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kn.png",
+      "options": [
+        "Montenegro",
+        "São Cristóvão e Névis",
+        "Granada",
+        "Trinidad e Tobago"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/lc.png",
+      "options": [
+        "Emirados Árabes Unidos",
+        "Santa Lúcia",
+        "Áustria",
+        "Haiti"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/vc.png",
+      "options": [
+        "São Vicente e Granadinas",
+        "Tanzânia",
+        "República Centro-Africana",
+        "Albânia"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sr.png",
+      "options": [
+        "Sudão",
+        "Grécia",
+        "Suriname",
+        "Nigéria"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tt.png",
+      "options": [
+        "Namíbia",
+        "Senegal",
+        "Trinidad e Tobago",
+        "São Cristóvão e Névis"
+      ],
+      "answer": 2,
+      "difficulty": "media"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/us.png",
+      "options": [
+        "Noruega",
+        "Coreia do Sul",
+        "Canadá",
+        "Estados Unidos"
+      ],
+      "answer": 3,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/uy.png",
+      "options": [
+        "Brasil",
+        "Uruguai",
+        "Colômbia",
+        "Noruega"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ve.png",
+      "options": [
+        "Israel",
+        "Venezuela",
+        "Arábia Saudita",
+        "Dinamarca"
+      ],
+      "answer": 1,
+      "difficulty": "facil"
     },
     {
       "q": "De qual país é esta bandeira?",
       "image": "https://flagcdn.com/w320/au.png",
       "options": [
-        "Reino Unido",
-        "África do Sul",
-        "Coreia do Sul",
-        "Austrália"
+        "Austrália",
+        "Índia",
+        "Nigéria",
+        "Nova Zelândia"
       ],
-      "answer": 3
+      "answer": 0,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/fj.png",
+      "options": [
+        "Estônia",
+        "Tuvalu",
+        "Austrália",
+        "Fiji"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ki.png",
+      "options": [
+        "Omã",
+        "Bélgica",
+        "Kiribati",
+        "Santa Lúcia"
+      ],
+      "answer": 2,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mh.png",
+      "options": [
+        "Ilhas Marshall",
+        "Tunísia",
+        "Antígua e Barbuda",
+        "Mali"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/fm.png",
+      "options": [
+        "Gabão",
+        "Micronésia",
+        "Filipinas",
+        "Papua-Nova Guiné"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/nr.png",
+      "options": [
+        "Nauru",
+        "Granada",
+        "Jamaica",
+        "Bielorrússia"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/nz.png",
+      "options": [
+        "Austrália",
+        "Chile",
+        "Nova Zelândia",
+        "Reino Unido"
+      ],
+      "answer": 2,
+      "difficulty": "facil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pw.png",
+      "options": [
+        "Palau",
+        "Bangladesh",
+        "Japão",
+        "Nicarágua"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pg.png",
+      "options": [
+        "Papua-Nova Guiné",
+        "Líbia",
+        "El Salvador",
+        "Vanuatu"
+      ],
+      "answer": 0,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ws.png",
+      "options": [
+        "Sudão",
+        "Samoa",
+        "Estônia",
+        "Tuvalu"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/sb.png",
+      "options": [
+        "Montenegro",
+        "Burkina Faso",
+        "Polônia",
+        "Ilhas Salomão"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/to.png",
+      "options": [
+        "Ilhas Salomão",
+        "Tonga",
+        "Etiópia",
+        "Costa do Marfim"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tv.png",
+      "options": [
+        "Fiji",
+        "Seicheles",
+        "Austrália",
+        "Tuvalu"
+      ],
+      "answer": 3,
+      "difficulty": "dificil"
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/vu.png",
+      "options": [
+        "Cazaquistão",
+        "Vanuatu",
+        "Sudão",
+        "Butão"
+      ],
+      "answer": 1,
+      "difficulty": "dificil"
     }
   ]
 }

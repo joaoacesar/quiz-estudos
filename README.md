@@ -26,3 +26,7 @@ Ajuste em config.js ou, por tema, com "maxPoints", "minPoints" e "timeLimit" no 
 - Padrão: salvo no navegador (localStorage), só neste aparelho.
 - Compartilhado: crie um projeto no Supabase, rode tools/supabase_leaderboard.sql e preencha supabase.url e supabase.anonKey em config.js. A anon key é pública por natureza; a segurança vem das regras (RLS) do SQL.
 - Limite: como o quiz roda no navegador, alguém técnico poderia enviar pontuações falsas.
+
+## Dificuldade
+Cada pergunta tem "difficulty": "facil", "media" ou "dificil". Ao escolher um tema, o jogador escolhe o nível e só recebe perguntas dele. Temas sem esse campo pulam o menu (nível "geral").
+O ranking guarda o nível de cada pontuação e pode ser filtrado por nível. Se você já criou a tabela no Supabase, rode tools/supabase_add_difficulty.sql.
