@@ -5,5 +5,6 @@ window.QUIZ_CONFIG = {
   timeLimit: 20,        // segundos por pergunta (a pontuação cai de maxPoints até minPoints)
   leaderboardSize: 10,  // quantos nomes aparecem no ranking
   // Ranking compartilhado (opcional). Deixe vazio para ranking local, só neste aparelho.
-  supabase: { url: "", anonKey: "", table: "leaderboard" }
+  // url: https://SEU_PROJETO.supabase.co | anonKey: chave publishable (sb_publishable_...) ou anon legada (eyJ...)
+  supabase: { url: "https://joovnnjcuuvfvanehwhu.supabase.co/rest/v1/", anonKey: "sb_publishable_p5n-lJ4xKX80pujBY8RA0w_ZYQspMGa", table: "leaderboard" }
 };

@@ -10,6 +10,7 @@ create table if not exists public.leaderboard (
 );
 create index if not exists leaderboard_topic_score on public.leaderboard (topic, score desc);
 alter table public.leaderboard enable row level security;
+grant select, insert on public.leaderboard to anon;
 create policy "ler ranking" on public.leaderboard for select to anon using (true);
 create policy "enviar pontuacao" on public.leaderboard for insert to anon with check (true);
 -- Sem policy de update/delete: o público não consegue alterar nem apagar entradas.

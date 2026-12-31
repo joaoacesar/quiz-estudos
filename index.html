@@ -102,7 +102,7 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math
 let topics=[],topic,list,idx,score,correct,cur,t0,timer,answered,P;
 
 /* ---------- Ranking (local ou Supabase) ---------- */
-const sbHeaders=()=>({apikey:SB.anonKey,Authorization:"Bearer "+SB.anonKey,"Content-Type":"application/json"});
+const sbHeaders=()=>{const h={apikey:SB.anonKey,"Content-Type":"application/json"};if(SB.anonKey.startsWith("eyJ"))h.Authorization="Bearer "+SB.anonKey;return h};
 async function lbGet(id){
   if(SB){
     try{
