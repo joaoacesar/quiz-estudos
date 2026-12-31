@@ -55,6 +55,10 @@ tr.me{background:#fff6d6;font-weight:700}
 .note{font-size:.85rem;color:#778}
 .badge{background:#e8eeff;border-radius:12px;padding:2px 10px;font-size:.9rem}
 td.d{font-size:.8rem;color:#778;white-space:nowrap}
+.faq details{border-bottom:1px solid #eef;padding:10px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:1.1rem}
+.faq p,.about p{margin:8px 0 0;line-height:1.55}
+.about p{font-size:1.1rem}
 </style></head>
 <body><main>
 <section id="home">
@@ -62,7 +66,7 @@ td.d{font-size:.8rem;color:#778;white-space:nowrap}
   <h1>Quizito</h1>
   <p class="center">Escolha um tema</p>
   <div class="grid" id="topics"></div>
-  <p class="center"><button class="btn ghost" id="toBoard">🏆 Ver rankings</button></p>
+  <p class="center"><button class="btn ghost" id="toBoard">🏆 Ver rankings</button> <button class="btn ghost" id="toHelp">❓ Ajuda</button> <button class="btn ghost" id="toAbout">💛 Sobre</button></p>
   <p class="center" id="err"></p>
 </section>
 
@@ -135,6 +139,39 @@ td.d{font-size:.8rem;color:#778;white-space:nowrap}
   <div class="box" id="boardList"></div>
   <p class="center"><button class="btn ghost" id="home3">🏠 Temas</button></p>
 </section>
+
+<section id="help" class="hide">
+  <div class="top"><button class="btn ghost" id="helpBack">⬅ Temas</button><span></span></div>
+  <h1>❓ Ajuda</h1>
+  <div class="box faq">
+    <details open><summary>Como funciona o quiz?</summary>
+      <p>Escolha um tema e, se houver, uma dificuldade (Fácil, Média ou Difícil). Cada pergunta tem quatro respostas: toque na que você acha certa. Depois de responder, o Quizito mostra a resposta certa e uma curiosidade ou explicação.</p></details>
+	<details><summary>Posso instalar no celular?</summary>
+      <p>Pode. No iPhone, abra o site no Safari, toque em Compartilhar e escolha “Adicionar à Tela de Início”. No Android, use o menu do navegador e escolha “Instalar app” ou “Adicionar à tela inicial”.</p></details>
+    <details><summary>Quantas perguntas tem cada partida?</summary>
+      <p>Sempre 10. Elas são sorteadas toda vez que você começa, então cada partida é diferente.</p></details>
+    <details><summary>Como a pontuação é calculada?</summary>
+      <p>Quanto mais rápido você acerta, mais pontos ganha: são até 1.000 pontos para quem responde na hora, e o valor vai diminuindo até 100 conforme o tempo passa (cerca de 20 segundos por pergunta). Se errar ou o tempo acabar, a pergunta vale 0. O máximo de uma partida é 10.000 pontos.</p></details>
+    <details><summary>O que é “Estudar antes de jogar”?</summary>
+      <p>É uma página com cartões de estudo: foto, nome e curiosidade. Dá para esconder a resposta para treinar, embaralhar os cartões e ir direto para o jogo do nível que você estudou.</p></details>
+    <details><summary>De onde vêm os temas?</summary>
+      <p>Os temas são adicionados dinamicamente. Cada tema é um arquivo próprio, e quando um novo é incluído ele aparece sozinho na página inicial, sem precisar mudar o site.</p></details>
+    <details><summary>Como funciona o ranking?</summary>
+      <p>No fim da partida você pode escrever seu nome e salvar a pontuação. O ranking é separado por tema e dificuldade e pode ser visto em “Ver rankings”. Quando o ranking online está ligado, ele é compartilhado entre os aparelhos; senão, fica salvo só neste aparelho.</p></details>
+  </div>
+</section>
+
+<section id="about" class="hide">
+  <div class="top"><button class="btn ghost" id="aboutBack">⬅ Temas</button><span></span></div>
+  <h1>💛 Sobre o Quizito</h1>
+  <div class="box about">
+    <p>Oi! Eu sou o João Augusto e criei este site para o meu filho, o Henrique, que tem 6 anos.</p>
+    <p>O Henrique está aprendendo muita coisa na escola e também tem seus próprios interesses, como os vulcões. Eu queria um jeito divertido de ele estudar esses temas: com fotos, curiosidades, desafios e um pouquinho de competição saudável para fazer tudo mais animado.</p>
+    <p>O Quizito é um site simples, feito com HTML e JavaScript e publicado no GitHub Pages. Cada tema é um arquivo separado, por isso é fácil acrescentar assuntos novos conforme o Henrique for descobrindo novos interesses. As fotos dos vulcões vêm do Wikimedia Commons.</p>
+    <p>Espero que você se divirta e aprenda alguma coisa também. 🌋🚩🧮</p>
+  </div>
+</section>
+
 </main>
 <script src="config.js"></script>
 <script>
@@ -147,7 +184,7 @@ const LEVEL_ORDER=["facil","media","dificil"];
 const lvName=l=>(LEVELS[l]?LEVELS[l].emoji+" "+LEVELS[l].label:l);
 const fmt=n=>Number(n).toLocaleString("pt-BR");
 const fdata=s=>{const d=new Date(s);return isNaN(d)?"":d.toLocaleString("pt-BR",{day:"2-digit",month:"2-digit",year:"2-digit",hour:"2-digit",minute:"2-digit"})};
-const show=id=>["home","levels","study","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
+const show=id=>["home","levels","study","quiz","result","board","help","about"].forEach(s=>$(s).classList.toggle("hide",s!==id));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const bestKey=(t,l)=>"best_"+t+"_"+l;
 let topics=[],topic,level,data,list,idx,score,correct,cur,t0,timer,answered,P;
@@ -397,6 +434,10 @@ async function openBoard(id,lv){
   renderBoard($("boardList"),await lbGet(id,bLevel),null,!bLevel);
 }
 $("toBoard").onclick=()=>topics.length&&openBoard(topics[0].id,"");
+$("toHelp").onclick=()=>show("help");
+$("toAbout").onclick=()=>show("about");
+$("helpBack").onclick=()=>show("home");
+$("aboutBack").onclick=()=>show("home");
 
 const home=()=>{init();show("home")};
 $("back").onclick=()=>{clearInterval(timer);home()};
