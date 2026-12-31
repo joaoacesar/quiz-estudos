@@ -1,0 +1,6410 @@
+{
+ "title": "Matemática",
+ "emoji": "🧮",
+ "perRound": 10,
+ "timeLimit": 25,
+ "questions": [
+  {
+   "q": "Quanto é 6 − 1?",
+   "image": "topics/matematica/sub_6_1.svg",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 1 bloco de 6, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 − 2?",
+   "image": "topics/matematica/sub_5_2.svg",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 2 blocos de 5, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 − 3?",
+   "image": "topics/matematica/sub_4_3.svg",
+   "options": [
+    "2",
+    "3",
+    "7",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 3 blocos de 4, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 5?",
+   "image": "topics/matematica/sub_9_5.svg",
+   "options": [
+    "2",
+    "14",
+    "6",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 5 blocos de 9, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 8?",
+   "image": "topics/matematica/sub_9_8.svg",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 8 blocos de 9, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 4?",
+   "image": "topics/matematica/soma_1_4.svg",
+   "options": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 4 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 + 2?",
+   "image": "topics/matematica/soma_8_2.svg",
+   "options": [
+    "9",
+    "12",
+    "8",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 8 + 2 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 − 4?",
+   "image": "topics/matematica/sub_7_4.svg",
+   "options": [
+    "11",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 4 blocos de 7, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 7?",
+   "image": "topics/matematica/soma_1_7.svg",
+   "options": [
+    "8",
+    "6",
+    "10",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 7 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 + 1?",
+   "image": "topics/matematica/soma_7_1.svg",
+   "options": [
+    "10",
+    "8",
+    "7",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 7 + 1 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 − 4?",
+   "image": "topics/matematica/sub_6_4.svg",
+   "options": [
+    "10",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 4 blocos de 6, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 3?",
+   "image": "topics/matematica/soma_2_3.svg",
+   "options": [
+    "1",
+    "5",
+    "6",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 3 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 1?",
+   "image": "topics/matematica/soma_3_1.svg",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 1 = 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 3?",
+   "image": "topics/matematica/soma_1_3.svg",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 3 = 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 − 1?",
+   "image": "topics/matematica/sub_4_1.svg",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 1 bloco de 4, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 − 4?",
+   "image": "topics/matematica/sub_5_4.svg",
+   "options": [
+    "2",
+    "3",
+    "0",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 4 blocos de 5, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 7?",
+   "image": "topics/matematica/sub_8_7.svg",
+   "options": [
+    "15",
+    "0",
+    "3",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 7 blocos de 8, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 4?",
+   "image": "topics/matematica/soma_3_4.svg",
+   "options": [
+    "1",
+    "6",
+    "9",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 4 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 + 3?",
+   "image": "topics/matematica/soma_6_3.svg",
+   "options": [
+    "10",
+    "11",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 6 + 3 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 3?",
+   "image": "topics/matematica/sub_10_3.svg",
+   "options": [
+    "7",
+    "13",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 3 blocos de 10, sobram 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 − 1?",
+   "image": "topics/matematica/sub_2_1.svg",
+   "options": [
+    "0",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 1 bloco de 2, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 6?",
+   "image": "topics/matematica/sub_9_6.svg",
+   "options": [
+    "3",
+    "15",
+    "4",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 6 blocos de 9, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 9?",
+   "image": "topics/matematica/soma_1_9.svg",
+   "options": [
+    "10",
+    "8",
+    "11",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 9 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 + 1?",
+   "image": "topics/matematica/soma_8_1.svg",
+   "options": [
+    "7",
+    "10",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 8 + 1 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 3?",
+   "image": "topics/matematica/sub_8_3.svg",
+   "options": [
+    "5",
+    "11",
+    "6",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 3 blocos de 8, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 9?",
+   "image": "topics/matematica/sub_10_9.svg",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 9 blocos de 10, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 1?",
+   "image": "topics/matematica/sub_10_1.svg",
+   "options": [
+    "9",
+    "8",
+    "7",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 1 bloco de 10, sobram 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 2?",
+   "image": "topics/matematica/sub_9_2.svg",
+   "options": [
+    "9",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 2 blocos de 9, sobram 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 + 4?",
+   "image": "topics/matematica/soma_5_4.svg",
+   "options": [
+    "9",
+    "11",
+    "10",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 5 + 4 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 − 2?",
+   "image": "topics/matematica/sub_7_2.svg",
+   "options": [
+    "5",
+    "7",
+    "3",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 2 blocos de 7, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 4?",
+   "image": "topics/matematica/sub_10_4.svg",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "4"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 4 blocos de 10, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 8?",
+   "image": "topics/matematica/soma_1_8.svg",
+   "options": [
+    "11",
+    "10",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 8 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 + 2?",
+   "image": "topics/matematica/soma_5_2.svg",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 5 + 2 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 6?",
+   "image": "topics/matematica/sub_10_6.svg",
+   "options": [
+    "16",
+    "3",
+    "2",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 6 blocos de 10, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 − 2?",
+   "image": "topics/matematica/sub_4_2.svg",
+   "options": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 2 blocos de 4, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 + 4?",
+   "image": "topics/matematica/soma_4_4.svg",
+   "options": [
+    "6",
+    "0",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 4 + 4 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 + 1?",
+   "image": "topics/matematica/soma_9_1.svg",
+   "options": [
+    "12",
+    "10",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 9 + 1 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 + 4?",
+   "image": "topics/matematica/soma_6_4.svg",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 6 + 4 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 7?",
+   "image": "topics/matematica/soma_3_7.svg",
+   "options": [
+    "12",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 7 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 1?",
+   "image": "topics/matematica/sub_8_1.svg",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 1 bloco de 8, sobram 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 3?",
+   "image": "topics/matematica/soma_3_3.svg",
+   "options": [
+    "4",
+    "0",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 3 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 4?",
+   "image": "topics/matematica/sub_8_4.svg",
+   "options": [
+    "5",
+    "6",
+    "2",
+    "4"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 4 blocos de 8, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 + 3?",
+   "image": "topics/matematica/soma_7_3.svg",
+   "options": [
+    "9",
+    "11",
+    "12",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 7 + 3 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 1?",
+   "image": "topics/matematica/soma_2_1.svg",
+   "options": [
+    "3",
+    "2",
+    "1",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 1 = 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 + 6?",
+   "image": "topics/matematica/soma_4_6.svg",
+   "options": [
+    "11",
+    "10",
+    "8",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 4 + 6 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 2?",
+   "image": "topics/matematica/sub_8_2.svg",
+   "options": [
+    "10",
+    "6",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 2 blocos de 8, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 2?",
+   "image": "topics/matematica/soma_3_2.svg",
+   "options": [
+    "5",
+    "6",
+    "1",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 2 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 + 5?",
+   "image": "topics/matematica/soma_5_5.svg",
+   "options": [
+    "0",
+    "8",
+    "12",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 5 + 5 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 + 1?",
+   "image": "topics/matematica/soma_6_1.svg",
+   "options": [
+    "8",
+    "5",
+    "7",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 6 + 1 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 6?",
+   "image": "topics/matematica/soma_1_6.svg",
+   "options": [
+    "9",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 6 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 5?",
+   "image": "topics/matematica/soma_3_5.svg",
+   "options": [
+    "8",
+    "10",
+    "6",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 5 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 − 1?",
+   "image": "topics/matematica/sub_3_1.svg",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 1 bloco de 3, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 5?",
+   "image": "topics/matematica/soma_1_5.svg",
+   "options": [
+    "8",
+    "4",
+    "6",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 5 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 7?",
+   "image": "topics/matematica/sub_10_7.svg",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 7 blocos de 10, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 + 3?",
+   "image": "topics/matematica/soma_5_3.svg",
+   "options": [
+    "8",
+    "9",
+    "2",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 5 + 3 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 − 2?",
+   "image": "topics/matematica/sub_3_2.svg",
+   "options": [
+    "5",
+    "3",
+    "0",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 2 blocos de 3, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 + 1?",
+   "image": "topics/matematica/soma_4_1.svg",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 4 + 1 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 − 1?",
+   "image": "topics/matematica/sub_5_1.svg",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 1 bloco de 5, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 − 1?",
+   "image": "topics/matematica/sub_7_1.svg",
+   "options": [
+    "6",
+    "7",
+    "4",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 1 bloco de 7, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 − 5?",
+   "image": "topics/matematica/sub_6_5.svg",
+   "options": [
+    "11",
+    "0",
+    "3",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 5 blocos de 6, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 3 + 6?",
+   "image": "topics/matematica/soma_3_6.svg",
+   "options": [
+    "9",
+    "11",
+    "7",
+    "3"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 3 + 6 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 8?",
+   "image": "topics/matematica/soma_2_8.svg",
+   "options": [
+    "8",
+    "12",
+    "10",
+    "9"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 8 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 + 2?",
+   "image": "topics/matematica/soma_4_2.svg",
+   "options": [
+    "6",
+    "2",
+    "7",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 4 + 2 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 + 3?",
+   "image": "topics/matematica/soma_4_3.svg",
+   "options": [
+    "9",
+    "8",
+    "1",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 4 + 3 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 8?",
+   "image": "topics/matematica/sub_10_8.svg",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 8 blocos de 10, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 5?",
+   "image": "topics/matematica/sub_10_5.svg",
+   "options": [
+    "7",
+    "15",
+    "3",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 5 blocos de 10, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 2?",
+   "image": "topics/matematica/soma_1_2.svg",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 2 = 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 − 3?",
+   "image": "topics/matematica/sub_6_3.svg",
+   "options": [
+    "3",
+    "5",
+    "9",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 3 blocos de 6, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 4?",
+   "image": "topics/matematica/soma_2_4.svg",
+   "options": [
+    "8",
+    "6",
+    "7",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 4 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 + 2?",
+   "image": "topics/matematica/soma_6_2.svg",
+   "options": [
+    "4",
+    "7",
+    "6",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 6 + 2 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 6?",
+   "image": "topics/matematica/soma_2_6.svg",
+   "options": [
+    "8",
+    "7",
+    "4",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 6 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 2?",
+   "image": "topics/matematica/soma_2_2.svg",
+   "options": [
+    "5",
+    "6",
+    "4",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 2 = 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 1 + 1?",
+   "image": "topics/matematica/soma_1_1.svg",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 1 + 1 = 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 + 1?",
+   "image": "topics/matematica/soma_5_1.svg",
+   "options": [
+    "4",
+    "6",
+    "7",
+    "5"
+   ],
+   "answer": 1,
+   "explanation": "Juntando os dois grupos de blocos, 5 + 1 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 6 − 2?",
+   "image": "topics/matematica/sub_6_2.svg",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "2"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 2 blocos de 6, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 3?",
+   "image": "topics/matematica/sub_9_3.svg",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 3 blocos de 9, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 − 3?",
+   "image": "topics/matematica/sub_7_3.svg",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 3 blocos de 7, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 5?",
+   "image": "topics/matematica/sub_8_5.svg",
+   "options": [
+    "3",
+    "5",
+    "4",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 5 blocos de 8, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 1?",
+   "image": "topics/matematica/sub_9_1.svg",
+   "options": [
+    "7",
+    "9",
+    "6",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 1 bloco de 9, sobram 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 5 − 3?",
+   "image": "topics/matematica/sub_5_3.svg",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 3 blocos de 5, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 8 − 6?",
+   "image": "topics/matematica/sub_8_6.svg",
+   "options": [
+    "14",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 6 blocos de 8, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 7?",
+   "image": "topics/matematica/sub_9_7.svg",
+   "options": [
+    "4",
+    "2",
+    "0",
+    "1"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 7 blocos de 9, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 9 − 4?",
+   "image": "topics/matematica/sub_9_4.svg",
+   "options": [
+    "13",
+    "3",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "Se você tirar 4 blocos de 9, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 4 + 5?",
+   "image": "topics/matematica/soma_4_5.svg",
+   "options": [
+    "11",
+    "8",
+    "7",
+    "9"
+   ],
+   "answer": 3,
+   "explanation": "Juntando os dois grupos de blocos, 4 + 5 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 5?",
+   "image": "topics/matematica/soma_2_5.svg",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 5 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 10 − 2?",
+   "image": "topics/matematica/sub_10_2.svg",
+   "options": [
+    "12",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "Se você tirar 2 blocos de 10, sobram 8.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 − 6?",
+   "image": "topics/matematica/sub_7_6.svg",
+   "options": [
+    "13",
+    "0",
+    "1",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "Se você tirar 6 blocos de 7, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 − 5?",
+   "image": "topics/matematica/sub_7_5.svg",
+   "options": [
+    "2",
+    "12",
+    "0",
+    "4"
+   ],
+   "answer": 0,
+   "explanation": "Se você tirar 5 blocos de 7, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 7 + 2?",
+   "image": "topics/matematica/soma_7_2.svg",
+   "options": [
+    "9",
+    "8",
+    "5",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Juntando os dois grupos de blocos, 7 + 2 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 2 + 7?",
+   "image": "topics/matematica/soma_2_7.svg",
+   "options": [
+    "10",
+    "5",
+    "9",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Juntando os dois grupos de blocos, 2 + 7 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "q": "Quanto é 20 − 17?",
+   "image": "topics/matematica/sub_20_17.svg",
+   "options": [
+    "13",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 7 = 3.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 + 4?",
+   "image": "topics/matematica/soma_15_4.svg",
+   "options": [
+    "19",
+    "29",
+    "17",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "15 + 4 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 19?",
+   "image": "topics/matematica/soma_1_19.svg",
+   "options": [
+    "18",
+    "20",
+    "30",
+    "10"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 9 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 9?",
+   "image": "topics/matematica/sub_19_9.svg",
+   "options": [
+    "20",
+    "10",
+    "0",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "19 − 9 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 17 − 4?",
+   "image": "topics/matematica/sub_17_4.svg",
+   "options": [
+    "15",
+    "23",
+    "11",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "17 − 4 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 11?",
+   "image": "topics/matematica/sub_13_11.svg",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 13 − 10 = 3. Depois as unidades: 3 − 1 = 2.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 + 7?",
+   "image": "topics/matematica/soma_13_7.svg",
+   "options": [
+    "22",
+    "19",
+    "18",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "13 + 7 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 + 5?",
+   "image": "topics/matematica/soma_14_5.svg",
+   "options": [
+    "18",
+    "19",
+    "17",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "14 + 5 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 12?",
+   "image": "topics/matematica/sub_13_12.svg",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 13 − 10 = 3. Depois as unidades: 3 − 2 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 + 5?",
+   "image": "topics/matematica/soma_13_5.svg",
+   "options": [
+    "17",
+    "20",
+    "18",
+    "28"
+   ],
+   "answer": 2,
+   "explanation": "13 + 5 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 12?",
+   "image": "topics/matematica/soma_1_12.svg",
+   "options": [
+    "3",
+    "13",
+    "14",
+    "11"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 2 = 13.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 + 3?",
+   "image": "topics/matematica/soma_14_3.svg",
+   "options": [
+    "11",
+    "19",
+    "17",
+    "27"
+   ],
+   "answer": 2,
+   "explanation": "14 + 3 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 + 1?",
+   "image": "topics/matematica/soma_14_1.svg",
+   "options": [
+    "13",
+    "16",
+    "15",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "14 + 1 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 4 + 8?",
+   "image": "topics/matematica/soma_4_8.svg",
+   "options": [
+    "14",
+    "12",
+    "2",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "4 + 8 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 17?",
+   "image": "topics/matematica/sub_18_17.svg",
+   "options": [
+    "11",
+    "1",
+    "35",
+    "0"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 18 − 10 = 8. Depois as unidades: 8 − 7 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 9 + 4?",
+   "image": "topics/matematica/soma_9_4.svg",
+   "options": [
+    "13",
+    "23",
+    "12",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "9 + 4 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 11 − 3?",
+   "image": "topics/matematica/sub_11_3.svg",
+   "options": [
+    "6",
+    "14",
+    "9",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "11 − 3 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 5 + 14?",
+   "image": "topics/matematica/soma_5_14.svg",
+   "options": [
+    "21",
+    "20",
+    "18",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 5 + 10 = 15. Depois as unidades: 15 + 4 = 19.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 8 + 12?",
+   "image": "topics/matematica/soma_8_12.svg",
+   "options": [
+    "18",
+    "20",
+    "30",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 8 + 10 = 18. Depois as unidades: 18 + 2 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 5 + 9?",
+   "image": "topics/matematica/soma_5_9.svg",
+   "options": [
+    "12",
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "5 + 9 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 7 + 11?",
+   "image": "topics/matematica/soma_7_11.svg",
+   "options": [
+    "4",
+    "18",
+    "17",
+    "28"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 7 + 10 = 17. Depois as unidades: 17 + 1 = 18.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 2?",
+   "image": "topics/matematica/sub_18_2.svg",
+   "options": [
+    "16",
+    "6",
+    "17",
+    "20"
+   ],
+   "answer": 0,
+   "explanation": "18 − 2 = 16. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 20 − 16?",
+   "image": "topics/matematica/sub_20_16.svg",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 6 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 6 + 14?",
+   "image": "topics/matematica/soma_6_14.svg",
+   "options": [
+    "22",
+    "20",
+    "30",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 6 + 10 = 16. Depois as unidades: 16 + 4 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 16 − 11?",
+   "image": "topics/matematica/sub_16_11.svg",
+   "options": [
+    "5",
+    "27",
+    "7",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 16 − 10 = 6. Depois as unidades: 6 − 1 = 5.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 12 + 6?",
+   "image": "topics/matematica/soma_12_6.svg",
+   "options": [
+    "18",
+    "19",
+    "17",
+    "16"
+   ],
+   "answer": 0,
+   "explanation": "12 + 6 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 − 4?",
+   "image": "topics/matematica/sub_14_4.svg",
+   "options": [
+    "10",
+    "18",
+    "0",
+    "9"
+   ],
+   "answer": 0,
+   "explanation": "14 − 4 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 3?",
+   "image": "topics/matematica/sub_13_3.svg",
+   "options": [
+    "12",
+    "10",
+    "0",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "13 − 3 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 8?",
+   "image": "topics/matematica/sub_13_8.svg",
+   "options": [
+    "21",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "13 − 8 = 5. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 11 − 9?",
+   "image": "topics/matematica/sub_11_9.svg",
+   "options": [
+    "20",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 2,
+   "explanation": "11 − 9 = 2. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 − 13?",
+   "image": "topics/matematica/sub_14_13.svg",
+   "options": [
+    "1",
+    "3",
+    "27",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 14 − 10 = 4. Depois as unidades: 4 − 3 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 + 6?",
+   "image": "topics/matematica/soma_14_6.svg",
+   "options": [
+    "21",
+    "20",
+    "19",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "14 + 6 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 9 + 3?",
+   "image": "topics/matematica/soma_9_3.svg",
+   "options": [
+    "6",
+    "13",
+    "12",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "9 + 3 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 3?",
+   "image": "topics/matematica/sub_19_3.svg",
+   "options": [
+    "26",
+    "6",
+    "16",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "19 − 3 = 16. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 5 + 15?",
+   "image": "topics/matematica/soma_5_15.svg",
+   "options": [
+    "10",
+    "21",
+    "20",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 5 + 10 = 15. Depois as unidades: 15 + 5 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 6 + 7?",
+   "image": "topics/matematica/soma_6_7.svg",
+   "options": [
+    "3",
+    "14",
+    "23",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "6 + 7 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 6?",
+   "image": "topics/matematica/sub_15_6.svg",
+   "options": [
+    "10",
+    "8",
+    "9",
+    "21"
+   ],
+   "answer": 2,
+   "explanation": "15 − 6 = 9. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 10?",
+   "image": "topics/matematica/sub_18_10.svg",
+   "options": [
+    "7",
+    "8",
+    "18",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "18 − 10 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 16 − 15?",
+   "image": "topics/matematica/sub_16_15.svg",
+   "options": [
+    "11",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 16 − 10 = 6. Depois as unidades: 6 − 5 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 7 + 13?",
+   "image": "topics/matematica/soma_7_13.svg",
+   "options": [
+    "6",
+    "19",
+    "20",
+    "30"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 7 + 10 = 17. Depois as unidades: 17 + 3 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 15?",
+   "image": "topics/matematica/soma_1_15.svg",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "26"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 5 = 16.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 11?",
+   "image": "topics/matematica/soma_1_11.svg",
+   "options": [
+    "12",
+    "10",
+    "2",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 1 = 12.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 20 − 3?",
+   "image": "topics/matematica/sub_20_3.svg",
+   "options": [
+    "15",
+    "23",
+    "27",
+    "17"
+   ],
+   "answer": 3,
+   "explanation": "20 − 3 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 7?",
+   "image": "topics/matematica/sub_18_7.svg",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "18 − 7 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 11 + 3?",
+   "image": "topics/matematica/soma_11_3.svg",
+   "options": [
+    "14",
+    "16",
+    "8",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "11 + 3 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 15?",
+   "image": "topics/matematica/sub_19_15.svg",
+   "options": [
+    "4",
+    "6",
+    "3",
+    "34"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 19 − 10 = 9. Depois as unidades: 9 − 5 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 12 + 5?",
+   "image": "topics/matematica/soma_12_5.svg",
+   "options": [
+    "17",
+    "15",
+    "18",
+    "27"
+   ],
+   "answer": 0,
+   "explanation": "12 + 5 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 10 + 10?",
+   "image": "topics/matematica/soma_10_10.svg",
+   "options": [
+    "22",
+    "10",
+    "20",
+    "18"
+   ],
+   "answer": 2,
+   "explanation": "10 + 10 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 20 − 2?",
+   "image": "topics/matematica/sub_20_2.svg",
+   "options": [
+    "20",
+    "22",
+    "28",
+    "18"
+   ],
+   "answer": 3,
+   "explanation": "20 − 2 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 3?",
+   "image": "topics/matematica/sub_15_3.svg",
+   "options": [
+    "22",
+    "10",
+    "2",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "15 − 3 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 16?",
+   "image": "topics/matematica/soma_1_16.svg",
+   "options": [
+    "17",
+    "18",
+    "27",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 6 = 17.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 14?",
+   "image": "topics/matematica/sub_18_14.svg",
+   "options": [
+    "4",
+    "2",
+    "32",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 18 − 10 = 8. Depois as unidades: 8 − 4 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 12 + 2?",
+   "image": "topics/matematica/soma_12_2.svg",
+   "options": [
+    "4",
+    "24",
+    "10",
+    "14"
+   ],
+   "answer": 3,
+   "explanation": "12 + 2 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 9?",
+   "image": "topics/matematica/sub_13_9.svg",
+   "options": [
+    "3",
+    "22",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "explanation": "13 − 9 = 4. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 2 + 15?",
+   "image": "topics/matematica/soma_2_15.svg",
+   "options": [
+    "7",
+    "16",
+    "17",
+    "27"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 2 + 10 = 12. Depois as unidades: 12 + 5 = 17.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 20 − 15?",
+   "image": "topics/matematica/sub_20_15.svg",
+   "options": [
+    "7",
+    "5",
+    "15",
+    "3"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 5 = 5.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 17 − 6?",
+   "image": "topics/matematica/sub_17_6.svg",
+   "options": [
+    "10",
+    "13",
+    "1",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "17 − 6 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 16 − 4?",
+   "image": "topics/matematica/sub_16_4.svg",
+   "options": [
+    "12",
+    "2",
+    "13",
+    "11"
+   ],
+   "answer": 0,
+   "explanation": "16 − 4 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 5 + 10?",
+   "image": "topics/matematica/soma_5_10.svg",
+   "options": [
+    "25",
+    "15",
+    "13",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "5 + 10 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 9 + 9?",
+   "image": "topics/matematica/soma_9_9.svg",
+   "options": [
+    "19",
+    "16",
+    "20",
+    "18"
+   ],
+   "answer": 3,
+   "explanation": "9 + 9 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 14?",
+   "image": "topics/matematica/soma_1_14.svg",
+   "options": [
+    "17",
+    "15",
+    "25",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 4 = 15.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 8?",
+   "image": "topics/matematica/sub_18_8.svg",
+   "options": [
+    "20",
+    "8",
+    "12",
+    "10"
+   ],
+   "answer": 3,
+   "explanation": "18 − 8 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 2?",
+   "image": "topics/matematica/sub_15_2.svg",
+   "options": [
+    "12",
+    "13",
+    "3",
+    "11"
+   ],
+   "answer": 1,
+   "explanation": "15 − 2 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 17 − 13?",
+   "image": "topics/matematica/sub_17_13.svg",
+   "options": [
+    "4",
+    "14",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 17 − 10 = 7. Depois as unidades: 7 − 3 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 8 + 5?",
+   "image": "topics/matematica/soma_8_5.svg",
+   "options": [
+    "12",
+    "3",
+    "15",
+    "13"
+   ],
+   "answer": 3,
+   "explanation": "8 + 5 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 8 + 3?",
+   "image": "topics/matematica/soma_8_3.svg",
+   "options": [
+    "12",
+    "9",
+    "11",
+    "1"
+   ],
+   "answer": 2,
+   "explanation": "8 + 3 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 11?",
+   "image": "topics/matematica/sub_19_11.svg",
+   "options": [
+    "10",
+    "30",
+    "8",
+    "7"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 19 − 10 = 9. Depois as unidades: 9 − 1 = 8.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 5?",
+   "image": "topics/matematica/sub_13_5.svg",
+   "options": [
+    "8",
+    "7",
+    "9",
+    "6"
+   ],
+   "answer": 0,
+   "explanation": "13 − 5 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 1 + 18?",
+   "image": "topics/matematica/soma_1_18.svg",
+   "options": [
+    "29",
+    "20",
+    "18",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 8 = 19.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 17 − 14?",
+   "image": "topics/matematica/sub_17_14.svg",
+   "options": [
+    "3",
+    "1",
+    "4",
+    "31"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 17 − 10 = 7. Depois as unidades: 7 − 4 = 3.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 12 − 11?",
+   "image": "topics/matematica/sub_12_11.svg",
+   "options": [
+    "11",
+    "3",
+    "23",
+    "1"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 12 − 10 = 2. Depois as unidades: 2 − 1 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 8 + 7?",
+   "image": "topics/matematica/soma_8_7.svg",
+   "options": [
+    "25",
+    "17",
+    "1",
+    "15"
+   ],
+   "answer": 3,
+   "explanation": "8 + 7 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 + 3?",
+   "image": "topics/matematica/soma_15_3.svg",
+   "options": [
+    "18",
+    "8",
+    "20",
+    "19"
+   ],
+   "answer": 0,
+   "explanation": "15 + 3 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 2 + 14?",
+   "image": "topics/matematica/soma_2_14.svg",
+   "options": [
+    "16",
+    "14",
+    "26",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 2 + 10 = 12. Depois as unidades: 12 + 4 = 16.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 2 + 18?",
+   "image": "topics/matematica/soma_2_18.svg",
+   "options": [
+    "20",
+    "19",
+    "22",
+    "30"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 2 + 10 = 12. Depois as unidades: 12 + 8 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 4?",
+   "image": "topics/matematica/sub_15_4.svg",
+   "options": [
+    "9",
+    "12",
+    "21",
+    "11"
+   ],
+   "answer": 3,
+   "explanation": "15 − 4 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 12 − 4?",
+   "image": "topics/matematica/sub_12_4.svg",
+   "options": [
+    "6",
+    "7",
+    "10",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "12 − 4 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 20 − 12?",
+   "image": "topics/matematica/sub_20_12.svg",
+   "options": [
+    "8",
+    "10",
+    "6",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 2 = 8.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 10 + 5?",
+   "image": "topics/matematica/soma_10_5.svg",
+   "options": [
+    "25",
+    "5",
+    "15",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "10 + 5 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 7 + 10?",
+   "image": "topics/matematica/soma_7_10.svg",
+   "options": [
+    "17",
+    "18",
+    "27",
+    "15"
+   ],
+   "answer": 0,
+   "explanation": "7 + 10 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 − 8?",
+   "image": "topics/matematica/sub_14_8.svg",
+   "options": [
+    "7",
+    "8",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "explanation": "14 − 8 = 6. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 6 + 12?",
+   "image": "topics/matematica/soma_6_12.svg",
+   "options": [
+    "17",
+    "20",
+    "18",
+    "8"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 6 + 10 = 16. Depois as unidades: 16 + 2 = 18.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 14?",
+   "image": "topics/matematica/sub_15_14.svg",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 15 − 10 = 5. Depois as unidades: 5 − 4 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 − 10?",
+   "image": "topics/matematica/sub_14_10.svg",
+   "options": [
+    "6",
+    "4",
+    "14",
+    "24"
+   ],
+   "answer": 1,
+   "explanation": "14 − 10 = 4. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 7 + 6?",
+   "image": "topics/matematica/soma_7_6.svg",
+   "options": [
+    "13",
+    "14",
+    "12",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "7 + 6 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 12 + 7?",
+   "image": "topics/matematica/soma_12_7.svg",
+   "options": [
+    "21",
+    "19",
+    "29",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "12 + 7 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 4 + 15?",
+   "image": "topics/matematica/soma_4_15.svg",
+   "options": [
+    "21",
+    "9",
+    "19",
+    "29"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 4 + 10 = 14. Depois as unidades: 14 + 5 = 19.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 + 2?",
+   "image": "topics/matematica/soma_18_2.svg",
+   "options": [
+    "18",
+    "20",
+    "16",
+    "21"
+   ],
+   "answer": 1,
+   "explanation": "18 + 2 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 6?",
+   "image": "topics/matematica/sub_19_6.svg",
+   "options": [
+    "3",
+    "13",
+    "23",
+    "25"
+   ],
+   "answer": 1,
+   "explanation": "19 − 6 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 5?",
+   "image": "topics/matematica/sub_19_5.svg",
+   "options": [
+    "14",
+    "4",
+    "15",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "19 − 5 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 14 − 7?",
+   "image": "topics/matematica/sub_14_7.svg",
+   "options": [
+    "8",
+    "17",
+    "9",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "14 − 7 = 7. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 11 − 10?",
+   "image": "topics/matematica/sub_11_10.svg",
+   "options": [
+    "3",
+    "1",
+    "11",
+    "0"
+   ],
+   "answer": 1,
+   "explanation": "11 − 10 = 1. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 11 − 8?",
+   "image": "topics/matematica/sub_11_8.svg",
+   "options": [
+    "3",
+    "19",
+    "2",
+    "13"
+   ],
+   "answer": 0,
+   "explanation": "11 − 8 = 3. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 7 + 9?",
+   "image": "topics/matematica/soma_7_9.svg",
+   "options": [
+    "15",
+    "18",
+    "16",
+    "14"
+   ],
+   "answer": 2,
+   "explanation": "7 + 9 = 16. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 10 + 9?",
+   "image": "topics/matematica/soma_10_9.svg",
+   "options": [
+    "1",
+    "17",
+    "19",
+    "29"
+   ],
+   "answer": 2,
+   "explanation": "10 + 9 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 5 + 6?",
+   "image": "topics/matematica/soma_5_6.svg",
+   "options": [
+    "12",
+    "11",
+    "1",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "5 + 6 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 10?",
+   "image": "topics/matematica/sub_15_10.svg",
+   "options": [
+    "7",
+    "25",
+    "15",
+    "5"
+   ],
+   "answer": 3,
+   "explanation": "15 − 10 = 5. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 4?",
+   "image": "topics/matematica/sub_18_4.svg",
+   "options": [
+    "22",
+    "4",
+    "14",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "18 − 4 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 11 + 1?",
+   "image": "topics/matematica/soma_11_1.svg",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "11 + 1 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 20 − 10?",
+   "image": "topics/matematica/sub_20_10.svg",
+   "options": [
+    "20",
+    "10",
+    "30",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "20 − 10 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 5?",
+   "image": "topics/matematica/sub_18_5.svg",
+   "options": [
+    "11",
+    "13",
+    "14",
+    "12"
+   ],
+   "answer": 1,
+   "explanation": "18 − 5 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 6 + 6?",
+   "image": "topics/matematica/soma_6_6.svg",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "13"
+   ],
+   "answer": 1,
+   "explanation": "6 + 6 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 5 + 7?",
+   "image": "topics/matematica/soma_5_7.svg",
+   "options": [
+    "11",
+    "12",
+    "22",
+    "14"
+   ],
+   "answer": 1,
+   "explanation": "5 + 7 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 9 + 8?",
+   "image": "topics/matematica/soma_9_8.svg",
+   "options": [
+    "18",
+    "19",
+    "17",
+    "16"
+   ],
+   "answer": 2,
+   "explanation": "9 + 8 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 13 − 2?",
+   "image": "topics/matematica/sub_13_2.svg",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "9"
+   ],
+   "answer": 1,
+   "explanation": "13 − 2 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 19 − 13?",
+   "image": "topics/matematica/sub_19_13.svg",
+   "options": [
+    "8",
+    "6",
+    "4",
+    "16"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 19 − 10 = 9. Depois as unidades: 9 − 3 = 6.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 18 − 12?",
+   "image": "topics/matematica/sub_18_12.svg",
+   "options": [
+    "6",
+    "16",
+    "8",
+    "7"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 18 − 10 = 8. Depois as unidades: 8 − 2 = 6.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 16 + 3?",
+   "image": "topics/matematica/soma_16_3.svg",
+   "options": [
+    "29",
+    "19",
+    "9",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "16 + 3 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 15 − 12?",
+   "image": "topics/matematica/sub_15_12.svg",
+   "options": [
+    "3",
+    "2",
+    "27",
+    "1"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 15 − 10 = 5. Depois as unidades: 5 − 2 = 3.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 4 + 12?",
+   "image": "topics/matematica/soma_4_12.svg",
+   "options": [
+    "16",
+    "6",
+    "15",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 4 + 10 = 14. Depois as unidades: 14 + 2 = 16.",
+   "difficulty": "media"
+  },
+  {
+   "q": "Quanto é 90 − 24?",
+   "image": "topics/matematica/sub_90_24.svg",
+   "options": [
+    "76",
+    "114",
+    "66",
+    "67"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 90 − 20 = 70. Depois as unidades: 70 − 4 = 66.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 86 − 77?",
+   "image": "topics/matematica/sub_86_77.svg",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "8"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 86 − 70 = 16. Depois as unidades: 16 − 7 = 9.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 95 − 43?",
+   "image": "topics/matematica/sub_95_43.svg",
+   "options": [
+    "138",
+    "51",
+    "42",
+    "52"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 95 − 40 = 55. Depois as unidades: 55 − 3 = 52.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 28 + 34?",
+   "image": "topics/matematica/soma_28_34.svg",
+   "options": [
+    "63",
+    "62",
+    "60",
+    "52"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 28 + 30 = 58. Depois as unidades: 58 + 4 = 62.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 18 + 62?",
+   "image": "topics/matematica/soma_18_62.svg",
+   "options": [
+    "79",
+    "80",
+    "44",
+    "90"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 18 + 60 = 78. Depois as unidades: 78 + 2 = 80.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 35 + 54?",
+   "image": "topics/matematica/soma_35_54.svg",
+   "options": [
+    "88",
+    "91",
+    "99",
+    "89"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 35 + 50 = 85. Depois as unidades: 85 + 4 = 89.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 32 + 35?",
+   "image": "topics/matematica/soma_32_35.svg",
+   "options": [
+    "66",
+    "67",
+    "77",
+    "68"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 32 + 30 = 62. Depois as unidades: 62 + 5 = 67.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 42 + 35?",
+   "image": "topics/matematica/soma_42_35.svg",
+   "options": [
+    "78",
+    "67",
+    "77",
+    "87"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 42 + 30 = 72. Depois as unidades: 72 + 5 = 77.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 36 + 40?",
+   "image": "topics/matematica/soma_36_40.svg",
+   "options": [
+    "86",
+    "66",
+    "76",
+    "74"
+   ],
+   "answer": 2,
+   "explanation": "36 + 40 = 76. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 49 + 22?",
+   "image": "topics/matematica/soma_49_22.svg",
+   "options": [
+    "69",
+    "72",
+    "27",
+    "71"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 49 + 20 = 69. Depois as unidades: 69 + 2 = 71.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 55 + 40?",
+   "image": "topics/matematica/soma_55_40.svg",
+   "options": [
+    "105",
+    "85",
+    "97",
+    "95"
+   ],
+   "answer": 3,
+   "explanation": "55 + 40 = 95. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 15 + 19?",
+   "image": "topics/matematica/soma_15_19.svg",
+   "options": [
+    "32",
+    "34",
+    "24",
+    "33"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 15 + 10 = 25. Depois as unidades: 25 + 9 = 34.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 36 + 54?",
+   "image": "topics/matematica/soma_36_54.svg",
+   "options": [
+    "80",
+    "90",
+    "91",
+    "100"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 36 + 50 = 86. Depois as unidades: 86 + 4 = 90.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 50 + 34?",
+   "image": "topics/matematica/soma_50_34.svg",
+   "options": [
+    "74",
+    "84",
+    "82",
+    "83"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 50 + 30 = 80. Depois as unidades: 80 + 4 = 84.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 76 − 52?",
+   "image": "topics/matematica/sub_76_52.svg",
+   "options": [
+    "14",
+    "25",
+    "24",
+    "26"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 76 − 50 = 26. Depois as unidades: 26 − 2 = 24.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 38 + 43?",
+   "image": "topics/matematica/soma_38_43.svg",
+   "options": [
+    "5",
+    "82",
+    "79",
+    "81"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 38 + 40 = 78. Depois as unidades: 78 + 3 = 81.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 96 − 23?",
+   "image": "topics/matematica/sub_96_23.svg",
+   "options": [
+    "119",
+    "73",
+    "83",
+    "71"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 96 − 20 = 76. Depois as unidades: 76 − 3 = 73.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 79 − 71?",
+   "image": "topics/matematica/sub_79_71.svg",
+   "options": [
+    "8",
+    "10",
+    "7",
+    "18"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 79 − 70 = 9. Depois as unidades: 9 − 1 = 8.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 56 − 28?",
+   "image": "topics/matematica/sub_56_28.svg",
+   "options": [
+    "26",
+    "84",
+    "28",
+    "38"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 56 − 20 = 36. Depois as unidades: 36 − 8 = 28.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 31 + 28?",
+   "image": "topics/matematica/soma_31_28.svg",
+   "options": [
+    "59",
+    "69",
+    "3",
+    "60"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 31 + 20 = 51. Depois as unidades: 51 + 8 = 59.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 25 + 46?",
+   "image": "topics/matematica/soma_25_46.svg",
+   "options": [
+    "21",
+    "73",
+    "61",
+    "71"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 25 + 40 = 65. Depois as unidades: 65 + 6 = 71.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 57 + 36?",
+   "image": "topics/matematica/soma_57_36.svg",
+   "options": [
+    "21",
+    "95",
+    "92",
+    "93"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 57 + 30 = 87. Depois as unidades: 87 + 6 = 93.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 81 − 18?",
+   "image": "topics/matematica/sub_81_18.svg",
+   "options": [
+    "63",
+    "53",
+    "62",
+    "99"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 81 − 10 = 71. Depois as unidades: 71 − 8 = 63.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 62 − 44?",
+   "image": "topics/matematica/sub_62_44.svg",
+   "options": [
+    "20",
+    "16",
+    "18",
+    "17"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 62 − 40 = 22. Depois as unidades: 22 − 4 = 18.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 48 − 27?",
+   "image": "topics/matematica/sub_48_27.svg",
+   "options": [
+    "31",
+    "21",
+    "20",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 48 − 20 = 28. Depois as unidades: 28 − 7 = 21.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 17 + 36?",
+   "image": "topics/matematica/soma_17_36.svg",
+   "options": [
+    "54",
+    "51",
+    "53",
+    "52"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 17 + 30 = 47. Depois as unidades: 47 + 6 = 53.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 23 + 71?",
+   "image": "topics/matematica/soma_23_71.svg",
+   "options": [
+    "92",
+    "48",
+    "84",
+    "94"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 23 + 70 = 93. Depois as unidades: 93 + 1 = 94.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 24 + 11?",
+   "image": "topics/matematica/soma_24_11.svg",
+   "options": [
+    "37",
+    "45",
+    "13",
+    "35"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 24 + 10 = 34. Depois as unidades: 34 + 1 = 35.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 39 + 53?",
+   "image": "topics/matematica/soma_39_53.svg",
+   "options": [
+    "92",
+    "102",
+    "94",
+    "91"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 39 + 50 = 89. Depois as unidades: 89 + 3 = 92.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 45 + 38?",
+   "image": "topics/matematica/soma_45_38.svg",
+   "options": [
+    "84",
+    "93",
+    "7",
+    "83"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 45 + 30 = 75. Depois as unidades: 75 + 8 = 83.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 56 − 17?",
+   "image": "topics/matematica/sub_56_17.svg",
+   "options": [
+    "49",
+    "29",
+    "39",
+    "38"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 56 − 10 = 46. Depois as unidades: 46 − 7 = 39.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 26 − 14?",
+   "image": "topics/matematica/sub_26_14.svg",
+   "options": [
+    "12",
+    "11",
+    "22",
+    "10"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 26 − 10 = 16. Depois as unidades: 16 − 4 = 12.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 86 − 39?",
+   "image": "topics/matematica/sub_86_39.svg",
+   "options": [
+    "49",
+    "125",
+    "48",
+    "47"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 86 − 30 = 56. Depois as unidades: 56 − 9 = 47.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 23 + 37?",
+   "image": "topics/matematica/soma_23_37.svg",
+   "options": [
+    "50",
+    "59",
+    "60",
+    "70"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 23 + 30 = 53. Depois as unidades: 53 + 7 = 60.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 66 + 14?",
+   "image": "topics/matematica/soma_66_14.svg",
+   "options": [
+    "78",
+    "90",
+    "81",
+    "80"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 66 + 10 = 76. Depois as unidades: 76 + 4 = 80.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 28 − 19?",
+   "image": "topics/matematica/sub_28_19.svg",
+   "options": [
+    "19",
+    "8",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 28 − 10 = 18. Depois as unidades: 18 − 9 = 9.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 29 + 65?",
+   "image": "topics/matematica/soma_29_65.svg",
+   "options": [
+    "94",
+    "104",
+    "84",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 29 + 60 = 89. Depois as unidades: 89 + 5 = 94.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 20 + 79?",
+   "image": "topics/matematica/soma_20_79.svg",
+   "options": [
+    "100",
+    "89",
+    "97",
+    "99"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 20 + 70 = 90. Depois as unidades: 90 + 9 = 99.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 21 + 33?",
+   "image": "topics/matematica/soma_21_33.svg",
+   "options": [
+    "12",
+    "53",
+    "54",
+    "44"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 21 + 30 = 51. Depois as unidades: 51 + 3 = 54.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 48 − 36?",
+   "image": "topics/matematica/sub_48_36.svg",
+   "options": [
+    "13",
+    "12",
+    "14",
+    "84"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 48 − 30 = 18. Depois as unidades: 18 − 6 = 12.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 81 + 11?",
+   "image": "topics/matematica/soma_81_11.svg",
+   "options": [
+    "91",
+    "93",
+    "92",
+    "102"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 81 + 10 = 91. Depois as unidades: 91 + 1 = 92.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 74 − 21?",
+   "image": "topics/matematica/sub_74_21.svg",
+   "options": [
+    "43",
+    "95",
+    "53",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 74 − 20 = 54. Depois as unidades: 54 − 1 = 53.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 99 − 43?",
+   "image": "topics/matematica/sub_99_43.svg",
+   "options": [
+    "142",
+    "54",
+    "56",
+    "58"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 99 − 40 = 59. Depois as unidades: 59 − 3 = 56.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 68 + 27?",
+   "image": "topics/matematica/soma_68_27.svg",
+   "options": [
+    "105",
+    "95",
+    "85",
+    "97"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 68 + 20 = 88. Depois as unidades: 88 + 7 = 95.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 15 + 81?",
+   "image": "topics/matematica/soma_15_81.svg",
+   "options": [
+    "95",
+    "66",
+    "94",
+    "96"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 15 + 80 = 95. Depois as unidades: 95 + 1 = 96.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 20 + 30?",
+   "image": "topics/matematica/soma_20_30.svg",
+   "options": [
+    "51",
+    "50",
+    "10",
+    "40"
+   ],
+   "answer": 1,
+   "explanation": "20 + 30 = 50. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 12 + 38?",
+   "image": "topics/matematica/soma_12_38.svg",
+   "options": [
+    "40",
+    "50",
+    "60",
+    "52"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 12 + 30 = 42. Depois as unidades: 42 + 8 = 50.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 56 − 32?",
+   "image": "topics/matematica/sub_56_32.svg",
+   "options": [
+    "24",
+    "34",
+    "25",
+    "14"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 56 − 30 = 26. Depois as unidades: 26 − 2 = 24.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 97 − 33?",
+   "image": "topics/matematica/sub_97_33.svg",
+   "options": [
+    "64",
+    "63",
+    "65",
+    "62"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 97 − 30 = 67. Depois as unidades: 67 − 3 = 64.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 61 + 25?",
+   "image": "topics/matematica/soma_61_25.svg",
+   "options": [
+    "86",
+    "36",
+    "87",
+    "88"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 61 + 20 = 81. Depois as unidades: 81 + 5 = 86.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 75 − 17?",
+   "image": "topics/matematica/sub_75_17.svg",
+   "options": [
+    "48",
+    "58",
+    "59",
+    "57"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 75 − 10 = 65. Depois as unidades: 65 − 7 = 58.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 60 − 22?",
+   "image": "topics/matematica/sub_60_22.svg",
+   "options": [
+    "38",
+    "37",
+    "28",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 60 − 20 = 40. Depois as unidades: 40 − 2 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 22 + 16?",
+   "image": "topics/matematica/soma_22_16.svg",
+   "options": [
+    "39",
+    "36",
+    "28",
+    "38"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 22 + 10 = 32. Depois as unidades: 32 + 6 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 71 + 20?",
+   "image": "topics/matematica/soma_71_20.svg",
+   "options": [
+    "93",
+    "101",
+    "51",
+    "91"
+   ],
+   "answer": 3,
+   "explanation": "71 + 20 = 91. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 17 + 29?",
+   "image": "topics/matematica/soma_17_29.svg",
+   "options": [
+    "12",
+    "44",
+    "45",
+    "46"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 17 + 20 = 37. Depois as unidades: 37 + 9 = 46.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 66 − 59?",
+   "image": "topics/matematica/sub_66_59.svg",
+   "options": [
+    "125",
+    "6",
+    "17",
+    "7"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 66 − 50 = 16. Depois as unidades: 16 − 9 = 7.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 90 − 37?",
+   "image": "topics/matematica/sub_90_37.svg",
+   "options": [
+    "52",
+    "63",
+    "53",
+    "55"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 90 − 30 = 60. Depois as unidades: 60 − 7 = 53.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 34 − 17?",
+   "image": "topics/matematica/sub_34_17.svg",
+   "options": [
+    "7",
+    "17",
+    "18",
+    "51"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 34 − 10 = 24. Depois as unidades: 24 − 7 = 17.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 95 − 79?",
+   "image": "topics/matematica/sub_95_79.svg",
+   "options": [
+    "174",
+    "16",
+    "17",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 95 − 70 = 25. Depois as unidades: 25 − 9 = 16.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 39 + 42?",
+   "image": "topics/matematica/soma_39_42.svg",
+   "options": [
+    "82",
+    "83",
+    "71",
+    "81"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 39 + 40 = 79. Depois as unidades: 79 + 2 = 81.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 83 − 27?",
+   "image": "topics/matematica/sub_83_27.svg",
+   "options": [
+    "66",
+    "54",
+    "56",
+    "57"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 83 − 20 = 63. Depois as unidades: 63 − 7 = 56.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 22 + 65?",
+   "image": "topics/matematica/soma_22_65.svg",
+   "options": [
+    "43",
+    "89",
+    "85",
+    "87"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 22 + 60 = 82. Depois as unidades: 82 + 5 = 87.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 46 − 27?",
+   "image": "topics/matematica/sub_46_27.svg",
+   "options": [
+    "9",
+    "20",
+    "29",
+    "19"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 46 − 20 = 26. Depois as unidades: 26 − 7 = 19.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 88 − 15?",
+   "image": "topics/matematica/sub_88_15.svg",
+   "options": [
+    "72",
+    "74",
+    "73",
+    "71"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 88 − 10 = 78. Depois as unidades: 78 − 5 = 73.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 52 − 12?",
+   "image": "topics/matematica/sub_52_12.svg",
+   "options": [
+    "30",
+    "40",
+    "39",
+    "64"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 52 − 10 = 42. Depois as unidades: 42 − 2 = 40.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 75 − 24?",
+   "image": "topics/matematica/sub_75_24.svg",
+   "options": [
+    "51",
+    "41",
+    "61",
+    "49"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 75 − 20 = 55. Depois as unidades: 55 − 4 = 51.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 41 − 18?",
+   "image": "topics/matematica/sub_41_18.svg",
+   "options": [
+    "13",
+    "24",
+    "21",
+    "23"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 41 − 10 = 31. Depois as unidades: 31 − 8 = 23.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 90 − 14?",
+   "image": "topics/matematica/sub_90_14.svg",
+   "options": [
+    "76",
+    "74",
+    "77",
+    "104"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 90 − 10 = 80. Depois as unidades: 80 − 4 = 76.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 82 − 35?",
+   "image": "topics/matematica/sub_82_35.svg",
+   "options": [
+    "57",
+    "46",
+    "47",
+    "37"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 82 − 30 = 52. Depois as unidades: 52 − 5 = 47.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 61 − 20?",
+   "image": "topics/matematica/sub_61_20.svg",
+   "options": [
+    "43",
+    "39",
+    "41",
+    "81"
+   ],
+   "answer": 2,
+   "explanation": "61 − 20 = 41. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 52 + 25?",
+   "image": "topics/matematica/soma_52_25.svg",
+   "options": [
+    "78",
+    "77",
+    "76",
+    "27"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 52 + 20 = 72. Depois as unidades: 72 + 5 = 77.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 93 − 27?",
+   "image": "topics/matematica/sub_93_27.svg",
+   "options": [
+    "66",
+    "120",
+    "64",
+    "65"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 93 − 20 = 73. Depois as unidades: 73 − 7 = 66.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 97 − 73?",
+   "image": "topics/matematica/sub_97_73.svg",
+   "options": [
+    "24",
+    "25",
+    "22",
+    "23"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 97 − 70 = 27. Depois as unidades: 27 − 3 = 24.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 11 + 68?",
+   "image": "topics/matematica/soma_11_68.svg",
+   "options": [
+    "89",
+    "78",
+    "69",
+    "79"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 11 + 60 = 71. Depois as unidades: 71 + 8 = 79.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 89 − 70?",
+   "image": "topics/matematica/sub_89_70.svg",
+   "options": [
+    "20",
+    "19",
+    "18",
+    "17"
+   ],
+   "answer": 1,
+   "explanation": "89 − 70 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 71 − 32?",
+   "image": "topics/matematica/sub_71_32.svg",
+   "options": [
+    "49",
+    "37",
+    "39",
+    "29"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 71 − 30 = 41. Depois as unidades: 41 − 2 = 39.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 96 − 41?",
+   "image": "topics/matematica/sub_96_41.svg",
+   "options": [
+    "45",
+    "56",
+    "54",
+    "55"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 96 − 40 = 56. Depois as unidades: 56 − 1 = 55.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 86 − 54?",
+   "image": "topics/matematica/sub_86_54.svg",
+   "options": [
+    "33",
+    "140",
+    "31",
+    "32"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 86 − 50 = 36. Depois as unidades: 36 − 4 = 32.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 54 + 32?",
+   "image": "topics/matematica/soma_54_32.svg",
+   "options": [
+    "85",
+    "76",
+    "87",
+    "86"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 54 + 30 = 84. Depois as unidades: 84 + 2 = 86.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 88 − 74?",
+   "image": "topics/matematica/sub_88_74.svg",
+   "options": [
+    "4",
+    "24",
+    "13",
+    "14"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 88 − 70 = 18. Depois as unidades: 18 − 4 = 14.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 46 + 41?",
+   "image": "topics/matematica/soma_46_41.svg",
+   "options": [
+    "87",
+    "97",
+    "77",
+    "89"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 46 + 40 = 86. Depois as unidades: 86 + 1 = 87.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 34 + 26?",
+   "image": "topics/matematica/soma_34_26.svg",
+   "options": [
+    "59",
+    "60",
+    "62",
+    "61"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 34 + 20 = 54. Depois as unidades: 54 + 6 = 60.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 13 + 49?",
+   "image": "topics/matematica/soma_13_49.svg",
+   "options": [
+    "61",
+    "52",
+    "62",
+    "60"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 13 + 40 = 53. Depois as unidades: 53 + 9 = 62.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 53 − 31?",
+   "image": "topics/matematica/sub_53_31.svg",
+   "options": [
+    "22",
+    "32",
+    "12",
+    "84"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 53 − 30 = 23. Depois as unidades: 23 − 1 = 22.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 44 − 36?",
+   "image": "topics/matematica/sub_44_36.svg",
+   "options": [
+    "9",
+    "8",
+    "80",
+    "18"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 44 − 30 = 14. Depois as unidades: 14 − 6 = 8.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 85 − 77?",
+   "image": "topics/matematica/sub_85_77.svg",
+   "options": [
+    "7",
+    "6",
+    "9",
+    "8"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 85 − 70 = 15. Depois as unidades: 15 − 7 = 8.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 77 − 38?",
+   "image": "topics/matematica/sub_77_38.svg",
+   "options": [
+    "41",
+    "115",
+    "39",
+    "38"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 77 − 30 = 47. Depois as unidades: 47 − 8 = 39.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 51 − 29?",
+   "image": "topics/matematica/sub_51_29.svg",
+   "options": [
+    "80",
+    "32",
+    "22",
+    "20"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 51 − 20 = 31. Depois as unidades: 31 − 9 = 22.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 95 − 73?",
+   "image": "topics/matematica/sub_95_73.svg",
+   "options": [
+    "22",
+    "21",
+    "24",
+    "32"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 95 − 70 = 25. Depois as unidades: 25 − 3 = 22.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 24 + 14?",
+   "image": "topics/matematica/soma_24_14.svg",
+   "options": [
+    "38",
+    "48",
+    "10",
+    "28"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 24 + 10 = 34. Depois as unidades: 34 + 4 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 35 + 62?",
+   "image": "topics/matematica/soma_35_62.svg",
+   "options": [
+    "99",
+    "27",
+    "98",
+    "97"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 35 + 60 = 95. Depois as unidades: 95 + 2 = 97.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 37 + 20?",
+   "image": "topics/matematica/soma_37_20.svg",
+   "options": [
+    "57",
+    "17",
+    "56",
+    "67"
+   ],
+   "answer": 0,
+   "explanation": "37 + 20 = 57. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 76 − 66?",
+   "image": "topics/matematica/sub_76_66.svg",
+   "options": [
+    "11",
+    "0",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "Tire primeiro as dezenas: 76 − 60 = 16. Depois as unidades: 16 − 6 = 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 12 + 31?",
+   "image": "topics/matematica/soma_12_31.svg",
+   "options": [
+    "41",
+    "44",
+    "19",
+    "43"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 12 + 30 = 42. Depois as unidades: 42 + 1 = 43.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 52 + 41?",
+   "image": "topics/matematica/soma_52_41.svg",
+   "options": [
+    "11",
+    "103",
+    "93",
+    "95"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 52 + 40 = 92. Depois as unidades: 92 + 1 = 93.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 98 − 85?",
+   "image": "topics/matematica/sub_98_85.svg",
+   "options": [
+    "13",
+    "14",
+    "15",
+    "183"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 98 − 80 = 18. Depois as unidades: 18 − 5 = 13.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 45 + 54?",
+   "image": "topics/matematica/soma_45_54.svg",
+   "options": [
+    "99",
+    "109",
+    "97",
+    "89"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 45 + 50 = 95. Depois as unidades: 95 + 4 = 99.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 84 − 58?",
+   "image": "topics/matematica/sub_84_58.svg",
+   "options": [
+    "16",
+    "26",
+    "25",
+    "36"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 84 − 50 = 34. Depois as unidades: 34 − 8 = 26.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 29 − 17?",
+   "image": "topics/matematica/sub_29_17.svg",
+   "options": [
+    "2",
+    "13",
+    "14",
+    "12"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 29 − 10 = 19. Depois as unidades: 19 − 7 = 12.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 15 + 28?",
+   "image": "topics/matematica/soma_15_28.svg",
+   "options": [
+    "42",
+    "53",
+    "43",
+    "45"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 15 + 20 = 35. Depois as unidades: 35 + 8 = 43.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 93 − 44?",
+   "image": "topics/matematica/sub_93_44.svg",
+   "options": [
+    "137",
+    "50",
+    "51",
+    "49"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 93 − 40 = 53. Depois as unidades: 53 − 4 = 49.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 33 + 45?",
+   "image": "topics/matematica/soma_33_45.svg",
+   "options": [
+    "88",
+    "78",
+    "68",
+    "80"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 33 + 40 = 73. Depois as unidades: 73 + 5 = 78.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 28 + 37?",
+   "image": "topics/matematica/soma_28_37.svg",
+   "options": [
+    "67",
+    "9",
+    "66",
+    "65"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 28 + 30 = 58. Depois as unidades: 58 + 7 = 65.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 98 − 35?",
+   "image": "topics/matematica/sub_98_35.svg",
+   "options": [
+    "63",
+    "53",
+    "61",
+    "65"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 98 − 30 = 68. Depois as unidades: 68 − 5 = 63.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 13 + 84?",
+   "image": "topics/matematica/soma_13_84.svg",
+   "options": [
+    "99",
+    "97",
+    "107",
+    "71"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 13 + 80 = 93. Depois as unidades: 93 + 4 = 97.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 70 + 24?",
+   "image": "topics/matematica/soma_70_24.svg",
+   "options": [
+    "94",
+    "92",
+    "93",
+    "46"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 70 + 20 = 90. Depois as unidades: 90 + 4 = 94.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 27 + 54?",
+   "image": "topics/matematica/soma_27_54.svg",
+   "options": [
+    "81",
+    "79",
+    "83",
+    "82"
+   ],
+   "answer": 0,
+   "explanation": "Some primeiro as dezenas: 27 + 50 = 77. Depois as unidades: 77 + 4 = 81.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 69 − 41?",
+   "image": "topics/matematica/sub_69_41.svg",
+   "options": [
+    "29",
+    "27",
+    "38",
+    "28"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 69 − 40 = 29. Depois as unidades: 29 − 1 = 28.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 43 − 30?",
+   "image": "topics/matematica/sub_43_30.svg",
+   "options": [
+    "23",
+    "3",
+    "13",
+    "12"
+   ],
+   "answer": 2,
+   "explanation": "43 − 30 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 42 + 22?",
+   "image": "topics/matematica/soma_42_22.svg",
+   "options": [
+    "54",
+    "66",
+    "64",
+    "65"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 42 + 20 = 62. Depois as unidades: 62 + 2 = 64.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 34 − 14?",
+   "image": "topics/matematica/sub_34_14.svg",
+   "options": [
+    "18",
+    "20",
+    "19",
+    "22"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 34 − 10 = 24. Depois as unidades: 24 − 4 = 20.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 94 − 38?",
+   "image": "topics/matematica/sub_94_38.svg",
+   "options": [
+    "57",
+    "46",
+    "55",
+    "56"
+   ],
+   "answer": 3,
+   "explanation": "Tire primeiro as dezenas: 94 − 30 = 64. Depois as unidades: 64 − 8 = 56.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 24 + 24?",
+   "image": "topics/matematica/soma_24_24.svg",
+   "options": [
+    "49",
+    "48",
+    "46",
+    "50"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 24 + 20 = 44. Depois as unidades: 44 + 4 = 48.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 86 − 38?",
+   "image": "topics/matematica/sub_86_38.svg",
+   "options": [
+    "50",
+    "48",
+    "47",
+    "38"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 86 − 30 = 56. Depois as unidades: 56 − 8 = 48.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 16 + 81?",
+   "image": "topics/matematica/soma_16_81.svg",
+   "options": [
+    "107",
+    "97",
+    "96",
+    "65"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 16 + 80 = 96. Depois as unidades: 96 + 1 = 97.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 54 − 16?",
+   "image": "topics/matematica/sub_54_16.svg",
+   "options": [
+    "38",
+    "48",
+    "39",
+    "36"
+   ],
+   "answer": 0,
+   "explanation": "Tire primeiro as dezenas: 54 − 10 = 44. Depois as unidades: 44 − 6 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 24 + 16?",
+   "image": "topics/matematica/soma_24_16.svg",
+   "options": [
+    "30",
+    "8",
+    "40",
+    "41"
+   ],
+   "answer": 2,
+   "explanation": "Some primeiro as dezenas: 24 + 10 = 34. Depois as unidades: 34 + 6 = 40.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 23 + 13?",
+   "image": "topics/matematica/soma_23_13.svg",
+   "options": [
+    "37",
+    "34",
+    "38",
+    "36"
+   ],
+   "answer": 3,
+   "explanation": "Some primeiro as dezenas: 23 + 10 = 33. Depois as unidades: 33 + 3 = 36.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 91 − 82?",
+   "image": "topics/matematica/sub_91_82.svg",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "7"
+   ],
+   "answer": 1,
+   "explanation": "Tire primeiro as dezenas: 91 − 80 = 11. Depois as unidades: 11 − 2 = 9.",
+   "difficulty": "dificil"
+  },
+  {
+   "q": "Quanto é 34 + 14?",
+   "image": "topics/matematica/soma_34_14.svg",
+   "options": [
+    "49",
+    "48",
+    "50",
+    "20"
+   ],
+   "answer": 1,
+   "explanation": "Some primeiro as dezenas: 34 + 10 = 44. Depois as unidades: 44 + 4 = 48.",
+   "difficulty": "dificil"
+  }
+ ],
+ "cards": [
+  {
+   "title": "6 − 1 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_6_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 6, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 − 2 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_5_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 5, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 − 3 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_4_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 4, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 5 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_5.svg",
+   "note": "💡 Se você tirar 5 blocos de 9, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 8 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_8.svg",
+   "note": "💡 Se você tirar 8 blocos de 9, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 4 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_4.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 4 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 + 2 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_8_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 8 + 2 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 − 4 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_7_4.svg",
+   "note": "💡 Se você tirar 4 blocos de 7, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 7 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_7.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 7 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 + 1 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 7 + 1 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 − 4 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_6_4.svg",
+   "note": "💡 Se você tirar 4 blocos de 6, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 3 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 3 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 1 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 1 = 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 3 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 3 = 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 − 1 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_4_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 4, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 − 4 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_5_4.svg",
+   "note": "💡 Se você tirar 4 blocos de 5, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 7 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_7.svg",
+   "note": "💡 Se você tirar 7 blocos de 8, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 4 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_4.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 4 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 + 3 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 6 + 3 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 3 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 10, sobram 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 − 1 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_2_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 2, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 6 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_6.svg",
+   "note": "💡 Se você tirar 6 blocos de 9, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 9 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_9.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 9 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 + 1 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_8_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 8 + 1 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 3 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 8, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 9 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_9.svg",
+   "note": "💡 Se você tirar 9 blocos de 10, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 1 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 10, sobram 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 2 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 9, sobram 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 + 4 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_4.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 5 + 4 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 − 2 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_7_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 7, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 4 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_4.svg",
+   "note": "💡 Se você tirar 4 blocos de 10, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 8 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_8.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 8 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 + 2 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 5 + 2 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 6 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_6.svg",
+   "note": "💡 Se você tirar 6 blocos de 10, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 − 2 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_4_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 4, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 + 4 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_4.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 4 + 4 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 + 1 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_9_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 9 + 1 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 + 4 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_4.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 6 + 4 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 7 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_7.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 7 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 1 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 8, sobram 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 3 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 3 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 4 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_4.svg",
+   "note": "💡 Se você tirar 4 blocos de 8, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 + 3 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 7 + 3 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 1 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 1 = 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 + 6 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_6.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 4 + 6 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 2 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 8, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 2 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 2 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 + 5 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_5.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 5 + 5 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 + 1 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 6 + 1 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 6 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_6.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 6 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 5 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_5.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 5 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 − 1 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_3_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 3, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 5 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_5.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 5 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 7 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_7.svg",
+   "note": "💡 Se você tirar 7 blocos de 10, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 + 3 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 5 + 3 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 − 2 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_3_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 3, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 + 1 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 4 + 1 = 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 − 1 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_5_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 5, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 − 1 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_7_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 7, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 − 5 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_6_5.svg",
+   "note": "💡 Se você tirar 5 blocos de 6, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "3 + 6 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_3_6.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 3 + 6 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 8 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_8.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 8 = 10.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 + 2 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 4 + 2 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 + 3 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_3.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 4 + 3 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 8 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_8.svg",
+   "note": "💡 Se você tirar 8 blocos de 10, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 5 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_5.svg",
+   "note": "💡 Se você tirar 5 blocos de 10, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 2 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 2 = 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 − 3 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_6_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 6, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 4 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_4.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 4 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 + 2 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 6 + 2 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 6 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_6.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 6 = 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 2 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 2 = 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "1 + 1 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 1 + 1 = 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 + 1 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_1.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 5 + 1 = 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "6 − 2 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_6_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 6, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 3 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 9, sobram 6.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 − 3 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_7_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 7, sobram 4.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 5 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_5.svg",
+   "note": "💡 Se você tirar 5 blocos de 8, sobram 3.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 1 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_1.svg",
+   "note": "💡 Se você tirar 1 bloco de 9, sobram 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "5 − 3 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_5_3.svg",
+   "note": "💡 Se você tirar 3 blocos de 5, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "8 − 6 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_8_6.svg",
+   "note": "💡 Se você tirar 6 blocos de 8, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 7 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_7.svg",
+   "note": "💡 Se você tirar 7 blocos de 9, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "9 − 4 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_9_4.svg",
+   "note": "💡 Se você tirar 4 blocos de 9, sobram 5.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "4 + 5 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_5.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 4 + 5 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 5 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_5.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 5 = 7.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "10 − 2 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_10_2.svg",
+   "note": "💡 Se você tirar 2 blocos de 10, sobram 8.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 − 6 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_7_6.svg",
+   "note": "💡 Se você tirar 6 blocos de 7, sobram 1.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 − 5 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_7_5.svg",
+   "note": "💡 Se você tirar 5 blocos de 7, sobram 2.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "7 + 2 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_2.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 7 + 2 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "2 + 7 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_7.svg",
+   "note": "💡 Juntando os dois grupos de blocos, 2 + 7 = 9.",
+   "difficulty": "facil"
+  },
+  {
+   "title": "20 − 17 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_17.svg",
+   "note": "💡 Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 7 = 3.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 + 4 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_15_4.svg",
+   "note": "💡 15 + 4 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 19 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_19.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 9 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 9 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_9.svg",
+   "note": "💡 19 − 9 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "17 − 4 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/sub_17_4.svg",
+   "note": "💡 17 − 4 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 11 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_11.svg",
+   "note": "💡 Tire primeiro as dezenas: 13 − 10 = 3. Depois as unidades: 3 − 1 = 2.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 + 7 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_13_7.svg",
+   "note": "💡 13 + 7 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 + 5 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_14_5.svg",
+   "note": "💡 14 + 5 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 12 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_12.svg",
+   "note": "💡 Tire primeiro as dezenas: 13 − 10 = 3. Depois as unidades: 3 − 2 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 + 5 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/soma_13_5.svg",
+   "note": "💡 13 + 5 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 12 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_12.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 2 = 13.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 + 3 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/soma_14_3.svg",
+   "note": "💡 14 + 3 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 + 1 = 15",
+   "subtitle": "",
+   "image": "topics/matematica/soma_14_1.svg",
+   "note": "💡 14 + 1 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "4 + 8 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_8.svg",
+   "note": "💡 4 + 8 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 17 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_17.svg",
+   "note": "💡 Tire primeiro as dezenas: 18 − 10 = 8. Depois as unidades: 8 − 7 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "title": "9 + 4 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/soma_9_4.svg",
+   "note": "💡 9 + 4 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "11 − 3 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_11_3.svg",
+   "note": "💡 11 − 3 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "5 + 14 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_14.svg",
+   "note": "💡 Some primeiro as dezenas: 5 + 10 = 15. Depois as unidades: 15 + 4 = 19.",
+   "difficulty": "media"
+  },
+  {
+   "title": "8 + 12 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_8_12.svg",
+   "note": "💡 Some primeiro as dezenas: 8 + 10 = 18. Depois as unidades: 18 + 2 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "title": "5 + 9 = 14",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_9.svg",
+   "note": "💡 5 + 9 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "7 + 11 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_11.svg",
+   "note": "💡 Some primeiro as dezenas: 7 + 10 = 17. Depois as unidades: 17 + 1 = 18.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 2 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_2.svg",
+   "note": "💡 18 − 2 = 16. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "20 − 16 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_16.svg",
+   "note": "💡 Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 6 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "title": "6 + 14 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_14.svg",
+   "note": "💡 Some primeiro as dezenas: 6 + 10 = 16. Depois as unidades: 16 + 4 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "title": "16 − 11 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_16_11.svg",
+   "note": "💡 Tire primeiro as dezenas: 16 − 10 = 6. Depois as unidades: 6 − 1 = 5.",
+   "difficulty": "media"
+  },
+  {
+   "title": "12 + 6 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/soma_12_6.svg",
+   "note": "💡 12 + 6 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 − 4 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/sub_14_4.svg",
+   "note": "💡 14 − 4 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 3 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_3.svg",
+   "note": "💡 13 − 3 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 8 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_8.svg",
+   "note": "💡 13 − 8 = 5. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "11 − 9 = 2",
+   "subtitle": "",
+   "image": "topics/matematica/sub_11_9.svg",
+   "note": "💡 11 − 9 = 2. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 − 13 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_14_13.svg",
+   "note": "💡 Tire primeiro as dezenas: 14 − 10 = 4. Depois as unidades: 4 − 3 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 + 6 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_14_6.svg",
+   "note": "💡 14 + 6 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "9 + 3 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/soma_9_3.svg",
+   "note": "💡 9 + 3 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 3 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_3.svg",
+   "note": "💡 19 − 3 = 16. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "5 + 15 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_15.svg",
+   "note": "💡 Some primeiro as dezenas: 5 + 10 = 15. Depois as unidades: 15 + 5 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "title": "6 + 7 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_7.svg",
+   "note": "💡 6 + 7 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 6 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_6.svg",
+   "note": "💡 15 − 6 = 9. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 10 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_10.svg",
+   "note": "💡 18 − 10 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "16 − 15 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_16_15.svg",
+   "note": "💡 Tire primeiro as dezenas: 16 − 10 = 6. Depois as unidades: 6 − 5 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "title": "7 + 13 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_13.svg",
+   "note": "💡 Some primeiro as dezenas: 7 + 10 = 17. Depois as unidades: 17 + 3 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 15 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_15.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 5 = 16.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 11 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_11.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 1 = 12.",
+   "difficulty": "media"
+  },
+  {
+   "title": "20 − 3 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_3.svg",
+   "note": "💡 20 − 3 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 7 = 11",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_7.svg",
+   "note": "💡 18 − 7 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "11 + 3 = 14",
+   "subtitle": "",
+   "image": "topics/matematica/soma_11_3.svg",
+   "note": "💡 11 + 3 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 15 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_15.svg",
+   "note": "💡 Tire primeiro as dezenas: 19 − 10 = 9. Depois as unidades: 9 − 5 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "title": "12 + 5 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/soma_12_5.svg",
+   "note": "💡 12 + 5 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "10 + 10 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_10_10.svg",
+   "note": "💡 10 + 10 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "20 − 2 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_2.svg",
+   "note": "💡 20 − 2 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 3 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_3.svg",
+   "note": "💡 15 − 3 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 16 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_16.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 6 = 17.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 14 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_14.svg",
+   "note": "💡 Tire primeiro as dezenas: 18 − 10 = 8. Depois as unidades: 8 − 4 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "title": "12 + 2 = 14",
+   "subtitle": "",
+   "image": "topics/matematica/soma_12_2.svg",
+   "note": "💡 12 + 2 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 9 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_9.svg",
+   "note": "💡 13 − 9 = 4. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "2 + 15 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_15.svg",
+   "note": "💡 Some primeiro as dezenas: 2 + 10 = 12. Depois as unidades: 12 + 5 = 17.",
+   "difficulty": "media"
+  },
+  {
+   "title": "20 − 15 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_15.svg",
+   "note": "💡 Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 5 = 5.",
+   "difficulty": "media"
+  },
+  {
+   "title": "17 − 6 = 11",
+   "subtitle": "",
+   "image": "topics/matematica/sub_17_6.svg",
+   "note": "💡 17 − 6 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "16 − 4 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/sub_16_4.svg",
+   "note": "💡 16 − 4 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "5 + 10 = 15",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_10.svg",
+   "note": "💡 5 + 10 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "9 + 9 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/soma_9_9.svg",
+   "note": "💡 9 + 9 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 14 = 15",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_14.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 4 = 15.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 8 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_8.svg",
+   "note": "💡 18 − 8 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 2 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_2.svg",
+   "note": "💡 15 − 2 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "17 − 13 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_17_13.svg",
+   "note": "💡 Tire primeiro as dezenas: 17 − 10 = 7. Depois as unidades: 7 − 3 = 4.",
+   "difficulty": "media"
+  },
+  {
+   "title": "8 + 5 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/soma_8_5.svg",
+   "note": "💡 8 + 5 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "8 + 3 = 11",
+   "subtitle": "",
+   "image": "topics/matematica/soma_8_3.svg",
+   "note": "💡 8 + 3 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 11 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_11.svg",
+   "note": "💡 Tire primeiro as dezenas: 19 − 10 = 9. Depois as unidades: 9 − 1 = 8.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 5 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_5.svg",
+   "note": "💡 13 − 5 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "1 + 18 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_1_18.svg",
+   "note": "💡 Some primeiro as dezenas: 1 + 10 = 11. Depois as unidades: 11 + 8 = 19.",
+   "difficulty": "media"
+  },
+  {
+   "title": "17 − 14 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_17_14.svg",
+   "note": "💡 Tire primeiro as dezenas: 17 − 10 = 7. Depois as unidades: 7 − 4 = 3.",
+   "difficulty": "media"
+  },
+  {
+   "title": "12 − 11 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_12_11.svg",
+   "note": "💡 Tire primeiro as dezenas: 12 − 10 = 2. Depois as unidades: 2 − 1 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "title": "8 + 7 = 15",
+   "subtitle": "",
+   "image": "topics/matematica/soma_8_7.svg",
+   "note": "💡 8 + 7 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 + 3 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/soma_15_3.svg",
+   "note": "💡 15 + 3 = 18. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "2 + 14 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_14.svg",
+   "note": "💡 Some primeiro as dezenas: 2 + 10 = 12. Depois as unidades: 12 + 4 = 16.",
+   "difficulty": "media"
+  },
+  {
+   "title": "2 + 18 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_2_18.svg",
+   "note": "💡 Some primeiro as dezenas: 2 + 10 = 12. Depois as unidades: 12 + 8 = 20.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 4 = 11",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_4.svg",
+   "note": "💡 15 − 4 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "12 − 4 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_12_4.svg",
+   "note": "💡 12 − 4 = 8. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "20 − 12 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_12.svg",
+   "note": "💡 Tire primeiro as dezenas: 20 − 10 = 10. Depois as unidades: 10 − 2 = 8.",
+   "difficulty": "media"
+  },
+  {
+   "title": "10 + 5 = 15",
+   "subtitle": "",
+   "image": "topics/matematica/soma_10_5.svg",
+   "note": "💡 10 + 5 = 15. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "7 + 10 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_10.svg",
+   "note": "💡 7 + 10 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 − 8 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_14_8.svg",
+   "note": "💡 14 − 8 = 6. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "6 + 12 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_12.svg",
+   "note": "💡 Some primeiro as dezenas: 6 + 10 = 16. Depois as unidades: 16 + 2 = 18.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 14 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_14.svg",
+   "note": "💡 Tire primeiro as dezenas: 15 − 10 = 5. Depois as unidades: 5 − 4 = 1.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 − 10 = 4",
+   "subtitle": "",
+   "image": "topics/matematica/sub_14_10.svg",
+   "note": "💡 14 − 10 = 4. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "7 + 6 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_6.svg",
+   "note": "💡 7 + 6 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "12 + 7 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_12_7.svg",
+   "note": "💡 12 + 7 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "4 + 15 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_15.svg",
+   "note": "💡 Some primeiro as dezenas: 4 + 10 = 14. Depois as unidades: 14 + 5 = 19.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 + 2 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/soma_18_2.svg",
+   "note": "💡 18 + 2 = 20. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 6 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_6.svg",
+   "note": "💡 19 − 6 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 5 = 14",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_5.svg",
+   "note": "💡 19 − 5 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "14 − 7 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/sub_14_7.svg",
+   "note": "💡 14 − 7 = 7. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "11 − 10 = 1",
+   "subtitle": "",
+   "image": "topics/matematica/sub_11_10.svg",
+   "note": "💡 11 − 10 = 1. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "11 − 8 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_11_8.svg",
+   "note": "💡 11 − 8 = 3. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "7 + 9 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/soma_7_9.svg",
+   "note": "💡 7 + 9 = 16. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "10 + 9 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_10_9.svg",
+   "note": "💡 10 + 9 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "5 + 6 = 11",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_6.svg",
+   "note": "💡 5 + 6 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 10 = 5",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_10.svg",
+   "note": "💡 15 − 10 = 5. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 4 = 14",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_4.svg",
+   "note": "💡 18 − 4 = 14. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "11 + 1 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/soma_11_1.svg",
+   "note": "💡 11 + 1 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "20 − 10 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/sub_20_10.svg",
+   "note": "💡 20 − 10 = 10. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 5 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_5.svg",
+   "note": "💡 18 − 5 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "6 + 6 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/soma_6_6.svg",
+   "note": "💡 6 + 6 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "5 + 7 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/soma_5_7.svg",
+   "note": "💡 5 + 7 = 12. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "9 + 8 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/soma_9_8.svg",
+   "note": "💡 9 + 8 = 17. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "13 − 2 = 11",
+   "subtitle": "",
+   "image": "topics/matematica/sub_13_2.svg",
+   "note": "💡 13 − 2 = 11. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "19 − 13 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_19_13.svg",
+   "note": "💡 Tire primeiro as dezenas: 19 − 10 = 9. Depois as unidades: 9 − 3 = 6.",
+   "difficulty": "media"
+  },
+  {
+   "title": "18 − 12 = 6",
+   "subtitle": "",
+   "image": "topics/matematica/sub_18_12.svg",
+   "note": "💡 Tire primeiro as dezenas: 18 − 10 = 8. Depois as unidades: 8 − 2 = 6.",
+   "difficulty": "media"
+  },
+  {
+   "title": "16 + 3 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/soma_16_3.svg",
+   "note": "💡 16 + 3 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "media"
+  },
+  {
+   "title": "15 − 12 = 3",
+   "subtitle": "",
+   "image": "topics/matematica/sub_15_12.svg",
+   "note": "💡 Tire primeiro as dezenas: 15 − 10 = 5. Depois as unidades: 5 − 2 = 3.",
+   "difficulty": "media"
+  },
+  {
+   "title": "4 + 12 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/soma_4_12.svg",
+   "note": "💡 Some primeiro as dezenas: 4 + 10 = 14. Depois as unidades: 14 + 2 = 16.",
+   "difficulty": "media"
+  },
+  {
+   "title": "90 − 24 = 66",
+   "subtitle": "",
+   "image": "topics/matematica/sub_90_24.svg",
+   "note": "💡 Tire primeiro as dezenas: 90 − 20 = 70. Depois as unidades: 70 − 4 = 66.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "86 − 77 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/sub_86_77.svg",
+   "note": "💡 Tire primeiro as dezenas: 86 − 70 = 16. Depois as unidades: 16 − 7 = 9.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "95 − 43 = 52",
+   "subtitle": "",
+   "image": "topics/matematica/sub_95_43.svg",
+   "note": "💡 Tire primeiro as dezenas: 95 − 40 = 55. Depois as unidades: 55 − 3 = 52.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "28 + 34 = 62",
+   "subtitle": "",
+   "image": "topics/matematica/soma_28_34.svg",
+   "note": "💡 Some primeiro as dezenas: 28 + 30 = 58. Depois as unidades: 58 + 4 = 62.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "18 + 62 = 80",
+   "subtitle": "",
+   "image": "topics/matematica/soma_18_62.svg",
+   "note": "💡 Some primeiro as dezenas: 18 + 60 = 78. Depois as unidades: 78 + 2 = 80.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "35 + 54 = 89",
+   "subtitle": "",
+   "image": "topics/matematica/soma_35_54.svg",
+   "note": "💡 Some primeiro as dezenas: 35 + 50 = 85. Depois as unidades: 85 + 4 = 89.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "32 + 35 = 67",
+   "subtitle": "",
+   "image": "topics/matematica/soma_32_35.svg",
+   "note": "💡 Some primeiro as dezenas: 32 + 30 = 62. Depois as unidades: 62 + 5 = 67.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "42 + 35 = 77",
+   "subtitle": "",
+   "image": "topics/matematica/soma_42_35.svg",
+   "note": "💡 Some primeiro as dezenas: 42 + 30 = 72. Depois as unidades: 72 + 5 = 77.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "36 + 40 = 76",
+   "subtitle": "",
+   "image": "topics/matematica/soma_36_40.svg",
+   "note": "💡 36 + 40 = 76. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "49 + 22 = 71",
+   "subtitle": "",
+   "image": "topics/matematica/soma_49_22.svg",
+   "note": "💡 Some primeiro as dezenas: 49 + 20 = 69. Depois as unidades: 69 + 2 = 71.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "55 + 40 = 95",
+   "subtitle": "",
+   "image": "topics/matematica/soma_55_40.svg",
+   "note": "💡 55 + 40 = 95. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "15 + 19 = 34",
+   "subtitle": "",
+   "image": "topics/matematica/soma_15_19.svg",
+   "note": "💡 Some primeiro as dezenas: 15 + 10 = 25. Depois as unidades: 25 + 9 = 34.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "36 + 54 = 90",
+   "subtitle": "",
+   "image": "topics/matematica/soma_36_54.svg",
+   "note": "💡 Some primeiro as dezenas: 36 + 50 = 86. Depois as unidades: 86 + 4 = 90.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "50 + 34 = 84",
+   "subtitle": "",
+   "image": "topics/matematica/soma_50_34.svg",
+   "note": "💡 Some primeiro as dezenas: 50 + 30 = 80. Depois as unidades: 80 + 4 = 84.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "76 − 52 = 24",
+   "subtitle": "",
+   "image": "topics/matematica/sub_76_52.svg",
+   "note": "💡 Tire primeiro as dezenas: 76 − 50 = 26. Depois as unidades: 26 − 2 = 24.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "38 + 43 = 81",
+   "subtitle": "",
+   "image": "topics/matematica/soma_38_43.svg",
+   "note": "💡 Some primeiro as dezenas: 38 + 40 = 78. Depois as unidades: 78 + 3 = 81.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "96 − 23 = 73",
+   "subtitle": "",
+   "image": "topics/matematica/sub_96_23.svg",
+   "note": "💡 Tire primeiro as dezenas: 96 − 20 = 76. Depois as unidades: 76 − 3 = 73.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "79 − 71 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_79_71.svg",
+   "note": "💡 Tire primeiro as dezenas: 79 − 70 = 9. Depois as unidades: 9 − 1 = 8.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "56 − 28 = 28",
+   "subtitle": "",
+   "image": "topics/matematica/sub_56_28.svg",
+   "note": "💡 Tire primeiro as dezenas: 56 − 20 = 36. Depois as unidades: 36 − 8 = 28.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "31 + 28 = 59",
+   "subtitle": "",
+   "image": "topics/matematica/soma_31_28.svg",
+   "note": "💡 Some primeiro as dezenas: 31 + 20 = 51. Depois as unidades: 51 + 8 = 59.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "25 + 46 = 71",
+   "subtitle": "",
+   "image": "topics/matematica/soma_25_46.svg",
+   "note": "💡 Some primeiro as dezenas: 25 + 40 = 65. Depois as unidades: 65 + 6 = 71.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "57 + 36 = 93",
+   "subtitle": "",
+   "image": "topics/matematica/soma_57_36.svg",
+   "note": "💡 Some primeiro as dezenas: 57 + 30 = 87. Depois as unidades: 87 + 6 = 93.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "81 − 18 = 63",
+   "subtitle": "",
+   "image": "topics/matematica/sub_81_18.svg",
+   "note": "💡 Tire primeiro as dezenas: 81 − 10 = 71. Depois as unidades: 71 − 8 = 63.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "62 − 44 = 18",
+   "subtitle": "",
+   "image": "topics/matematica/sub_62_44.svg",
+   "note": "💡 Tire primeiro as dezenas: 62 − 40 = 22. Depois as unidades: 22 − 4 = 18.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "48 − 27 = 21",
+   "subtitle": "",
+   "image": "topics/matematica/sub_48_27.svg",
+   "note": "💡 Tire primeiro as dezenas: 48 − 20 = 28. Depois as unidades: 28 − 7 = 21.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "17 + 36 = 53",
+   "subtitle": "",
+   "image": "topics/matematica/soma_17_36.svg",
+   "note": "💡 Some primeiro as dezenas: 17 + 30 = 47. Depois as unidades: 47 + 6 = 53.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "23 + 71 = 94",
+   "subtitle": "",
+   "image": "topics/matematica/soma_23_71.svg",
+   "note": "💡 Some primeiro as dezenas: 23 + 70 = 93. Depois as unidades: 93 + 1 = 94.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "24 + 11 = 35",
+   "subtitle": "",
+   "image": "topics/matematica/soma_24_11.svg",
+   "note": "💡 Some primeiro as dezenas: 24 + 10 = 34. Depois as unidades: 34 + 1 = 35.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "39 + 53 = 92",
+   "subtitle": "",
+   "image": "topics/matematica/soma_39_53.svg",
+   "note": "💡 Some primeiro as dezenas: 39 + 50 = 89. Depois as unidades: 89 + 3 = 92.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "45 + 38 = 83",
+   "subtitle": "",
+   "image": "topics/matematica/soma_45_38.svg",
+   "note": "💡 Some primeiro as dezenas: 45 + 30 = 75. Depois as unidades: 75 + 8 = 83.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "56 − 17 = 39",
+   "subtitle": "",
+   "image": "topics/matematica/sub_56_17.svg",
+   "note": "💡 Tire primeiro as dezenas: 56 − 10 = 46. Depois as unidades: 46 − 7 = 39.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "26 − 14 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/sub_26_14.svg",
+   "note": "💡 Tire primeiro as dezenas: 26 − 10 = 16. Depois as unidades: 16 − 4 = 12.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "86 − 39 = 47",
+   "subtitle": "",
+   "image": "topics/matematica/sub_86_39.svg",
+   "note": "💡 Tire primeiro as dezenas: 86 − 30 = 56. Depois as unidades: 56 − 9 = 47.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "23 + 37 = 60",
+   "subtitle": "",
+   "image": "topics/matematica/soma_23_37.svg",
+   "note": "💡 Some primeiro as dezenas: 23 + 30 = 53. Depois as unidades: 53 + 7 = 60.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "66 + 14 = 80",
+   "subtitle": "",
+   "image": "topics/matematica/soma_66_14.svg",
+   "note": "💡 Some primeiro as dezenas: 66 + 10 = 76. Depois as unidades: 76 + 4 = 80.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "28 − 19 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/sub_28_19.svg",
+   "note": "💡 Tire primeiro as dezenas: 28 − 10 = 18. Depois as unidades: 18 − 9 = 9.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "29 + 65 = 94",
+   "subtitle": "",
+   "image": "topics/matematica/soma_29_65.svg",
+   "note": "💡 Some primeiro as dezenas: 29 + 60 = 89. Depois as unidades: 89 + 5 = 94.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "20 + 79 = 99",
+   "subtitle": "",
+   "image": "topics/matematica/soma_20_79.svg",
+   "note": "💡 Some primeiro as dezenas: 20 + 70 = 90. Depois as unidades: 90 + 9 = 99.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "21 + 33 = 54",
+   "subtitle": "",
+   "image": "topics/matematica/soma_21_33.svg",
+   "note": "💡 Some primeiro as dezenas: 21 + 30 = 51. Depois as unidades: 51 + 3 = 54.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "48 − 36 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/sub_48_36.svg",
+   "note": "💡 Tire primeiro as dezenas: 48 − 30 = 18. Depois as unidades: 18 − 6 = 12.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "81 + 11 = 92",
+   "subtitle": "",
+   "image": "topics/matematica/soma_81_11.svg",
+   "note": "💡 Some primeiro as dezenas: 81 + 10 = 91. Depois as unidades: 91 + 1 = 92.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "74 − 21 = 53",
+   "subtitle": "",
+   "image": "topics/matematica/sub_74_21.svg",
+   "note": "💡 Tire primeiro as dezenas: 74 − 20 = 54. Depois as unidades: 54 − 1 = 53.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "99 − 43 = 56",
+   "subtitle": "",
+   "image": "topics/matematica/sub_99_43.svg",
+   "note": "💡 Tire primeiro as dezenas: 99 − 40 = 59. Depois as unidades: 59 − 3 = 56.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "68 + 27 = 95",
+   "subtitle": "",
+   "image": "topics/matematica/soma_68_27.svg",
+   "note": "💡 Some primeiro as dezenas: 68 + 20 = 88. Depois as unidades: 88 + 7 = 95.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "15 + 81 = 96",
+   "subtitle": "",
+   "image": "topics/matematica/soma_15_81.svg",
+   "note": "💡 Some primeiro as dezenas: 15 + 80 = 95. Depois as unidades: 95 + 1 = 96.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "20 + 30 = 50",
+   "subtitle": "",
+   "image": "topics/matematica/soma_20_30.svg",
+   "note": "💡 20 + 30 = 50. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "12 + 38 = 50",
+   "subtitle": "",
+   "image": "topics/matematica/soma_12_38.svg",
+   "note": "💡 Some primeiro as dezenas: 12 + 30 = 42. Depois as unidades: 42 + 8 = 50.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "56 − 32 = 24",
+   "subtitle": "",
+   "image": "topics/matematica/sub_56_32.svg",
+   "note": "💡 Tire primeiro as dezenas: 56 − 30 = 26. Depois as unidades: 26 − 2 = 24.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "97 − 33 = 64",
+   "subtitle": "",
+   "image": "topics/matematica/sub_97_33.svg",
+   "note": "💡 Tire primeiro as dezenas: 97 − 30 = 67. Depois as unidades: 67 − 3 = 64.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "61 + 25 = 86",
+   "subtitle": "",
+   "image": "topics/matematica/soma_61_25.svg",
+   "note": "💡 Some primeiro as dezenas: 61 + 20 = 81. Depois as unidades: 81 + 5 = 86.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "75 − 17 = 58",
+   "subtitle": "",
+   "image": "topics/matematica/sub_75_17.svg",
+   "note": "💡 Tire primeiro as dezenas: 75 − 10 = 65. Depois as unidades: 65 − 7 = 58.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "60 − 22 = 38",
+   "subtitle": "",
+   "image": "topics/matematica/sub_60_22.svg",
+   "note": "💡 Tire primeiro as dezenas: 60 − 20 = 40. Depois as unidades: 40 − 2 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "22 + 16 = 38",
+   "subtitle": "",
+   "image": "topics/matematica/soma_22_16.svg",
+   "note": "💡 Some primeiro as dezenas: 22 + 10 = 32. Depois as unidades: 32 + 6 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "71 + 20 = 91",
+   "subtitle": "",
+   "image": "topics/matematica/soma_71_20.svg",
+   "note": "💡 71 + 20 = 91. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "17 + 29 = 46",
+   "subtitle": "",
+   "image": "topics/matematica/soma_17_29.svg",
+   "note": "💡 Some primeiro as dezenas: 17 + 20 = 37. Depois as unidades: 37 + 9 = 46.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "66 − 59 = 7",
+   "subtitle": "",
+   "image": "topics/matematica/sub_66_59.svg",
+   "note": "💡 Tire primeiro as dezenas: 66 − 50 = 16. Depois as unidades: 16 − 9 = 7.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "90 − 37 = 53",
+   "subtitle": "",
+   "image": "topics/matematica/sub_90_37.svg",
+   "note": "💡 Tire primeiro as dezenas: 90 − 30 = 60. Depois as unidades: 60 − 7 = 53.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "34 − 17 = 17",
+   "subtitle": "",
+   "image": "topics/matematica/sub_34_17.svg",
+   "note": "💡 Tire primeiro as dezenas: 34 − 10 = 24. Depois as unidades: 24 − 7 = 17.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "95 − 79 = 16",
+   "subtitle": "",
+   "image": "topics/matematica/sub_95_79.svg",
+   "note": "💡 Tire primeiro as dezenas: 95 − 70 = 25. Depois as unidades: 25 − 9 = 16.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "39 + 42 = 81",
+   "subtitle": "",
+   "image": "topics/matematica/soma_39_42.svg",
+   "note": "💡 Some primeiro as dezenas: 39 + 40 = 79. Depois as unidades: 79 + 2 = 81.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "83 − 27 = 56",
+   "subtitle": "",
+   "image": "topics/matematica/sub_83_27.svg",
+   "note": "💡 Tire primeiro as dezenas: 83 − 20 = 63. Depois as unidades: 63 − 7 = 56.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "22 + 65 = 87",
+   "subtitle": "",
+   "image": "topics/matematica/soma_22_65.svg",
+   "note": "💡 Some primeiro as dezenas: 22 + 60 = 82. Depois as unidades: 82 + 5 = 87.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "46 − 27 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/sub_46_27.svg",
+   "note": "💡 Tire primeiro as dezenas: 46 − 20 = 26. Depois as unidades: 26 − 7 = 19.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "88 − 15 = 73",
+   "subtitle": "",
+   "image": "topics/matematica/sub_88_15.svg",
+   "note": "💡 Tire primeiro as dezenas: 88 − 10 = 78. Depois as unidades: 78 − 5 = 73.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "52 − 12 = 40",
+   "subtitle": "",
+   "image": "topics/matematica/sub_52_12.svg",
+   "note": "💡 Tire primeiro as dezenas: 52 − 10 = 42. Depois as unidades: 42 − 2 = 40.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "75 − 24 = 51",
+   "subtitle": "",
+   "image": "topics/matematica/sub_75_24.svg",
+   "note": "💡 Tire primeiro as dezenas: 75 − 20 = 55. Depois as unidades: 55 − 4 = 51.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "41 − 18 = 23",
+   "subtitle": "",
+   "image": "topics/matematica/sub_41_18.svg",
+   "note": "💡 Tire primeiro as dezenas: 41 − 10 = 31. Depois as unidades: 31 − 8 = 23.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "90 − 14 = 76",
+   "subtitle": "",
+   "image": "topics/matematica/sub_90_14.svg",
+   "note": "💡 Tire primeiro as dezenas: 90 − 10 = 80. Depois as unidades: 80 − 4 = 76.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "82 − 35 = 47",
+   "subtitle": "",
+   "image": "topics/matematica/sub_82_35.svg",
+   "note": "💡 Tire primeiro as dezenas: 82 − 30 = 52. Depois as unidades: 52 − 5 = 47.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "61 − 20 = 41",
+   "subtitle": "",
+   "image": "topics/matematica/sub_61_20.svg",
+   "note": "💡 61 − 20 = 41. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "52 + 25 = 77",
+   "subtitle": "",
+   "image": "topics/matematica/soma_52_25.svg",
+   "note": "💡 Some primeiro as dezenas: 52 + 20 = 72. Depois as unidades: 72 + 5 = 77.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "93 − 27 = 66",
+   "subtitle": "",
+   "image": "topics/matematica/sub_93_27.svg",
+   "note": "💡 Tire primeiro as dezenas: 93 − 20 = 73. Depois as unidades: 73 − 7 = 66.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "97 − 73 = 24",
+   "subtitle": "",
+   "image": "topics/matematica/sub_97_73.svg",
+   "note": "💡 Tire primeiro as dezenas: 97 − 70 = 27. Depois as unidades: 27 − 3 = 24.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "11 + 68 = 79",
+   "subtitle": "",
+   "image": "topics/matematica/soma_11_68.svg",
+   "note": "💡 Some primeiro as dezenas: 11 + 60 = 71. Depois as unidades: 71 + 8 = 79.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "89 − 70 = 19",
+   "subtitle": "",
+   "image": "topics/matematica/sub_89_70.svg",
+   "note": "💡 89 − 70 = 19. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "71 − 32 = 39",
+   "subtitle": "",
+   "image": "topics/matematica/sub_71_32.svg",
+   "note": "💡 Tire primeiro as dezenas: 71 − 30 = 41. Depois as unidades: 41 − 2 = 39.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "96 − 41 = 55",
+   "subtitle": "",
+   "image": "topics/matematica/sub_96_41.svg",
+   "note": "💡 Tire primeiro as dezenas: 96 − 40 = 56. Depois as unidades: 56 − 1 = 55.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "86 − 54 = 32",
+   "subtitle": "",
+   "image": "topics/matematica/sub_86_54.svg",
+   "note": "💡 Tire primeiro as dezenas: 86 − 50 = 36. Depois as unidades: 36 − 4 = 32.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "54 + 32 = 86",
+   "subtitle": "",
+   "image": "topics/matematica/soma_54_32.svg",
+   "note": "💡 Some primeiro as dezenas: 54 + 30 = 84. Depois as unidades: 84 + 2 = 86.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "88 − 74 = 14",
+   "subtitle": "",
+   "image": "topics/matematica/sub_88_74.svg",
+   "note": "💡 Tire primeiro as dezenas: 88 − 70 = 18. Depois as unidades: 18 − 4 = 14.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "46 + 41 = 87",
+   "subtitle": "",
+   "image": "topics/matematica/soma_46_41.svg",
+   "note": "💡 Some primeiro as dezenas: 46 + 40 = 86. Depois as unidades: 86 + 1 = 87.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "34 + 26 = 60",
+   "subtitle": "",
+   "image": "topics/matematica/soma_34_26.svg",
+   "note": "💡 Some primeiro as dezenas: 34 + 20 = 54. Depois as unidades: 54 + 6 = 60.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "13 + 49 = 62",
+   "subtitle": "",
+   "image": "topics/matematica/soma_13_49.svg",
+   "note": "💡 Some primeiro as dezenas: 13 + 40 = 53. Depois as unidades: 53 + 9 = 62.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "53 − 31 = 22",
+   "subtitle": "",
+   "image": "topics/matematica/sub_53_31.svg",
+   "note": "💡 Tire primeiro as dezenas: 53 − 30 = 23. Depois as unidades: 23 − 1 = 22.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "44 − 36 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_44_36.svg",
+   "note": "💡 Tire primeiro as dezenas: 44 − 30 = 14. Depois as unidades: 14 − 6 = 8.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "85 − 77 = 8",
+   "subtitle": "",
+   "image": "topics/matematica/sub_85_77.svg",
+   "note": "💡 Tire primeiro as dezenas: 85 − 70 = 15. Depois as unidades: 15 − 7 = 8.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "77 − 38 = 39",
+   "subtitle": "",
+   "image": "topics/matematica/sub_77_38.svg",
+   "note": "💡 Tire primeiro as dezenas: 77 − 30 = 47. Depois as unidades: 47 − 8 = 39.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "51 − 29 = 22",
+   "subtitle": "",
+   "image": "topics/matematica/sub_51_29.svg",
+   "note": "💡 Tire primeiro as dezenas: 51 − 20 = 31. Depois as unidades: 31 − 9 = 22.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "95 − 73 = 22",
+   "subtitle": "",
+   "image": "topics/matematica/sub_95_73.svg",
+   "note": "💡 Tire primeiro as dezenas: 95 − 70 = 25. Depois as unidades: 25 − 3 = 22.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "24 + 14 = 38",
+   "subtitle": "",
+   "image": "topics/matematica/soma_24_14.svg",
+   "note": "💡 Some primeiro as dezenas: 24 + 10 = 34. Depois as unidades: 34 + 4 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "35 + 62 = 97",
+   "subtitle": "",
+   "image": "topics/matematica/soma_35_62.svg",
+   "note": "💡 Some primeiro as dezenas: 35 + 60 = 95. Depois as unidades: 95 + 2 = 97.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "37 + 20 = 57",
+   "subtitle": "",
+   "image": "topics/matematica/soma_37_20.svg",
+   "note": "💡 37 + 20 = 57. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "76 − 66 = 10",
+   "subtitle": "",
+   "image": "topics/matematica/sub_76_66.svg",
+   "note": "💡 Tire primeiro as dezenas: 76 − 60 = 16. Depois as unidades: 16 − 6 = 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "12 + 31 = 43",
+   "subtitle": "",
+   "image": "topics/matematica/soma_12_31.svg",
+   "note": "💡 Some primeiro as dezenas: 12 + 30 = 42. Depois as unidades: 42 + 1 = 43.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "52 + 41 = 93",
+   "subtitle": "",
+   "image": "topics/matematica/soma_52_41.svg",
+   "note": "💡 Some primeiro as dezenas: 52 + 40 = 92. Depois as unidades: 92 + 1 = 93.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "98 − 85 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/sub_98_85.svg",
+   "note": "💡 Tire primeiro as dezenas: 98 − 80 = 18. Depois as unidades: 18 − 5 = 13.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "45 + 54 = 99",
+   "subtitle": "",
+   "image": "topics/matematica/soma_45_54.svg",
+   "note": "💡 Some primeiro as dezenas: 45 + 50 = 95. Depois as unidades: 95 + 4 = 99.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "84 − 58 = 26",
+   "subtitle": "",
+   "image": "topics/matematica/sub_84_58.svg",
+   "note": "💡 Tire primeiro as dezenas: 84 − 50 = 34. Depois as unidades: 34 − 8 = 26.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "29 − 17 = 12",
+   "subtitle": "",
+   "image": "topics/matematica/sub_29_17.svg",
+   "note": "💡 Tire primeiro as dezenas: 29 − 10 = 19. Depois as unidades: 19 − 7 = 12.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "15 + 28 = 43",
+   "subtitle": "",
+   "image": "topics/matematica/soma_15_28.svg",
+   "note": "💡 Some primeiro as dezenas: 15 + 20 = 35. Depois as unidades: 35 + 8 = 43.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "93 − 44 = 49",
+   "subtitle": "",
+   "image": "topics/matematica/sub_93_44.svg",
+   "note": "💡 Tire primeiro as dezenas: 93 − 40 = 53. Depois as unidades: 53 − 4 = 49.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "33 + 45 = 78",
+   "subtitle": "",
+   "image": "topics/matematica/soma_33_45.svg",
+   "note": "💡 Some primeiro as dezenas: 33 + 40 = 73. Depois as unidades: 73 + 5 = 78.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "28 + 37 = 65",
+   "subtitle": "",
+   "image": "topics/matematica/soma_28_37.svg",
+   "note": "💡 Some primeiro as dezenas: 28 + 30 = 58. Depois as unidades: 58 + 7 = 65.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "98 − 35 = 63",
+   "subtitle": "",
+   "image": "topics/matematica/sub_98_35.svg",
+   "note": "💡 Tire primeiro as dezenas: 98 − 30 = 68. Depois as unidades: 68 − 5 = 63.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "13 + 84 = 97",
+   "subtitle": "",
+   "image": "topics/matematica/soma_13_84.svg",
+   "note": "💡 Some primeiro as dezenas: 13 + 80 = 93. Depois as unidades: 93 + 4 = 97.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "70 + 24 = 94",
+   "subtitle": "",
+   "image": "topics/matematica/soma_70_24.svg",
+   "note": "💡 Some primeiro as dezenas: 70 + 20 = 90. Depois as unidades: 90 + 4 = 94.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "27 + 54 = 81",
+   "subtitle": "",
+   "image": "topics/matematica/soma_27_54.svg",
+   "note": "💡 Some primeiro as dezenas: 27 + 50 = 77. Depois as unidades: 77 + 4 = 81.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "69 − 41 = 28",
+   "subtitle": "",
+   "image": "topics/matematica/sub_69_41.svg",
+   "note": "💡 Tire primeiro as dezenas: 69 − 40 = 29. Depois as unidades: 29 − 1 = 28.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "43 − 30 = 13",
+   "subtitle": "",
+   "image": "topics/matematica/sub_43_30.svg",
+   "note": "💡 43 − 30 = 13. Use os blocos: cada barra vale 10.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "42 + 22 = 64",
+   "subtitle": "",
+   "image": "topics/matematica/soma_42_22.svg",
+   "note": "💡 Some primeiro as dezenas: 42 + 20 = 62. Depois as unidades: 62 + 2 = 64.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "34 − 14 = 20",
+   "subtitle": "",
+   "image": "topics/matematica/sub_34_14.svg",
+   "note": "💡 Tire primeiro as dezenas: 34 − 10 = 24. Depois as unidades: 24 − 4 = 20.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "94 − 38 = 56",
+   "subtitle": "",
+   "image": "topics/matematica/sub_94_38.svg",
+   "note": "💡 Tire primeiro as dezenas: 94 − 30 = 64. Depois as unidades: 64 − 8 = 56.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "24 + 24 = 48",
+   "subtitle": "",
+   "image": "topics/matematica/soma_24_24.svg",
+   "note": "💡 Some primeiro as dezenas: 24 + 20 = 44. Depois as unidades: 44 + 4 = 48.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "86 − 38 = 48",
+   "subtitle": "",
+   "image": "topics/matematica/sub_86_38.svg",
+   "note": "💡 Tire primeiro as dezenas: 86 − 30 = 56. Depois as unidades: 56 − 8 = 48.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "16 + 81 = 97",
+   "subtitle": "",
+   "image": "topics/matematica/soma_16_81.svg",
+   "note": "💡 Some primeiro as dezenas: 16 + 80 = 96. Depois as unidades: 96 + 1 = 97.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "54 − 16 = 38",
+   "subtitle": "",
+   "image": "topics/matematica/sub_54_16.svg",
+   "note": "💡 Tire primeiro as dezenas: 54 − 10 = 44. Depois as unidades: 44 − 6 = 38.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "24 + 16 = 40",
+   "subtitle": "",
+   "image": "topics/matematica/soma_24_16.svg",
+   "note": "💡 Some primeiro as dezenas: 24 + 10 = 34. Depois as unidades: 34 + 6 = 40.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "23 + 13 = 36",
+   "subtitle": "",
+   "image": "topics/matematica/soma_23_13.svg",
+   "note": "💡 Some primeiro as dezenas: 23 + 10 = 33. Depois as unidades: 33 + 3 = 36.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "91 − 82 = 9",
+   "subtitle": "",
+   "image": "topics/matematica/sub_91_82.svg",
+   "note": "💡 Tire primeiro as dezenas: 91 − 80 = 11. Depois as unidades: 11 − 2 = 9.",
+   "difficulty": "dificil"
+  },
+  {
+   "title": "34 + 14 = 48",
+   "subtitle": "",
+   "image": "topics/matematica/soma_34_14.svg",
+   "note": "💡 Some primeiro as dezenas: 34 + 10 = 44. Depois as unidades: 44 + 4 = 48.",
+   "difficulty": "dificil"
+  }
+ ]
+}

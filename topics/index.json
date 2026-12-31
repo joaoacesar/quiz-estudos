@@ -10,5 +10,11 @@
     "title": "Vulcões",
     "emoji": "🌋",
     "file": "topics/vulcoes.json"
+  },
+  {
+    "id": "matematica",
+    "title": "Matemática: soma e subtração",
+    "emoji": "🧮",
+    "file": "topics/matematica.json"
   }
 ]
