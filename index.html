@@ -200,12 +200,12 @@ function renderBoard(el,rows,me,showLevel){
 }
 
 /* ---------- Home e níveis ---------- */
-const getData=async t=>cache[t.file]||(cache[t.file]=await (await fetch(t.file)).json());
+const getData=async t=>cache[t.file]||(cache[t.file]=await (await fetch(t.file,{cache:"no-cache"})).json());
 const levelsOf=d=>{const s=new Set(d.questions.map(q=>q.difficulty).filter(Boolean));return LEVEL_ORDER.filter(l=>s.has(l))};
 async function init(){
   $("topics").innerHTML="";
   try{
-    topics=await (await fetch("topics/index.json")).json();
+    topics=await (await fetch("topics/index.json",{cache:"no-cache"})).json();
     for(const t of topics){
       const b=document.createElement("button");b.className="card";
       const bests=["facil","media","dificil","geral"].map(l=>parseInt(localStorage.getItem(bestKey(t.id,l))||"0"));
