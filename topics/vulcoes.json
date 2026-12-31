@@ -1,0 +1,205 @@
+{
+  "title": "Vulcões",
+  "emoji": "🌋",
+  "perRound": 10,
+  "questions": [
+    {
+      "q": "Qual é o maior vulcão do Sistema Solar?",
+      "options": [
+        "Monte Fuji",
+        "Vesúvio",
+        "Monte Olimpo (Marte)",
+        "Etna"
+      ],
+      "answer": 2,
+      "explanation": "O Monte Olimpo, em Marte, é gigantesco!"
+    },
+    {
+      "q": "Como se chama a rocha derretida que fica dentro do vulcão?",
+      "options": [
+        "Cinza",
+        "Gelo",
+        "Magma",
+        "Areia"
+      ],
+      "answer": 2,
+      "explanation": "Quando sai pela cratera, o magma passa a se chamar lava."
+    },
+    {
+      "q": "Como se chama a rocha derretida quando sai do vulcão?",
+      "options": [
+        "Vapor",
+        "Magma",
+        "Lama",
+        "Lava"
+      ],
+      "answer": 3,
+      "explanation": "Lava é o magma que chegou à superfície."
+    },
+    {
+      "q": "Qual vulcão da Itália soterrou a cidade de Pompeia?",
+      "options": [
+        "Krakatoa",
+        "Cotopaxi",
+        "Vesúvio",
+        "Etna"
+      ],
+      "answer": 2,
+      "explanation": "Foi no ano 79 d.C."
+    },
+    {
+      "q": "Em que país fica o Monte Fuji?",
+      "options": [
+        "China",
+        "Chile",
+        "Islândia",
+        "Japão"
+      ],
+      "answer": 3,
+      "explanation": "O Fuji é o ponto mais alto do Japão."
+    },
+    {
+      "q": "O famoso 'Anel de Fogo', com muitos vulcões, fica em volta de qual oceano?",
+      "options": [
+        "Ártico",
+        "Pacífico",
+        "Índico",
+        "Atlântico"
+      ],
+      "answer": 1,
+      "explanation": "Cerca de 75% dos vulcões ativos do mundo estão ali."
+    },
+    {
+      "q": "Como se chama a abertura no topo de um vulcão?",
+      "options": [
+        "Caverna",
+        "Cratera",
+        "Vale",
+        "Duna"
+      ],
+      "answer": 1,
+      "explanation": "Por ela saem lava, gases e cinzas."
+    },
+    {
+      "q": "Em qual país fica o vulcão Krakatoa?",
+      "options": [
+        "Canadá",
+        "Brasil",
+        "Egito",
+        "Indonésia"
+      ],
+      "answer": 3,
+      "explanation": "Sua erupção em 1883 foi ouvida a milhares de quilômetros."
+    },
+    {
+      "q": "Qual vulcão do Havaí é o maior vulcão ativo da Terra em volume?",
+      "options": [
+        "Mauna Loa",
+        "Etna",
+        "Cotopaxi",
+        "Vesúvio"
+      ],
+      "answer": 0,
+      "explanation": "Mauna Loa é enorme e fica no Havaí (EUA)."
+    },
+    {
+      "q": "O vulcão Cotopaxi, nos Andes, fica em qual país?",
+      "options": [
+        "Equador",
+        "Portugal",
+        "Austrália",
+        "Índia"
+      ],
+      "answer": 0,
+      "explanation": "É um dos vulcões ativos mais altos do mundo."
+    },
+    {
+      "q": "Em qual ilha italiana fica o vulcão Etna?",
+      "options": [
+        "Sardenha",
+        "Capri",
+        "Sicília",
+        "Córsega"
+      ],
+      "answer": 2,
+      "explanation": "O Etna é um dos vulcões mais ativos da Europa."
+    },
+    {
+      "q": "Qual país é conhecido como a 'terra do gelo e do fogo', com muitos vulcões?",
+      "options": [
+        "Islândia",
+        "Peru",
+        "Egito",
+        "Tailândia"
+      ],
+      "answer": 0,
+      "explanation": "Lá há vulcões e glaciares lado a lado."
+    },
+    {
+      "q": "O que é um vulcão extinto?",
+      "options": [
+        "Um vulcão debaixo d'água",
+        "Um vulcão que não entra mais em erupção",
+        "Um vulcão que acabou de explodir",
+        "Um vulcão de gelo"
+      ],
+      "answer": 1,
+      "explanation": "Ele ficou 'adormecido' para sempre."
+    },
+    {
+      "q": "O que forma as rochas ígneas, como o basalto?",
+      "options": [
+        "Gelo derretido",
+        "Folhas de árvores",
+        "Lava ou magma que esfria e endurece",
+        "Areia do mar"
+      ],
+      "answer": 2,
+      "explanation": "Esfriando, a lava vira rocha."
+    },
+    {
+      "q": "Qual ilha brasileira tem origem vulcânica?",
+      "options": [
+        "Florianópolis",
+        "Fernando de Noronha",
+        "Ilha Grande",
+        "Ilha do Mel"
+      ],
+      "answer": 1,
+      "explanation": "O arquipélago surgiu de atividade vulcânica há milhões de anos."
+    },
+    {
+      "q": "O que costuma causar muitos vulcões e terremotos?",
+      "options": [
+        "A Lua cheia",
+        "A chuva",
+        "O vento",
+        "O movimento das placas tectônicas"
+      ],
+      "answer": 3,
+      "explanation": "As placas se encontram e o magma sobe."
+    },
+    {
+      "q": "Como se chama o cientista que estuda vulcões?",
+      "options": [
+        "Biólogo",
+        "Vulcanólogo",
+        "Arqueólogo",
+        "Astrônomo"
+      ],
+      "answer": 1,
+      "explanation": "Vulcanólogos acompanham os vulcões para proteger as pessoas."
+    },
+    {
+      "q": "O que sai de um vulcão durante uma erupção?",
+      "options": [
+        "Só água",
+        "Lava, gases e cinzas",
+        "Só areia",
+        "Só neve"
+      ],
+      "answer": 1,
+      "explanation": "Tudo isso pode ser lançado ao ar."
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz de Estudos</title>
+<style>
+:root{--bg:#eef6ff;--card:#fff;--pri:#4f7cff;--ok:#2ecc71;--bad:#ff6b6b;--tx:#223}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
+main{max-width:720px;margin:0 auto;padding:20px}
+h1{text-align:center;margin:10px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.card{background:var(--card);border:0;border-radius:20px;padding:24px 12px;font-size:1.2rem;cursor:pointer;box-shadow:0 4px 12px #0002;transition:transform .1s}
+.card:hover{transform:scale(1.04)}
+.card .e{font-size:3.5rem;display:block}
+.card small{display:block;margin-top:6px;color:#667}
+.bar{height:10px;background:#cfe0ff;border-radius:6px;overflow:hidden;margin:10px 0}
+.bar>div{height:100%;background:var(--pri);width:0;transition:width .3s}
+.top{display:flex;justify-content:space-between;align-items:center}
+.btn{background:var(--pri);color:#fff;border:0;border-radius:14px;padding:12px 22px;font-size:1.1rem;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--pri);border:2px solid var(--pri)}
+.q{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 4px 12px #0002;text-align:center}
+.q h2{margin:0 0 14px;font-size:1.4rem}
+.q img{max-width:240px;width:70%;border:1px solid #ddd;border-radius:8px;margin-bottom:14px}
+.opts{display:grid;gap:10px}
+.opt{background:#f4f7ff;border:2px solid #d5e0ff;border-radius:14px;padding:14px;font-size:1.15rem;cursor:pointer}
+.opt:hover:not(:disabled){background:#e3ebff}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.bad{background:var(--bad);color:#fff;border-color:var(--bad)}
+#fb{min-height:28px;margin:12px 0;font-weight:600}
+.center{text-align:center}
+.stars{font-size:3rem}
+.hide{display:none}
+</style></head>
+<body><main>
+<section id="home">
+  <h1>📚 Escolha um tema</h1>
+  <div class="grid" id="topics"></div>
+  <p class="center" id="err"></p>
+</section>
+
+<section id="quiz" class="hide">
+  <div class="top"><button class="btn ghost" id="back">⬅ Temas</button><b id="prog"></b></div>
+  <div class="bar"><div id="barin"></div></div>
+  <div class="q">
+    <h2 id="qt"></h2>
+    <img id="qi" class="hide" alt="">
+    <div class="opts" id="opts"></div>
+    <div id="fb"></div>
+    <button class="btn hide" id="next">Próxima ➡</button>
+  </div>
+</section>
+
+<section id="result" class="hide center">
+  <h1 id="rt"></h1>
+  <div class="stars" id="rs"></div>
+  <p id="rp"></p>
+  <button class="btn" id="again">🔁 Jogar de novo</button>
+  <button class="btn ghost" id="home2">🏠 Temas</button>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const show=id=>["home","quiz","result"].forEach(s=>$(s).classList.toggle("hide",s!==id));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let topic,list,idx,score,cur;
+
+async function init(){
+  try{
+    const idxs=await (await fetch("topics/index.json")).json();
+    for(const t of idxs){
+      const b=document.createElement("button");b.className="card";
+      const best=localStorage.getItem("best_"+t.id);
+      b.innerHTML='<span class="e"></span><span class="n"></span><small></small>';
+      b.querySelector(".e").textContent=t.emoji||"❓";
+      b.querySelector(".n").textContent=t.title;
+      b.querySelector("small").textContent=best?("Melhor: "+best):"Ainda não jogou";
+      b.onclick=()=>start(t);
+      $("topics").appendChild(b);
+    }
+  }catch(e){$("err").textContent="Não foi possível carregar os temas. Abra via servidor (veja o README)."}
+}
+async function start(t){
+  topic=t;
+  const data=await (await fetch(t.file)).json();
+  topic.data=data;
+  list=shuffle(data.questions).slice(0,data.perRound||10);
+  idx=0;score=0;show("quiz");render();
+}
+function render(){
+  cur=list[idx];
+  $("prog").textContent=(idx+1)+" / "+list.length;
+  $("barin").style.width=(idx/list.length*100)+"%";
+  $("qt").textContent=cur.q;
+  const im=$("qi");
+  if(cur.image){im.src=cur.image;im.classList.remove("hide")}else im.classList.add("hide");
+  $("fb").textContent="";$("next").classList.add("hide");
+  const box=$("opts");box.innerHTML="";
+  const order=shuffle(cur.options.map((o,i)=>({o,i})));
+  order.forEach(({o,i})=>{
+    const b=document.createElement("button");b.className="opt";b.textContent=o;
+    b.onclick=()=>answer(b,i);box.appendChild(b);
+  });
+}
+function answer(btn,i){
+  const ok=i===cur.answer;
+  if(ok)score++;
+  [...document.querySelectorAll(".opt")].forEach(b=>{
+    b.disabled=true;
+    if(b.textContent===cur.options[cur.answer])b.classList.add("ok");
+  });
+  if(!ok)btn.classList.add("bad");
+  $("fb").textContent=(ok?"🎉 Acertou! ":"😅 Quase! ")+(cur.explanation||(ok?"":"Resposta: "+cur.options[cur.answer]));
+  $("next").textContent=idx===list.length-1?"Ver resultado 🏁":"Próxima ➡";
+  $("next").classList.remove("hide");
+}
+$("next").onclick=()=>{idx++;idx<list.length?render():finish()};
+function finish(){
+  show("result");
+  const pct=score/list.length;
+  $("rt").textContent=topic.title;
+  $("rs").textContent=pct>=.9?"⭐⭐⭐":pct>=.6?"⭐⭐":pct>=.3?"⭐":"💪";
+  $("rp").textContent="Você acertou "+score+" de "+list.length+"!";
+  const k="best_"+topic.id,prev=parseInt(localStorage.getItem(k)||"0");
+  if(score>=prev)localStorage.setItem(k,score+"/"+list.length);
+}
+const home=()=>{$("topics").innerHTML="";init();show("home")};
+$("back").onclick=home;$("home2").onclick=home;
+$("again").onclick=()=>start(topic);
+init();
+</script></body></html>

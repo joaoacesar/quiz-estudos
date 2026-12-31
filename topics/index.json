@@ -1,0 +1,14 @@
+[
+  {
+    "id": "bandeiras",
+    "title": "Bandeiras dos países",
+    "emoji": "🚩",
+    "file": "topics/bandeiras.json"
+  },
+  {
+    "id": "vulcoes",
+    "title": "Vulcões",
+    "emoji": "🌋",
+    "file": "topics/vulcoes.json"
+  }
+]

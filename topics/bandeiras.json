@@ -1,0 +1,304 @@
+{
+  "title": "Bandeiras dos países",
+  "emoji": "🚩",
+  "perRound": 10,
+  "questions": [
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/br.png",
+      "options": [
+        "Peru",
+        "Itália",
+        "Brasil",
+        "França"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ar.png",
+      "options": [
+        "Argentina",
+        "Uruguai",
+        "Alemanha",
+        "Egito"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/uy.png",
+      "options": [
+        "Uruguai",
+        "Chile",
+        "Canadá",
+        "Reino Unido"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cl.png",
+      "options": [
+        "Chile",
+        "Argentina",
+        "Colômbia",
+        "Egito"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/co.png",
+      "options": [
+        "Colômbia",
+        "Argentina",
+        "Egito",
+        "Itália"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pe.png",
+      "options": [
+        "Peru",
+        "Reino Unido",
+        "Colômbia",
+        "Espanha"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/mx.png",
+      "options": [
+        "Japão",
+        "México",
+        "Peru",
+        "Turquia"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/us.png",
+      "options": [
+        "Chile",
+        "Estados Unidos",
+        "Turquia",
+        "Alemanha"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ca.png",
+      "options": [
+        "Marrocos",
+        "Suíça",
+        "México",
+        "Canadá"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/pt.png",
+      "options": [
+        "Suécia",
+        "Portugal",
+        "Egito",
+        "Alemanha"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/es.png",
+      "options": [
+        "Espanha",
+        "Índia",
+        "Estados Unidos",
+        "China"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/fr.png",
+      "options": [
+        "Espanha",
+        "Rússia",
+        "Suíça",
+        "França"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/de.png",
+      "options": [
+        "Reino Unido",
+        "Chile",
+        "Alemanha",
+        "Rússia"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/it.png",
+      "options": [
+        "Itália",
+        "Reino Unido",
+        "Argentina",
+        "Suíça"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/gb.png",
+      "options": [
+        "Espanha",
+        "China",
+        "França",
+        "Reino Unido"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/se.png",
+      "options": [
+        "Suíça",
+        "Canadá",
+        "Suécia",
+        "Uruguai"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ch.png",
+      "options": [
+        "África do Sul",
+        "Japão",
+        "Egito",
+        "Suíça"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ru.png",
+      "options": [
+        "Brasil",
+        "Japão",
+        "França",
+        "Rússia"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/tr.png",
+      "options": [
+        "Suécia",
+        "Chile",
+        "Turquia",
+        "Marrocos"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/eg.png",
+      "options": [
+        "Colômbia",
+        "Estados Unidos",
+        "Coreia do Sul",
+        "Egito"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/ma.png",
+      "options": [
+        "Uruguai",
+        "Peru",
+        "Reino Unido",
+        "Marrocos"
+      ],
+      "answer": 3
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/za.png",
+      "options": [
+        "Colômbia",
+        "Itália",
+        "África do Sul",
+        "Rússia"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/jp.png",
+      "options": [
+        "Japão",
+        "Alemanha",
+        "França",
+        "África do Sul"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/cn.png",
+      "options": [
+        "Estados Unidos",
+        "China",
+        "Peru",
+        "Colômbia"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/kr.png",
+      "options": [
+        "Peru",
+        "Coreia do Sul",
+        "Turquia",
+        "Canadá"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/in.png",
+      "options": [
+        "Rússia",
+        "Índia",
+        "Itália",
+        "França"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "De qual país é esta bandeira?",
+      "image": "https://flagcdn.com/w320/au.png",
+      "options": [
+        "Reino Unido",
+        "África do Sul",
+        "Coreia do Sul",
+        "Austrália"
+      ],
+      "answer": 3
+    }
+  ]
+}
