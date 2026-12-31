@@ -17,3 +17,12 @@ Abra http://localhost:8000
 "answer" é a posição da resposta certa em "options", começando em 0.
 2. Adicione uma linha em topics/index.json:
 { "id": "planetas", "title": "Planetas", "emoji": "🪐", "file": "topics/meu-tema.json" }
+
+## Pontuação
+Cada pergunta vale `maxPoints` (1000) no instante em que aparece e cai linearmente até `minPoints` (100) em `timeLimit` (20 s). Acerto = pontos do momento; erro ou tempo esgotado = 0. O relógio só começa depois que a foto carrega.
+Ajuste em config.js ou, por tema, com "maxPoints", "minPoints" e "timeLimit" no JSON do tema.
+
+## Ranking
+- Padrão: salvo no navegador (localStorage), só neste aparelho.
+- Compartilhado: crie um projeto no Supabase, rode tools/supabase_leaderboard.sql e preencha supabase.url e supabase.anonKey em config.js. A anon key é pública por natureza; a segurança vem das regras (RLS) do SQL.
+- Limite: como o quiz roda no navegador, alguém técnico poderia enviar pontuações falsas.

@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Quiz de Estudos</title>
 <style>
-:root{--bg:#eef6ff;--card:#fff;--pri:#4f7cff;--ok:#2ecc71;--bad:#ff6b6b;--tx:#223}
+:root{--bg:#eef6ff;--card:#fff;--pri:#4f7cff;--ok:#2ecc71;--bad:#ff6b6b;--tx:#223;--warn:#ffb020}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
 main{max-width:720px;margin:0 auto;padding:20px}
@@ -15,36 +15,53 @@ h1{text-align:center;margin:10px 0 20px}
 .card small{display:block;margin-top:6px;color:#667}
 .bar{height:10px;background:#cfe0ff;border-radius:6px;overflow:hidden;margin:10px 0}
 .bar>div{height:100%;background:var(--pri);width:0;transition:width .3s}
-.top{display:flex;justify-content:space-between;align-items:center}
+.tbar{height:14px;background:#e3e9f5;border-radius:8px;overflow:hidden;margin:4px 0 12px}
+.tbar>div{height:100%;width:100%;background:var(--ok)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .btn{background:var(--pri);color:#fff;border:0;border-radius:14px;padding:12px 22px;font-size:1.1rem;cursor:pointer}
 .btn.ghost{background:#fff;color:var(--pri);border:2px solid var(--pri)}
 .q{background:var(--card);border-radius:20px;padding:20px;box-shadow:0 4px 12px #0002;text-align:center}
 .q h2{margin:0 0 14px;font-size:1.4rem}
-.q img{max-width:240px;width:70%;border:1px solid #ddd;border-radius:8px;margin-bottom:14px}
+.q img{max-width:320px;width:80%;max-height:240px;object-fit:contain;border:1px solid #ddd;border-radius:8px;margin-bottom:14px}
 .opts{display:grid;gap:10px}
 .opt{background:#f4f7ff;border:2px solid #d5e0ff;border-radius:14px;padding:14px;font-size:1.15rem;cursor:pointer}
 .opt:hover:not(:disabled){background:#e3ebff}
 .opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
 .opt.bad{background:var(--bad);color:#fff;border-color:var(--bad)}
 #fb{min-height:28px;margin:12px 0;font-weight:600}
+.pts{font-weight:700;font-size:1.2rem;color:var(--pri)}
 .center{text-align:center}
 .stars{font-size:3rem}
+.big{font-size:2.4rem;font-weight:800;color:var(--pri)}
 .hide{display:none}
+input.name{font-size:1.2rem;padding:12px;border-radius:12px;border:2px solid #cdd8f5;width:min(320px,90%);text-align:center}
+.box{background:var(--card);border-radius:20px;padding:16px;box-shadow:0 4px 12px #0002;margin:16px 0}
+table{width:100%;border-collapse:collapse}
+td,th{padding:8px;text-align:left;border-bottom:1px solid #eef}
+td.r,th.r{text-align:right}
+tr.me{background:#fff6d6;font-weight:700}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px}
+.tab{padding:8px 14px;border-radius:20px;border:2px solid var(--pri);background:#fff;color:var(--pri);cursor:pointer}
+.tab.on{background:var(--pri);color:#fff}
+.note{font-size:.85rem;color:#778}
 </style></head>
 <body><main>
 <section id="home">
   <h1>📚 Escolha um tema</h1>
   <div class="grid" id="topics"></div>
+  <p class="center"><button class="btn ghost" id="toBoard">🏆 Ver rankings</button></p>
   <p class="center" id="err"></p>
 </section>
 
 <section id="quiz" class="hide">
-  <div class="top"><button class="btn ghost" id="back">⬅ Temas</button><b id="prog"></b></div>
+  <div class="top"><button class="btn ghost" id="back">⬅ Temas</button><b id="prog"></b><b class="pts" id="total">0 pts</b></div>
   <div class="bar"><div id="barin"></div></div>
   <div class="q">
+    <div class="top"><span>⏱ <b id="secs"></b>s</span><span class="pts" id="live"></span></div>
+    <div class="tbar"><div id="tfill"></div></div>
     <h2 id="qt"></h2>
     <img id="qi" class="hide" alt="">
-    <div id="cr" class="hide" style="font-size:.75rem;color:#889;margin:-8px 0 12px"></div>
+    <div id="cr" class="hide note" style="margin:-8px 0 12px"></div>
     <div class="opts" id="opts"></div>
     <div id="fb"></div>
     <button class="btn hide" id="next">Próxima ➡</button>
@@ -54,80 +71,200 @@ h1{text-align:center;margin:10px 0 20px}
 <section id="result" class="hide center">
   <h1 id="rt"></h1>
   <div class="stars" id="rs"></div>
+  <div class="big" id="rscore"></div>
   <p id="rp"></p>
+  <div class="box" id="saveBox">
+    <p><b>Quer entrar no ranking?</b></p>
+    <input class="name" id="nameIn" maxlength="20" placeholder="Seu nome" autocomplete="off">
+    <p><button class="btn" id="saveBtn">🏆 Salvar no ranking</button></p>
+    <p class="note" id="saveMsg"></p>
+  </div>
+  <div class="box hide" id="resBoard"></div>
   <button class="btn" id="again">🔁 Jogar de novo</button>
   <button class="btn ghost" id="home2">🏠 Temas</button>
 </section>
+
+<section id="board" class="hide">
+  <h1>🏆 Ranking</h1>
+  <div class="tabs" id="tabs"></div>
+  <div class="box" id="boardList"></div>
+  <p class="center"><button class="btn ghost" id="home3">🏠 Temas</button></p>
+</section>
 </main>
+<script src="config.js"></script>
 <script>
 const $=id=>document.getElementById(id);
-const show=id=>["home","quiz","result"].forEach(s=>$(s).classList.toggle("hide",s!==id));
+const CFG=Object.assign({maxPoints:1000,minPoints:100,timeLimit:20,leaderboardSize:10,supabase:{}},window.QUIZ_CONFIG||{});
+const SB=CFG.supabase&&CFG.supabase.url&&CFG.supabase.anonKey?CFG.supabase:null;
+const fmt=n=>Number(n).toLocaleString("pt-BR");
+const show=id=>["home","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-let topic,list,idx,score,cur;
+let topics=[],topic,list,idx,score,correct,cur,t0,timer,answered,P;
 
+/* ---------- Ranking (local ou Supabase) ---------- */
+const sbHeaders=()=>({apikey:SB.anonKey,Authorization:"Bearer "+SB.anonKey,"Content-Type":"application/json"});
+async function lbGet(id){
+  if(SB){
+    try{
+      const u=`${SB.url}/rest/v1/${SB.table||"leaderboard"}?topic=eq.${encodeURIComponent(id)}&select=name,score,correct,total,created_at&order=score.desc,created_at.asc&limit=${CFG.leaderboardSize}`;
+      const r=await fetch(u,{headers:sbHeaders()});if(!r.ok)throw new Error(r.status);return await r.json();
+    }catch(e){console.warn("Ranking online indisponível",e)}
+  }
+  return JSON.parse(localStorage.getItem("lb_"+id)||"[]").slice(0,CFG.leaderboardSize);
+}
+async function lbAdd(id,e){
+  if(SB){
+    try{
+      const r=await fetch(`${SB.url}/rest/v1/${SB.table||"leaderboard"}`,{method:"POST",headers:{...sbHeaders(),Prefer:"return=minimal"},body:JSON.stringify({topic:id,...e})});
+      if(!r.ok)throw new Error(r.status);return true;
+    }catch(err){console.warn("Falha ao salvar online; salvando local",err)}
+  }
+  const k="lb_"+id,l=JSON.parse(localStorage.getItem(k)||"[]");
+  l.push({...e,created_at:new Date().toISOString()});
+  l.sort((a,b)=>b.score-a.score||a.created_at.localeCompare(b.created_at));
+  localStorage.setItem(k,JSON.stringify(l.slice(0,50)));
+  return !SB;
+}
+function renderBoard(el,rows,me){
+  el.innerHTML="";
+  if(!rows.length){el.textContent="Ainda ninguém no ranking. Seja o primeiro!";return}
+  const t=document.createElement("table");
+  t.innerHTML="<tr><th>#</th><th>Nome</th><th class='r'>Acertos</th><th class='r'>Pontos</th></tr>";
+  rows.forEach((r,i)=>{
+    const tr=document.createElement("tr");
+    if(me&&r.name===me.name&&r.score===me.score)tr.className="me";
+    [["",(i+1)+(i<3?["🥇","🥈","🥉"][i]:"")],["",r.name],["r",r.correct+"/"+r.total],["r",fmt(r.score)]].forEach(([c,v])=>{
+      const td=document.createElement("td");if(c)td.className=c;td.textContent=v;tr.appendChild(td)});
+    t.appendChild(tr);
+  });
+  el.appendChild(t);
+  if(!SB){const n=document.createElement("p");n.className="note";n.textContent="Ranking salvo apenas neste aparelho.";el.appendChild(n)}
+}
+
+/* ---------- Home ---------- */
 async function init(){
+  $("topics").innerHTML="";
   try{
-    const idxs=await (await fetch("topics/index.json")).json();
-    for(const t of idxs){
+    topics=await (await fetch("topics/index.json")).json();
+    for(const t of topics){
       const b=document.createElement("button");b.className="card";
       const best=localStorage.getItem("best_"+t.id);
       b.innerHTML='<span class="e"></span><span class="n"></span><small></small>';
       b.querySelector(".e").textContent=t.emoji||"❓";
       b.querySelector(".n").textContent=t.title;
-      b.querySelector("small").textContent=best?("Melhor: "+best):"Ainda não jogou";
+      b.querySelector("small").textContent=best?("Melhor: "+fmt(best)+" pts"):"Ainda não jogou";
       b.onclick=()=>start(t);
       $("topics").appendChild(b);
     }
   }catch(e){$("err").textContent="Não foi possível carregar os temas. Abra via servidor (veja o README)."}
 }
+
+/* ---------- Quiz ---------- */
 async function start(t){
   topic=t;
   const data=await (await fetch(t.file)).json();
-  topic.data=data;
+  P={max:data.maxPoints||CFG.maxPoints,min:data.minPoints??CFG.minPoints,limit:data.timeLimit||CFG.timeLimit};
   list=shuffle(data.questions).slice(0,data.perRound||10);
-  idx=0;score=0;show("quiz");render();
+  idx=0;score=0;correct=0;show("quiz");render();
+}
+const pointsNow=()=>{
+  const el=(Date.now()-t0)/1000;
+  if(el>=P.limit)return 0;
+  return Math.round(P.max-(P.max-P.min)*(el/P.limit));
+};
+function tick(){
+  const el=(Date.now()-t0)/1000,left=Math.max(0,P.limit-el);
+  $("secs").textContent=Math.ceil(left);
+  $("tfill").style.width=(left/P.limit*100)+"%";
+  $("tfill").style.background=left/P.limit>.5?"var(--ok)":left/P.limit>.2?"var(--warn)":"var(--bad)";
+  $("live").textContent="+"+fmt(pointsNow())+" pts";
+  if(left<=0)finishQuestion(-1);
 }
 function render(){
-  cur=list[idx];
+  cur=list[idx];answered=false;
   $("prog").textContent=(idx+1)+" / "+list.length;
+  $("total").textContent=fmt(score)+" pts";
   $("barin").style.width=(idx/list.length*100)+"%";
   $("qt").textContent=cur.q;
   const im=$("qi");
-  if(cur.image){im.src=cur.image;im.classList.remove("hide")}else im.classList.add("hide");
   im.onerror=()=>im.classList.add("hide");
+  if(cur.image){im.src=cur.image;im.classList.remove("hide")}else im.classList.add("hide");
   $("cr").textContent=cur.credit||"";$("cr").classList.toggle("hide",!(cur.image&&cur.credit));
   $("fb").textContent="";$("next").classList.add("hide");
   const box=$("opts");box.innerHTML="";
-  const order=shuffle(cur.options.map((o,i)=>({o,i})));
-  order.forEach(({o,i})=>{
+  shuffle(cur.options.map((o,i)=>({o,i}))).forEach(({o,i})=>{
     const b=document.createElement("button");b.className="opt";b.textContent=o;
-    b.onclick=()=>answer(b,i);box.appendChild(b);
+    b.onclick=()=>finishQuestion(i,b);box.appendChild(b);
   });
+  clearInterval(timer);
+  // o relógio só começa quando a imagem carrega (ou falha), para ser justo
+  const go=()=>{if(t0Started)return;t0Started=true;t0=Date.now();tick();timer=setInterval(tick,100)};
+  let t0Started=false;
+  if(cur.image&&!im.complete){im.onload=go;const prev=im.onerror;im.onerror=()=>{prev();go()};setTimeout(go,4000)}else go();
 }
-function answer(btn,i){
-  const ok=i===cur.answer;
-  if(ok)score++;
-  [...document.querySelectorAll(".opt")].forEach(b=>{
-    b.disabled=true;
-    if(b.textContent===cur.options[cur.answer])b.classList.add("ok");
-  });
-  if(!ok)btn.classList.add("bad");
-  $("fb").textContent=(ok?"🎉 Acertou! ":"😅 Quase! ")+(cur.explanation||(ok?"":"Resposta: "+cur.options[cur.answer]));
+function finishQuestion(i,btn){
+  if(answered)return;answered=true;clearInterval(timer);
+  const ok=i===cur.answer,pts=ok?pointsNow():0;
+  if(ok){score+=pts;correct++}
+  [...document.querySelectorAll(".opt")].forEach(b=>{b.disabled=true;if(b.textContent===cur.options[cur.answer])b.classList.add("ok")});
+  if(!ok&&btn)btn.classList.add("bad");
+  const head=i===-1?"⏰ Tempo esgotado! ":ok?"🎉 Acertou! +"+fmt(pts)+" pts. ":"😅 Quase! ";
+  $("fb").textContent=head+(cur.explanation||(ok?"":"Resposta: "+cur.options[cur.answer]));
+  $("total").textContent=fmt(score)+" pts";
   $("next").textContent=idx===list.length-1?"Ver resultado 🏁":"Próxima ➡";
   $("next").classList.remove("hide");
 }
 $("next").onclick=()=>{idx++;idx<list.length?render():finish()};
+
+/* ---------- Resultado ---------- */
+let saved=false;
 function finish(){
-  show("result");
-  const pct=score/list.length;
+  show("result");saved=false;
+  const pct=correct/list.length;
   $("rt").textContent=topic.title;
   $("rs").textContent=pct>=.9?"⭐⭐⭐":pct>=.6?"⭐⭐":pct>=.3?"⭐":"💪";
-  $("rp").textContent="Você acertou "+score+" de "+list.length+"!";
-  const k="best_"+topic.id,prev=parseInt(localStorage.getItem(k)||"0");
-  if(score>=prev)localStorage.setItem(k,score+"/"+list.length);
+  $("rscore").textContent=fmt(score)+" pts";
+  $("rp").textContent="Você acertou "+correct+" de "+list.length+"! (máximo possível: "+fmt(list.length*P.max)+")";
+  const prev=parseInt(localStorage.getItem("best_"+topic.id)||"0");
+  if(score>prev)localStorage.setItem("best_"+topic.id,score);
+  $("nameIn").value=localStorage.getItem("player_name")||"";
+  $("saveBox").classList.remove("hide");$("resBoard").classList.add("hide");$("saveMsg").textContent="";
+  $("saveBtn").disabled=false;
 }
-const home=()=>{$("topics").innerHTML="";init();show("home")};
-$("back").onclick=home;$("home2").onclick=home;
+async function save(){
+  if(saved)return;
+  const name=$("nameIn").value.replace(/\s+/g," ").trim().slice(0,20);
+  if(!name){$("saveMsg").textContent="Digite um nome para entrar no ranking.";return}
+  saved=true;$("saveBtn").disabled=true;
+  localStorage.setItem("player_name",name);
+  const entry={name,score,correct,total:list.length};
+  const ok=await lbAdd(topic.id,entry);
+  $("saveMsg").textContent=ok?"":"Ranking online indisponível: salvo só neste aparelho.";
+  $("saveBox").classList.add("hide");
+  const box=$("resBoard");box.classList.remove("hide");
+  box.innerHTML="<h3>🏆 Ranking — "+"</h3>";box.querySelector("h3").textContent="🏆 Ranking — "+topic.title;
+  const d=document.createElement("div");box.appendChild(d);
+  renderBoard(d,await lbGet(topic.id),entry);
+  if($("saveMsg").textContent){const p=document.createElement("p");p.className="note";p.textContent=$("saveMsg").textContent;box.appendChild(p)}
+}
+$("saveBtn").onclick=save;
+$("nameIn").addEventListener("keydown",e=>{if(e.key==="Enter")save()});
+
+/* ---------- Tela de rankings ---------- */
+async function openBoard(id){
+  $("tabs").innerHTML="";
+  topics.forEach(t=>{
+    const b=document.createElement("button");b.className="tab"+(t.id===id?" on":"");
+    b.textContent=(t.emoji||"")+" "+t.title;b.onclick=()=>openBoard(t.id);$("tabs").appendChild(b);
+  });
+  show("board");
+  renderBoard($("boardList"),await lbGet(id),null);
+}
+$("toBoard").onclick=()=>topics.length&&openBoard(topics[0].id);
+
+const home=()=>{init();show("home")};
+$("back").onclick=()=>{clearInterval(timer);home()};
+$("home2").onclick=home;$("home3").onclick=home;
 $("again").onclick=()=>start(topic);
 init();
 </script></body></html>
