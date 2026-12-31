@@ -44,6 +44,7 @@ h1{text-align:center;margin:10px 0 20px}
   <div class="q">
     <h2 id="qt"></h2>
     <img id="qi" class="hide" alt="">
+    <div id="cr" class="hide" style="font-size:.75rem;color:#889;margin:-8px 0 12px"></div>
     <div class="opts" id="opts"></div>
     <div id="fb"></div>
     <button class="btn hide" id="next">Próxima ➡</button>
@@ -93,6 +94,8 @@ function render(){
   $("qt").textContent=cur.q;
   const im=$("qi");
   if(cur.image){im.src=cur.image;im.classList.remove("hide")}else im.classList.add("hide");
+  im.onerror=()=>im.classList.add("hide");
+  $("cr").textContent=cur.credit||"";$("cr").classList.toggle("hide",!(cur.image&&cur.credit));
   $("fb").textContent="";$("next").classList.add("hide");
   const box=$("opts");box.innerHTML="";
   const order=shuffle(cur.options.map((o,i)=>({o,i})));
