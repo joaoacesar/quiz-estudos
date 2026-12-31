@@ -1,4 +1,4 @@
-# Quiz de Estudos
+# Quizito
 
 ## Rodar
 python3 -m http.server 8000   # dentro desta pasta
