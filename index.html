@@ -96,6 +96,7 @@ tr.me{background:#fff6d6;font-weight:700}
 const $=id=>document.getElementById(id);
 const CFG=Object.assign({maxPoints:1000,minPoints:100,timeLimit:20,leaderboardSize:10,supabase:{}},window.QUIZ_CONFIG||{});
 const SB=CFG.supabase&&CFG.supabase.url&&CFG.supabase.anonKey?CFG.supabase:null;
+if(SB)SB.url=SB.url.trim().replace(/\/+$/,"").replace(/\/rest\/v1$/,"");
 const fmt=n=>Number(n).toLocaleString("pt-BR");
 const show=id=>["home","quiz","result","board"].forEach(s=>$(s).classList.toggle("hide",s!==id));
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
