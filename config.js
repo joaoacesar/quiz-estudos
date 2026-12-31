@@ -6,9 +6,5 @@ window.QUIZ_CONFIG = {
   leaderboardSize: 10,  // quantos nomes aparecem no ranking
   // Ranking compartilhado (opcional). Deixe vazio para ranking local, só neste aparelho.
   // url: https://SEU_PROJETO.supabase.co | anonKey: chave publishable (sb_publishable_...) ou anon legada (eyJ...)
-  supabase: {
-	  url: "https://joovnnjcuuvfvanehwhu.supabase.co",
-	  anonKey: "sb_publishable_p5n-lJ4xKX80pujBY8RA0w_ZYQspMGa",
-	  table: "leaderboard"
-	}
+  supabase: { url: "", anonKey: "", table: "leaderboard" }
 };

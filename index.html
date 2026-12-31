@@ -1,12 +1,19 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quiz de Estudos</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#4f7cff">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Quizito">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Quizito</title>
 <style>
 :root{--bg:#eef6ff;--card:#fff;--pri:#4f7cff;--ok:#2ecc71;--bad:#ff6b6b;--tx:#223;--warn:#ffb020}
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh}
-main{max-width:720px;margin:0 auto;padding:20px}
+main{max-width:720px;margin:0 auto;padding:20px;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:max(20px,env(safe-area-inset-bottom))}
 h1{text-align:center;margin:10px 0 20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
 .card{background:var(--card);border:0;border-radius:20px;padding:24px 12px;font-size:1.2rem;cursor:pointer;box-shadow:0 4px 12px #0002;transition:transform .1s}
@@ -49,7 +56,9 @@ tr.me{background:#fff6d6;font-weight:700}
 </style></head>
 <body><main>
 <section id="home">
-  <h1>📚 Escolha um tema</h1>
+  <div class="center"><img src="icons/icon-192.png" alt="" width="96" height="96" style="border-radius:22px;box-shadow:0 4px 12px #0003" onerror="this.remove()"></div>
+  <h1>Quizito</h1>
+  <p class="center">Escolha um tema</p>
   <div class="grid" id="topics"></div>
   <p class="center"><button class="btn ghost" id="toBoard">🏆 Ver rankings</button></p>
   <p class="center" id="err"></p>
